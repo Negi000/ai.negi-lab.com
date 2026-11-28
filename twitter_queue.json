@@ -15261,5 +15261,19 @@
     "image_path": "/images/posts/2026-11-29-huggingface-gguf-malware-prevention-gpu-guide.jpg",
     "created_at": "2026-11-29T04:46:14.363883+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-11-29-llama-cpp-gguf-quantization-guide-for-beginners",
+    "title": "llama.cppとGGUF量子化の使い方入門：ローカルPCでLLMを高速動作させる方法",
+    "url": "https://ai.negi-lab.com/posts/llama-cpp-gguf-quantization-guide-for-beginners/",
+    "category": "GUIDE",
+    "viral_tags": "#ローカルLLM #エンジニア",
+    "tweet_text": "ローカルLLMを仕事で使うならllama.cppとGGUF量子化は避けて通れない。RTX 3060 12GBがあれば、Llama 3クラスが秒間20トークン以上で爆走する。\n\n量子化設定は「Q4_K_M」が精度と速度の黄金比。VRAM不足でもGPUオフロード層を調整すれば動くのが強み。\n\nAPI料金を気にせず、機密データを外に出さないプライベートAI環境は、エンジニアの最強の武器になる。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-11-29-llama-cpp-gguf-quantization-guide-for-beginners.jpg",
+    "created_at": "2026-11-29T06:52:23.785821+09:00",
+    "posted": false
   }
 ]
