@@ -15261,5 +15261,19 @@
     "image_path": "/images/posts/2026-11-28-nvidia-pause-shipments-southeast-asia-impact-on-developers.jpg",
     "created_at": "2026-11-28T20:38:03.201529+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-11-29-claude-code-benchmark-gpu-selection-guide",
+    "title": "Claude Code比較とAI開発PCの選び方：買う前に知るべきエージェントの限界",
+    "url": "https://ai.negi-lab.com/posts/claude-code-benchmark-gpu-selection-guide/",
+    "category": "MONEY",
+    "viral_tags": "#ClaudeCode #ローカルLLM",
+    "tweet_text": "Claude Codeのベンチマークで「修正をサボる」挙動が確認されました。AIエージェント時代、ツールに丸投げは厳禁です。\n\n月額サブスクか、従量課金のClaude Codeか、それともRTX 4090でのローカル運用か。\n\n結論、VRAM 24GB以上のGPU投資が最もリターンが高い。API代を節約しつつ、AIの嘘を即座に見抜く「検証環境」こそがエンジニアの武器になります。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/og-default.png",
+    "created_at": "2026-11-29T02:23:29.224696+09:00",
+    "posted": false
   }
 ]
