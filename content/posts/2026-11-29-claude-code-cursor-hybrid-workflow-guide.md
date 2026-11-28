@@ -2,6 +2,7 @@
 title: "Claude CodeとCursorを使い分ける最強のAIコーディング環境構築"
 date: 2026-11-29T00:00:00+09:00
 slug: "claude-code-cursor-hybrid-workflow-guide"
+draft: true
 cover:
   image: "/images/posts/2026-11-29-claude-code-cursor-hybrid-workflow-guide.jpg"
   alt: "AI generated thumbnail"
