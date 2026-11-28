@@ -15247,5 +15247,19 @@
     "image_path": "/images/og-default.png",
     "created_at": "2026-11-29T02:23:29.224696+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-11-29-huggingface-gguf-malware-prevention-gpu-guide",
+    "title": "ローカルLLMを安全に始めるおすすめPC・GPU比較｜Hugging Faceのマルウェア被害から学ぶ選び方",
+    "url": "https://ai.negi-lab.com/posts/huggingface-gguf-malware-prevention-gpu-guide/",
+    "category": "MONEY",
+    "viral_tags": "#ローカルLLM #セキュリティ",
+    "tweet_text": "Hugging FaceのGGUFモデルにマルウェア混入、2400人以上のエンジニアが被害に。ローカルLLMを安全に動かすなら、出所不明な「軽量モデル」に頼らないVRAM容量が最大の防御になります。RTX 4060 Ti 16GBなら、公式に近い高品質モデルを低リスクで検証可能。安易なスペック妥協が一番危険です。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-11-29-huggingface-gguf-malware-prevention-gpu-guide.jpg",
+    "created_at": "2026-11-29T04:46:14.363883+09:00",
+    "posted": false
   }
 ]
