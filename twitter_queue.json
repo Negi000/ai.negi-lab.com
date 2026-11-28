@@ -15109,34 +15109,6 @@
     "posted": true
   },
   {
-    "article_id": "2026-11-27-llamacpp-gguf-local-setup-guide",
-    "title": "llama.cpp 使い方 入門 量子化モデル GGUF をローカルで動かす方法",
-    "url": "https://ai.negi-lab.com/posts/llamacpp-gguf-local-setup-guide/",
-    "category": "GUIDE",
-    "viral_tags": "#ローカルLLM #llamacpp",
-    "tweet_text": "RTX 4090を2枚挿して分かったが、ローカルLLMはllama.cppが最強の選択肢。Llama 3.1 8Bなら12GBのVRAMがあれば秒速数十トークンで爆速動作する。Ollamaもいいが、実務で細かく制御するならPythonからGGUFを叩くのが一番。量子化はQ4_K_Mが精度と速度の黄金比。買う前に自分のVRAM容量だけは死守して。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-11-27-llamacpp-gguf-local-setup-guide.jpg",
-    "created_at": "2026-11-27T09:57:41.623926+09:00",
-    "posted": false
-  },
-  {
-    "article_id": "2026-11-27-superframes-ai-video-editor-review",
-    "title": "Superframes AIディレクターによる動画編集の自動化と実務への導入",
-    "url": "https://ai.negi-lab.com/posts/superframes-ai-video-editor-review/",
-    "category": "TOOL",
-    "viral_tags": "#動画編集 #業務効率化",
-    "tweet_text": "動画編集を「作業」から「ディレクション」へ。SuperframesはAIディレクターにブリーフを渡すだけで、素材のカットから構成まで完結させる。\n1時間の素材を10分の動画にする苦行が、数行のプロンプトで終わる時代。\nPremiereのタイムラインを触る前に、まずAIに下書きさせるのが実務の新常識になる。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/og-default.png",
-    "created_at": "2026-11-27T12:36:20.651036+09:00",
-    "posted": false
-  },
-  {
     "article_id": "2026-11-27-extraorbital-ai-agent-infrastructure-review",
     "title": "ExtraOrbital AIエージェント専用の即席インフラ構築",
     "url": "https://ai.negi-lab.com/posts/extraorbital-ai-agent-infrastructure-review/",
