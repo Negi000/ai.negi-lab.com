@@ -15261,5 +15261,19 @@
     "image_path": "/images/posts/2026-11-30-claude-code-cursor-hybrid-workflow-guide.jpg",
     "created_at": "2026-11-30T06:55:27.883315+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-11-30-mlx-apple-silicon-local-llm-tutorial",
+    "title": "MLX 使い方 入門：Apple Siliconの性能を限界まで引き出すローカルLLM構築ガイド",
+    "url": "https://ai.negi-lab.com/posts/mlx-apple-silicon-local-llm-tutorial/",
+    "category": "GUIDE",
+    "viral_tags": "#ローカルLLM #AppleSilicon",
+    "tweet_text": "M2 Max環境でLlama 3を動かしたら毎秒30トークン超え。Apple SiliconでローカルLLMを動かすなら、もはやMLX一択です。\n\nユニファイドメモリを直接叩くから、llama.cppより推論の立ち上がりが速い。メモリ16GB以上のMacなら、Python数行で自分専用の爆速AIサーバーが作れます。\n\nエンジニアなら「動かしてみた」で終わらせず、API経由で自分のツールに組み込むのが正解。環境構築からストリーミング実装までの最短ルートをまとめました。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-11-30-mlx-apple-silicon-local-llm-tutorial.jpg",
+    "created_at": "2026-11-30T08:00:23.750820+09:00",
+    "posted": false
   }
 ]
