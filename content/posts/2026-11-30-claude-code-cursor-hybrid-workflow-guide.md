@@ -1,7 +1,8 @@
 ---
 title: "Claude CodeとCursorを併用して自律型スクレイピングbotを作る方法"
 date: 2026-11-30T00:00:00+09:00
-slug: "claude-code-cursor-hybrid-workflow-guide"
+slug: "claude-code-cursor-scraping-workflow-draft"
+draft: true
 cover:
   image: "/images/posts/2026-11-30-claude-code-cursor-hybrid-workflow-guide.jpg"
   alt: "AI generated thumbnail"
