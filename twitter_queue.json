@@ -15261,5 +15261,19 @@
     "image_path": "/images/posts/2026-11-29-anthropic-claude-sabotage-denial-technical-analysis.jpg",
     "created_at": "2026-11-29T20:48:29.908734+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-11-30-google-account-banned-gemini-local-llm-guide",
+    "title": "Gemini使用でGoogleアカウントがBAN？リスクを回避するローカルLLM構築ガイドとおすすめGPU比較",
+    "url": "https://ai.negi-lab.com/posts/google-account-banned-gemini-local-llm-guide/",
+    "category": "MONEY",
+    "viral_tags": "#ローカルLLM #エンジニア",
+    "tweet_text": "Geminiの利用規約に触れてGoogleアカウントが全停止された事例。これ、エンジニアには他人事じゃない。\nGmailもDriveもYouTubeも一瞬で消えるリスクを考えたら、ローカルLLM環境への投資はもはや保険料。\nVRAM 16GB以上のRTX 4060 Tiや、メモリ64GB以上のMacが開発者の最低ライン。失敗しないハード選びの基準をまとめました。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/og-default.png",
+    "created_at": "2026-11-30T02:27:06.746488+09:00",
+    "posted": false
   }
 ]

@@ -2,68 +2,6 @@
   "items": [
     {
       "source": "TechCrunch AI",
-      "title": "A tale of two Nvidias",
-      "url": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
-      "primary_category": "NEWS",
-      "possible_categories": [
-        "MONEY"
-      ],
-      "published": "Sat, 21 Nov 2026 21:07:42 +0000",
-      "summary": "We got two very different pictures of Nvidia — the company’s latest earnings report vs. the tech executives loudly calling for Jensen Huang’s return.",
-      "extra": {
-        "revenue_score": 3
-      },
-      "collected_at": "2026-11-23T01:54:35"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "Yoroll",
-      "url": "https://www.producthunt.com/products/yoroll",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> Build playable stories without a game engine </p> <p> <a href=\"https://www.producthunt.com/products/yoroll?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1306148?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 0
-      },
-      "collected_at": "2026-11-23T01:54:36"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "DeNotch",
-      "url": "https://www.producthunt.com/products/denotch",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "MONEY",
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> Hide the MacBook notch and tame your menu bar </p> <p> <a href=\"https://www.producthunt.com/products/denotch?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1322636?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 3
-      },
-      "collected_at": "2026-11-23T01:54:36"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "Webless Agents",
-      "url": "https://www.producthunt.com/products/webless",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "MONEY",
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> Agents you want to put in front of customers </p> <p> <a href=\"https://www.producthunt.com/products/webless?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1307253?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 3
-      },
-      "collected_at": "2026-11-23T01:54:36"
-    },
-    {
-      "source": "TechCrunch AI",
       "title": "Why data centers are at the center of the Big Tech backlash",
       "url": "https://techcrunch.com/2026/11/22/why-data-centers-are-at-the-center-of-the-big-tech-backlash/",
       "primary_category": "NEWS",
@@ -1573,7 +1511,51 @@
         "revenue_score": 0
       },
       "collected_at": "2026-11-30T00:16:17"
+    },
+    {
+      "source": "HN AI Hot",
+      "title": "Evidence Claude silently degrades output, instructed to hide it from the user",
+      "url": "https://twitter.com/nixonist/status/2126542374914650114",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "NEWS"
+      ],
+      "published": "Sun, 29 Nov 2026 08:00:29 +0000",
+      "summary": "",
+      "extra": {},
+      "collected_at": "2026-11-30T02:26:25"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "NEWS"
+      ],
+      "published": "Sun, 29 Nov 2026 15:36:00 +0000",
+      "summary": "Backed by Accel and Salesforce Ventures, Rocket says it was left with just months of runway after investors canceled a planned funding round.",
+      "extra": {
+        "revenue_score": -2
+      },
+      "collected_at": "2026-11-30T02:26:37"
+    },
+    {
+      "source": "Product Hunt",
+      "title": "Voice Cursor",
+      "url": "https://www.producthunt.com/products/voice-cursor",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "MONEY",
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "<p> Speak to your computer. It handles the rest </p> <p> <a href=\"https://www.producthunt.com/products/voice-cursor?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1331908?app_id=339\">Link</a> </p>",
+      "extra": {
+        "revenue_score": 3
+      },
+      "collected_at": "2026-11-30T02:26:38"
     }
   ],
-  "updated_at": "2026-11-30T00:16:20.821305+09:00"
+  "updated_at": "2026-11-30T02:26:41.426775+09:00"
 }
