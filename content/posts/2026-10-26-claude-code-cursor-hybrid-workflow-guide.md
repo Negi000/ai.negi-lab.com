@@ -130,7 +130,7 @@ Created main.py
 uvicorn main:app --reload
 ```
 
-ブラウザで `http://121.0.0.1:8000/docs` を開いてみてください。
+ブラウザで `http://127.0.0.1:8000/docs` を開いてみてください。
 FastAPIのSwagger UIが表示され、タスクのPOSTやGETが試せるようになっているはずです。
 ここまで、私は一度もコードを書いていません。指示を出して「y」を押しただけです。
 
