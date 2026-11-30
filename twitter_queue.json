@@ -15247,5 +15247,19 @@
     "image_path": "/images/posts/2026-11-30-smart-contact-lens-bandage-future-wearables.jpg",
     "created_at": "2026-11-30T22:22:55.735679+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-01-weights-as-code-gpu-vram-guide",
+    "title": "ローカルLLMを極めるGPU・Mac選び！Weights as Code時代に備えるVRAM容量比較",
+    "url": "https://ai.negi-lab.com/posts/weights-as-code-gpu-vram-guide/",
+    "category": "MONEY",
+    "viral_tags": "#ローカルLLM #GPU選び",
+    "tweet_text": "LLMの重みをコードとして生成する「Weights as Code」が登場。推論の常識が変わる中、手元のVRAM容量がエンジニアの死活問題になっています。\n\n今買うならVRAM 16GB（RTX 4060 Ti）が最低ライン。実務なら24GB一択です。Mac派はメモリ16GBでは足りず、32GB以上が必須。VRAM不足で開発を止めないための機材選びをまとめました。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/og-default.png",
+    "created_at": "2026-12-01T03:42:07.915808+09:00",
+    "posted": false
   }
 ]
