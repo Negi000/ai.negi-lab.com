@@ -15261,5 +15261,19 @@
     "image_path": "/images/og-default.png",
     "created_at": "2026-12-01T16:32:21.826490+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-01-one-ai-agent-trust-layer-review",
+    "title": "One AIエージェントの安全性を担保する「信頼レイヤー」の使い方",
+    "url": "https://ai.negi-lab.com/posts/one-ai-agent-trust-layer-review/",
+    "category": "TOOL",
+    "viral_tags": "#AIAgent #Python",
+    "tweet_text": "AIエージェントに「rm -rf」を打たせないための必須級ツール「One」を検証。\nプロンプトで「削除禁止」と書く時代は終わり、これからは信頼レイヤーで物理的に遮断するのが正解。\n既存のLangChainに数行足すだけで、高リスク操作に人間側の承認を挟める。\n本番投入を目指すエンジニアなら、この手のガードレール実装は避けて通れない。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-01-one-ai-agent-trust-layer-review.jpg",
+    "created_at": "2026-12-01T18:51:49.390853+09:00",
+    "posted": false
   }
 ]
