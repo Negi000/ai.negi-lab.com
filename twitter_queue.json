@@ -15261,5 +15261,19 @@
     "image_path": "/images/posts/2026-12-01-trophy-2-0-ai-lifecycle-marketing-review.jpg",
     "created_at": "2026-12-01T13:57:37.099059+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-01-ai-agent-docker-sandbox-tutorial",
+    "title": "AIエージェントの安全な実行環境をDockerサンドボックスで構築する方法",
+    "url": "https://ai.negi-lab.com/posts/ai-agent-docker-sandbox-tutorial/",
+    "category": "GUIDE",
+    "viral_tags": "#AIエージェント #Python",
+    "tweet_text": "AIエージェントにコード実行を任せるならDockerサンドボックス自前構築が正解。\nE2Bも良いけど、1回数円のAPI代だけで無限に回せるコストメリットは大きい。\nnetwork_disabled=Trueで物理的にデータ漏洩を防ぎつつ、mem_limitでリソース枯渇を回避。\n実務で使える「安全な実行環境」の作り方をコード付きで解説しました。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/og-default.png",
+    "created_at": "2026-12-01T16:32:21.826490+09:00",
+    "posted": false
   }
 ]
