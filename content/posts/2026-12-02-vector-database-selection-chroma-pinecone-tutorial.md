@@ -20,13 +20,13 @@ tags:
 
 - ローカル環境（Chroma）とクラウド環境（Pinecone）の両方で動作する、セマンティック検索可能なPythonスクリプト
 - データのベクトル化から保存、類似度検索までを一気通貫で行うプロトタイプ
-- 検索精度を向上させるための「メタデータフィルタリング」を実装した実用的なコード
+- 候補をカテゴリで絞るメタデータフィルタリング
 
 {{< rawhtml >}}
 <div style="border:1px solid #e0e0e0;border-radius:8px;padding:16px;margin:20px 0;background:#fafafa">
 <p style="margin:0 0 4px;font-size:13px;color:#888">📦 この記事に関連する商品（楽天メインで価格確認）</p>
 <strong style="font-size:16px">Mac mini 32GB</strong>
-<p style="color:#555;margin:8px 0;font-size:14px">ベクトル演算を多用するAI開発ではメモリ32GB以上が必須。MLX検証にも最適。</p>
+<p style="color:#555;margin:8px 0;font-size:14px">メモリを多く使う別の開発用途での候補です。この記事の少量データの検証に、32GB RAMや専用GPUは必要ありません。</p>
 <div style="display:flex;gap:8px;flex-wrap:wrap">
 <a href="https://hb.afl.rakuten.co.jp/hgc/5000cbfd.5f52567b.5000cbff.924460a4/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FMac%2520mini%252032GB%2520Apple%2520Silicon%2F&m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FMac%2520mini%252032GB%2520Apple%2520Silicon%2F" target="_blank" rel="noopener sponsored" style="padding:10px 18px;background:#bf0000;color:#fff;text-decoration:none;border-radius:4px;font-size:14px;font-weight:bold">楽天で価格を見る</a>
 <a href="https://www.amazon.co.jp/s?k=Mac%20mini%2032GB%20Apple%20Silicon&tag=negi3939-22" target="_blank" rel="noopener sponsored" style="padding:8px 16px;background:#ff9900;color:#fff;text-decoration:none;border-radius:4px;font-size:13px;font-weight:bold">Amazonでも確認</a>
@@ -37,219 +37,159 @@ tags:
 
 前提知識として、Pythonの基本的な文法と、OpenAIなどのAPIを叩いた経験があることを想定しています。
 
-## 先に確認するスペック・料金
+## 保存先と料金を先に確認する
 
-ベクトルデータベースの選定において、最も重要なのは「データの所在地」と「コスト」のバランスです。
-今回使用するChromaはオープンソースであり、ローカルPCのメモリとディスクを消費するだけなので、検証段階では0円で運用できます。
-一方で、本番環境を見据えたPineconeはクラウドサービスですが、5GBまでのデータ保存と標準的なクエリは「Serverless Freeプラン」で無料枠が用意されています。
+| 構成 | 保存する場所 | 外に送るもの |
+| --- | --- | --- |
+| Chroma ＋ OpenAI | 原文とベクトルをローカルのディスクに保存 | 原文と検索文を OpenAI Embeddings API に送信 |
+| Pinecone ＋ OpenAI | ベクトルとカテゴリを Pinecone に保存 | 原文と検索文を OpenAI に送信。ベクトルとカテゴリは Pinecone に送信 |
 
-ハードウェアについては、APIベースで処理を行うため、GPUは必須ではありません。
-ただし、ローカルで数万件規模のデータをembedding（ベクトル化）する場合は、CPU性能よりもメモリ容量がボトルネックになります。
-最低でもメモリ16GB、できれば32GB以上の環境を推奨します。
-Macユーザーであれば、Apple Silicon（M1/M2/M3）搭載モデルなら、メモリ共有アーキテクチャのおかげで大規模な行列演算も比較的スムーズにこなせます。
+Chroma 自体にクラウド利用料はかかりませんが、**このサンプルの埋め込みは外部APIであり、オフラインでは使えず、利用量に応じて料金がかかります**。検証には架空のテキストを使い、機密文書や個人情報は送らないでください。完全ローカルにするには、埋め込みもローカルモデルに差し替え、同じモデルで文書と検索文をベクトル化し直します。
 
-## なぜこの方法を選ぶのか
-
-現在、ベクトルDBはQdrant、Weaviate、Milvus、pgvectorなど選択肢が乱立しています。
-その中で私が「Chroma」と「Pinecone」を推すのは、学習コストの低さとエコシステムの広さが圧倒的だからです。
-Chromaは`pip install`した瞬間に使え、Dockerすら不要でSQLiteのように手軽に扱えます。
-
-一方で、実務で数百万件のデータをミリ秒単位で検索し、24時間稼働させるなら自前運用は避けるべきです。
-私は以前、自前でベクトルDBをホスティングしてメモリリークに苦しんだ経験がありますが、Pineconeに移行してからは運用負荷がほぼゼロになりました。
-「開発はChromaでサクッと、デプロイはPineconeで堅牢に」という使い分けが、現代のAIエンジニアにとって最も効率的な最適解だと断言します。
+Pinecone は 2026年12月2日の公式料金で、Starter が無料（保存容量2GB、最大5インデックス、月間読み書き上限あり）、Builder が月額20米ドル、Standard が月額最低50米ドルです。Pinecone と OpenAI の課金は別です。[Pinecone 公式料金](https://www.pinecone.io/pricing/)・[OpenAI Embeddings ガイド](https://developers.openai.com/api/docs/guides/embeddings)
 
 ## Step 1: 環境を整える
 
-まずは必要なライブラリをインストールします。
-Python 3.9以上がインストールされていることを確認してください。
+Python 3.11 の仮想環境を作り、有効化してから実行します。IDE を使う場合は、作成した仮想環境をインタープリターに指定します。
 
-```bash
-# ベクトルDB操作用と、テキストをベクトル化するためのライブラリをインストール
-pip install chromadb pinecone-client openai python-dotenv
-```
+~~~bash
+python -m venv .venv
+python -m pip install chromadb openai python-dotenv
+# Pinecone も試す場合だけ
+python -m pip install "pinecone>=10,<11"
+~~~
 
-`chromadb`はローカル用、`pinecone-client`はクラウド用です。
-`openai`は、テキストを意味のある数値の羅列（ベクトル）に変換するために使用します。
-`python-dotenv`は、APIキーをソースコードに直書きしないという「実務上の鉄則」を守るために必須です。
+Pinecone のパッケージ名は [公式SDK](https://docs.pinecone.io/reference/sdks/python/overview) の通り `pinecone` です。Pinecone を使わない場合はインストールもキーの取得も不要です。
 
-落とし穴: `chromadb`のインストール時に、一部のWindows環境ではC++のビルドツールが足りないとエラーが出ることがあります。
-その場合は、Visual Studio Installerから「C++によるデスクトップ開発」をインストールするか、おとなしくWSL2（Ubuntu）を利用してください。
+## Step 2: APIキーを設定する
 
-## Step 2: 基本の設定
+プロジェクトの `.env` に `OPENAI_API_KEY=...` を設定し、`.env` を Git の管理対象外にしてください。
 
-まずは、OpenAIのAPIキーと、PineconeのAPIキーを取得してください。
-プロジェクトのルートディレクトリに `.env` ファイルを作成し、以下のように記述します。
+Pinecone を試す場合のみ、管理画面で検証専用の Dense インデックスを作成し、次元は **1536**、類似度は **cosine** を選びます。インデックスが利用可能になったら、`.env` に `PINECONE_API_KEY=...` と `PINECONE_INDEX_HOST=...`（管理画面のインデックスホスト）も追加します。既存の本番インデックスは使わないでください。
 
-```text
-OPENAI_API_KEY=sk-xxxx
-PINECONE_API_KEY=pcsk-xxxx
-```
+## Step 3: 2件の架空データで検索する
 
-次に、これらを読み込んで初期化するベースコードを書きます。
+次のコードを `vector_search.py` に保存します。検索例は2件の疎通確認であり、実データでの検索精度を保証するものではありません。
 
-```python
+~~~python
+import argparse
 import os
+import time
+
 from dotenv import load_dotenv
 from openai import OpenAI
-import chromadb
-from pinecone import Pinecone, ServerlessSpec
 
-# 環境変数の読み込み
-load_dotenv()
+MODEL = "text-embedding-3-small"
+RECORDS = [
+    ("garden-01", "苗には朝の涼しい時間帯に水を与えます。", "garden"),
+    ("books-01", "図書館の返却ボックスは正面入口の横にあります。", "library"),
+]
+QUERY = "植物への水やりはいつがいい？"
 
-# OpenAIクライアントの初期化（ベクトル化に使用）
-client = OpenAI(api_key=os.environ["OPENAI_API_KEY"])
 
-# Chroma（ローカルDB）の初期化
-# persist_directoryを指定することで、メモリ内ではなくディスクにデータを保存します
-chroma_client = chromadb.PersistentClient(path="./chroma_db")
+def embeddings(client, texts):
+    response = client.embeddings.create(model=MODEL, input=texts)
+    return [item.embedding for item in sorted(response.data, key=lambda item: item.index)]
 
-# Pinecone（クラウドDB）の初期化
-pc = Pinecone(api_key=os.environ["PINECONE_API_KEY"])
 
-# インデックス名（テーブル名のようなもの）を定義
-INDEX_NAME = "vector-guide-index"
+def search_chroma(rows, vectors, query_vector):
+    import chromadb
 
-# 既存のインデックスがなければ作成する（Pinecone用）
-if INDEX_NAME not in pc.list_indexes().names():
-    pc.create_index(
-        name=INDEX_NAME,
-        dimension=1536, # text-embedding-3-smallの次元数
-        metric="cosine", # 類似度計算の手法。通常はcosineでOK
-        spec=ServerlessSpec(cloud="aws", region="us-east-1")
+    collection = chromadb.PersistentClient(path="./chroma_db").get_or_create_collection(
+        name="vector-guide-openai-small",
+        configuration={"hnsw": {"space": "cosine"}},
+        embedding_function=None,
     )
-
-pinecone_index = pc.Index(INDEX_NAME)
-```
-
-ここで重要なのが `dimension=1536` という数字です。
-これはOpenAIのモデル `text-embedding-3-small` が出力するベクトルの長さです。
-この数字が1つでもズレると、DBへの保存時に「次元が合いません」というエラーで確実に止まります。
-「なぜこの値にするのか」を意識せずにコピペすると、モデルを変えた時に必ずハマります。
-
-## Step 3: 動かしてみる
-
-実際にテキストをベクトル化して、Chroma（ローカル）に保存し、検索してみましょう。
-最小限のコードで動作を確認します。
-
-```python
-def get_embedding(text):
-    """テキストをベクトルに変換する関数"""
-    # 以前のモデル(ada-002)より安くて高性能なtext-embedding-3-smallを使用
-    response = client.embeddings.create(
-        input=[text],
-        model="text-embedding-3-small"
+    collection.upsert(
+        ids=[row[0] for row in rows],
+        embeddings=vectors,
+        documents=[row[1] for row in rows],
+        metadatas=[{"category": row[2]} for row in rows],
     )
-    return response.data[0].embedding
+    nearest = collection.query(query_embeddings=[query_vector], n_results=1)
+    filtered = collection.query(
+        query_embeddings=[query_vector], n_results=1, where={"category": "garden"}
+    )
+    print("最近傍:", nearest["documents"][0])
+    print("カテゴリ garden:", filtered["documents"][0])
 
-# テストデータの準備
-test_text = "AIブロガーのねぎは、RTX 4090を2枚使っています。"
-vector = get_embedding(test_text)
 
-# Chromaに保存
-collection = chroma_client.get_or_create_collection(name="test_collection")
-collection.add(
-    embeddings=[vector],
-    documents=[test_text],
-    ids=["id1"]
-)
+def search_pinecone(rows, vectors, query_vector):
+    from pinecone import Pinecone
 
-# 検索の実行
-query_text = "ねぎさんのPCスペックは？"
-query_vector = get_embedding(query_text)
+    client = Pinecone(api_key=os.environ["PINECONE_API_KEY"])
+    index = client.index(host=os.environ["PINECONE_INDEX_HOST"])
+    namespace = "vector-guide-demo"
+    index.upsert(
+        namespace=namespace,
+        vectors=[
+            {"id": row[0], "values": vector, "metadata": {"category": row[2]}}
+            for row, vector in zip(rows, vectors)
+        ],
+    )
+    matches = []
+    for attempt in range(5):
+        if attempt:
+            time.sleep(2)
+        matches = index.query(
+            namespace=namespace,
+            vector=query_vector,
+            top_k=1,
+            filter={"category": {"$eq": "garden"}},
+            include_metadata=True,
+        ).matches
+        if matches:
+            break
+    texts_by_id = {row[0]: row[1] for row in rows}
+    if not matches:
+        print("制限時間内に検索結果を取得できませんでした。")
+        return
+    for match in matches:
+        print(match.id, texts_by_id.get(match.id, "サンプル原文なし"))
 
-results = collection.query(
-    query_embeddings=[query_vector],
-    n_results=1
-)
 
-print(f"検索結果: {results['documents'][0][0]}")
-```
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--backend", choices=["chroma", "pinecone"], default="chroma")
+    args = parser.parse_args()
+    load_dotenv()
+    required = ["OPENAI_API_KEY"]
+    if args.backend == "pinecone":
+        required += ["PINECONE_API_KEY", "PINECONE_INDEX_HOST"]
+    missing = [key for key in required if not os.environ.get(key)]
+    if missing:
+        parser.error("未設定: " + ", ".join(missing))
 
-### 期待される出力
+    vectors = embeddings(OpenAI(), [row[1] for row in RECORDS] + [QUERY])
+    search = search_chroma if args.backend == "chroma" else search_pinecone
+    search(RECORDS, vectors[:-1], vectors[-1])
 
-```
-検索結果: AIブロガーのねぎは、RTX 4090を2枚使っています。
-```
 
-結果を見ると、質問の「PCスペック」という単語がデータに含まれていなくても、意味が近い文章を正しく抽出できていることがわかります。
-これがキーワード検索（Elasticsearchなど）との決定的な違いです。
+if __name__ == "__main__":
+    main()
+~~~
 
-## Step 4: 実用レベルにする
+~~~bash
+python vector_search.py
+# クラウド側も試す場合のみ
+python vector_search.py --backend pinecone
+~~~
 
-実務では、ただテキストを検索するだけでは不十分です。
-「2023年以降の記事だけを検索したい」「ユーザーIDがAの人だけのデータから探したい」といったフィルタリングが必要になります。
-メタデータを活用して、実用的なラッパークラスを作ってみましょう。
+Chroma のカテゴリ付き検索では `garden-01` の原文が表示されます。Chroma の [upsert](https://docs.trychroma.com/docs/collections/update-data) は同じIDを更新するので、サンプルを繰り返しても同じIDの古い本文が残りません。検索モデルを変えるときは、別コレクションで文書と検索文を同じモデルにそろえてください。OpenAI の `text-embedding-3-small` のデフォルト出力は **1536次元**です。
 
-```python
-class VectorSearchEngine:
-    def __init__(self, index_type="chroma"):
-        self.index_type = index_type
+## Step 4: クラウドで使うときの注意点
 
-    def upsert_data(self, doc_id, text, category):
-        vector = get_embedding(text)
-        metadata = {"category": category}
-
-        if self.index_type == "chroma":
-            collection.add(
-                embeddings=[vector],
-                documents=[text],
-                metadatas=[metadata],
-                ids=[doc_id]
-            )
-        else:
-            # Pineconeへの保存（upsert）
-            pinecone_index.upsert(
-                vectors=[{
-                    "id": doc_id,
-                    "values": vector,
-                    "metadata": {"text": text, "category": category}
-                }]
-            )
-
-    def search(self, query, category_filter=None):
-        query_vector = get_embedding(query)
-
-        if self.index_type == "chroma":
-            # Chromaでのフィルタリング
-            where_clause = {"category": category_filter} if category_filter else None
-            return collection.query(
-                query_embeddings=[query_vector],
-                n_results=2,
-                where=where_clause
-            )
-        else:
-            # Pineconeでのフィルタリング
-            filter_dict = {"category": {"$eq": category_filter}} if category_filter else None
-            return pinecone_index.query(
-                vector=query_vector,
-                top_k=2,
-                include_metadata=True,
-                filter=filter_dict
-            )
-
-# 実用例
-engine = VectorSearchEngine(index_type="pinecone")
-engine.upsert_data("news_01", "最新のGPUが発表されました", "hardware")
-engine.upsert_data("news_02", "新しいLLMがリリースされました", "software")
-
-# カテゴリを指定して検索
-res = engine.search("次世代のチップについて", category_filter="hardware")
-print(res)
-```
-
-このコードのポイントは、DBの差異をクラス内で吸収している点です。
-実務では、開発環境（Chroma）と本番環境（Pinecone）を環境変数ひとつで切り替えられるように設計しておくのが定石です。
-また、Pineconeではメタデータ自体に元のテキストを含める（`"metadata": {"text": text}`）のが一般的です。
-これは、Pinecone自体が元のテキストを保持する仕組みを持っていないため、検索結果から元の文章を復元するために必要だからです。
+- この例は Pinecone に原文を保存せず、返却IDからローカルの原文を引いています。実運用でも、アクセス制御された文書ストアからIDで取得する方法があります。原文をメタデータに含めるなら、その原文も Pinecone に送信されます。
+- Pinecone では、書き込み直後の検索に更新が反映されないことがあります。サンプルは検索だけを最大5回試しますが、既存IDが返っても最新の書き込みが反映された証拠にはなりません。更新直後の結果を保証する必要がある場合は、[データ反映の確認方法](https://docs.pinecone.io/guides/data/check-data-freshness)を使って反映を確認してください。
+- カテゴリフィルターは候補を絞るための機能です。これだけを利用者間のアクセス制御に使わないでください。
 
 ## よくあるトラブルと解決法
 
 | エラー内容 | 原因 | 解決策 |
 |-----------|------|--------|
-| `Dimension mismatch` | モデルの出力次元数とDBの設定が異なる | OpenAIなら1536、別モデルならその次元数を確認して設定 |
-| `API Key not found` | `.env`ファイルが読み込めていない | `load_dotenv()`を呼ぶ場所がAPI使用より後になっていないか確認 |
-| `Pinecone 401 Unauthorized` | APIキーが古いかリージョン設定がミス | Pineconeダッシュボードで最新のキーを発行し、リージョン名を確認 |
+| `Dimension mismatch` | モデルの出力次元数とDBの設定が異なる | この例は1536。モデルや出力設定を変えた場合は次元数を確認 |
+| `未設定` | 必要な環境変数が見つからない | `.env` の変数名と保存場所を確認 |
+| `Pinecone 401 Unauthorized` | APIキーが無効または対象プロジェクトが違う | キーとインデックスホストが同じプロジェクトのものか確認 |
 
 ## 次のステップ
 
@@ -274,7 +214,7 @@ Pineconeはこのハイブリッド検索をサポートしています。
 
 ### Q3: Pineconeは無料枠で十分ですか？それとも課金すべきですか？
 
-個人開発や小規模な社内ツールなら無料枠（Serverless）で十分です。ただし、インデックスを複数作りたい、あるいは100万件を超えるような商用サービスを構築する場合は、月額$20〜のStandardプランを検討してください。
+小規模な検証では Starter から始め、2GB の保存上限、最大5インデックス、月間読み書き上限を確認してください。2026年12月2日時点で Builder は月額20米ドル、Standard は月額最低50米ドルです。OpenAI の埋め込みAPI利用料は別です。
 
 ---
 
@@ -309,7 +249,7 @@ Pineconeはこのハイブリッド検索をサポートしています。
       "name": "Pineconeは無料枠で十分ですか？それとも課金すべきですか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "個人開発や小規模な社内ツールなら無料枠（Serverless）で十分です。ただし、インデックスを複数作りたい、あるいは100万件を超えるような商用サービスを構築する場合は、月額$20〜のStandardプランを検討してください。 ---"
+        "text": "小規模な検証では Starter から始め、2GB の保存上限、最大5インデックス、月間読み書き上限を確認してください。2026年12月2日時点で Builder は月額20米ドル、Standard は月額最低50米ドルです。OpenAI の埋め込みAPI利用料は別です。"
       }
     }
   ]
