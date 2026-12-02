@@ -15233,5 +15233,19 @@
     "image_path": "/images/posts/2026-12-02-whisper-transcription-microphone-guide-best-buy.jpg",
     "created_at": "2026-12-02T10:36:48.986006+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-02-vector-database-selection-chroma-pinecone-tutorial",
+    "title": "ChromaとPineconeで始めるベクトルデータベース選定と実装入門",
+    "url": "https://ai.negi-lab.com/posts/vector-database-selection-chroma-pinecone-tutorial/",
+    "category": "GUIDE",
+    "viral_tags": "#RAG #ベクトルデータベース",
+    "tweet_text": "RAG開発で「どのベクトルDBがいいか」の迷いに終止符。結論、開発はChromaでサクッと、本番はPineconeに逃がすのが運用負荷を最小化する最適解。\n\nOpenAIのtext-embedding-3-small（1536次元）を使い、ローカルとクラウドの両方でメタデータフィルタリングを実装するコードをまとめました。次元数不一致の落とし穴さえ回避すれば、RAGの構築は30分で終わります。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/og-default.png",
+    "created_at": "2026-12-02T15:35:03.082524+09:00",
+    "posted": false
   }
 ]
