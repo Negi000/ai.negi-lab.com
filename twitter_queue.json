@@ -15247,5 +15247,19 @@
     "image_path": "/images/og-default.png",
     "created_at": "2026-12-02T15:35:03.082524+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-02-friday-ai-agent-orchestration-review",
+    "title": "Friday 使い方とレビュー：Claude Codeを並列稼働させる自律型エージェントの真価",
+    "url": "https://ai.negi-lab.com/posts/friday-ai-agent-orchestration-review/",
+    "category": "TOOL",
+    "viral_tags": "#AIエージェント #業務効率化",
+    "tweet_text": "AIエージェントを1人で使わせるのはもう遅い。FridayはClaude CodeやCodexを「軍隊」のように並列稼働させるオーケストレーター。100ファイル規模のリファクタリングを数分で終わらせる破壊力がある。ただAPIコストも軍隊級。メモリ32GB以上の環境で、重い技術負債を一気に解消したいエンジニア向けの劇薬だ。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-02-friday-ai-agent-orchestration-review.jpg",
+    "created_at": "2026-12-02T19:28:56.673068+09:00",
+    "posted": false
   }
 ]
