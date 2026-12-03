@@ -15109,34 +15109,6 @@
     "posted": true
   },
   {
-    "article_id": "2026-12-02-nvidia-china-strategy-jensen-huang-testimony",
-    "title": "NVIDIAの中国市場における「デプロイ戦略」の成否は、今後のGPU供給量と我々が手にする演算コストに直結する。",
-    "url": "https://ai.negi-lab.com/posts/nvidia-china-strategy-jensen-huang-testimony/",
-    "category": "NEWS",
-    "viral_tags": "#NVIDIA #AI半導体",
-    "tweet_text": "NVIDIAジェンセン・ファン氏の議会証言から見えるAIハードウェアの分断。中国向けH20は計算性能をH100の20%に削りつつ、メモリ帯域を維持する「歪な最適化」の極致です。\n\n今後の開発者は、潤沢なリソースを前提にせず、制約下でスループットを稼ぐ「通信ボトルネックの隠蔽」や「低ビット量子化」の技術が必須になります。CUDAという共通言語が分断されるリスクに備えよ。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-02-nvidia-china-strategy-jensen-huang-testimony.jpg",
-    "created_at": "2026-12-02T00:36:52.891305+09:00",
-    "posted": false
-  },
-  {
-    "article_id": "2026-12-02-claude-code-ai-agent-team-hardware-guide",
-    "title": "Claude Codeを「チーム」で動かす最強環境｜RTX 4090 vs Mac比較・選び方ガイド",
-    "url": "https://ai.negi-lab.com/posts/claude-code-ai-agent-team-hardware-guide/",
-    "category": "MONEY",
-    "viral_tags": "#ClaudeCode #ローカルLLM",
-    "tweet_text": "Claude Codeを「チーム」で動かすなら、もはやVRAM 24GBが最低ライン。複数のエージェントを並列で自律動作させる実務では、RTX 4090かMac 64GB以上のメモリがないと待ち時間だけでコストが溶けます。API代に月数万払う前に、ローカルLLMを検証用に回せるハードへ投資するのが結局一番安上がり。仕事で使うなら妥協は禁物です。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/og-default.png",
-    "created_at": "2026-12-02T05:51:22.945793+09:00",
-    "posted": false
-  },
-  {
     "article_id": "2026-12-02-whisper-transcription-microphone-guide-best-buy",
     "title": "Whisper文字起こしを高速化するマイクおすすめ比較。失敗しない選び方と実務者の結論",
     "url": "https://ai.negi-lab.com/posts/whisper-transcription-microphone-guide-best-buy/",
