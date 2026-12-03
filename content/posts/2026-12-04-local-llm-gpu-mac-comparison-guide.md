@@ -1,7 +1,7 @@
 ---
 title: "ローカルLLM用GPUとMacの選び方：モデルのサイズから必要メモリを見積もる"
 date: 2026-12-04T00:00:00+09:00
-slug: "local-llm-gpu-mac-comparison-guide"
+slug: "local-llm-memory-sizing-gpu-mac-guide"
 description: "VRAM 8GB・16GBやMacのユニファイドメモリで試せる範囲と、70BモデルのFP16・4bitの違いを整理します。"
 cover:
   image: "/images/posts/2026-12-04-local-llm-gpu-mac-comparison-guide.jpg"
