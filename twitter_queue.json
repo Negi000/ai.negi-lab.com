@@ -15205,5 +15205,19 @@
     "image_path": "/images/posts/2026-12-03-claude-code-cursor-ai-coding-tutorial.jpg",
     "created_at": "2026-12-03T23:48:24.789285+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-04-python-rag-chromadb-tutorial-implementation",
+    "title": "RAG入門 PythonとChromaDBで自社文書検索を作る方法",
+    "url": "https://ai.negi-lab.com/posts/python-rag-chromadb-tutorial-implementation/",
+    "category": "GUIDE",
+    "viral_tags": "#RAG #Python実装",
+    "tweet_text": "RAGをLlamaIndexなどの魔法で実装して「精度が出ない」と悩むのはもう終わり。実務で勝つにはChromaDBとPythonで検索パイプラインを自作するのが最短ルートです。500文字のチャンク分割とメタデータ管理を1ファイルで完結させる具体コードを書きました。RTX 4090環境でなくても、OpenAI APIさえあれば数円で自分専用のAIナレッジベースが動かせます。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-04-python-rag-chromadb-tutorial-implementation.jpg",
+    "created_at": "2026-12-04T01:49:47.429974+09:00",
+    "posted": false
   }
 ]
