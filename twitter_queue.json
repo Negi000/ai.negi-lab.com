@@ -15109,48 +15109,6 @@
     "posted": true
   },
   {
-    "article_id": "2026-12-01-trophy-2-0-ai-lifecycle-marketing-review",
-    "title": "Trophy 2.0 レビュー ライフサイクルマーケティングをAIエージェントで自動化する",
-    "url": "https://ai.negi-lab.com/posts/trophy-2-0-ai-lifecycle-marketing-review/",
-    "category": "TOOL",
-    "viral_tags": "#AIマーケティング #個人開発",
-    "tweet_text": "B2Cアプリの離脱防止、まだ手動でワークフロー組んでる？Trophy 2.0はAIが自律的に「いつ・誰に・何を」送るか決める特化型エージェント。\n\n導入はSDKでイベント飛ばすだけ。Braze級の高度なCRMがエンジニア1人で運用可能。1000ユーザー超えたら手動のA/Bテストは捨てて、AIにゴールだけ与える方が継続率伸びます。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-01-trophy-2-0-ai-lifecycle-marketing-review.jpg",
-    "created_at": "2026-12-01T13:57:37.099059+09:00",
-    "posted": false
-  },
-  {
-    "article_id": "2026-12-01-ai-agent-docker-sandbox-tutorial",
-    "title": "AIエージェントの安全な実行環境をDockerサンドボックスで構築する方法",
-    "url": "https://ai.negi-lab.com/posts/ai-agent-docker-sandbox-tutorial/",
-    "category": "GUIDE",
-    "viral_tags": "#AIエージェント #Python",
-    "tweet_text": "AIエージェントにコード実行を任せるならDockerサンドボックス自前構築が正解。\nE2Bも良いけど、1回数円のAPI代だけで無限に回せるコストメリットは大きい。\nnetwork_disabled=Trueで物理的にデータ漏洩を防ぎつつ、mem_limitでリソース枯渇を回避。\n実務で使える「安全な実行環境」の作り方をコード付きで解説しました。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/og-default.png",
-    "created_at": "2026-12-01T16:32:21.826490+09:00",
-    "posted": false
-  },
-  {
-    "article_id": "2026-12-01-one-ai-agent-trust-layer-review",
-    "title": "One AIエージェントの安全性を担保する「信頼レイヤー」の使い方",
-    "url": "https://ai.negi-lab.com/posts/one-ai-agent-trust-layer-review/",
-    "category": "TOOL",
-    "viral_tags": "#AIAgent #Python",
-    "tweet_text": "AIエージェントに「rm -rf」を打たせないための必須級ツール「One」を検証。\nプロンプトで「削除禁止」と書く時代は終わり、これからは信頼レイヤーで物理的に遮断するのが正解。\n既存のLangChainに数行足すだけで、高リスク操作に人間側の承認を挟める。\n本番投入を目指すエンジニアなら、この手のガードレール実装は避けて通れない。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-01-one-ai-agent-trust-layer-review.jpg",
-    "created_at": "2026-12-01T18:51:49.390853+09:00",
-    "posted": false
-  },
-  {
     "article_id": "2026-12-02-nvidia-china-strategy-jensen-huang-testimony",
     "title": "NVIDIAの中国市場における「デプロイ戦略」の成否は、今後のGPU供給量と我々が手にする演算コストに直結する。",
     "url": "https://ai.negi-lab.com/posts/nvidia-china-strategy-jensen-huang-testimony/",
