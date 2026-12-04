@@ -1,36 +1,6 @@
 {
   "items": [
     {
-      "source": "Google News",
-      "title": "人気テーマ株速報：Artificial Intelligence大幅高 華虹半導体などが注目＝香港株 - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZG9ReG14SlB5ZVh6Q1Z5dno1SU9la3BJNE9RRWJHbHJZSmVUYlFxbXg2cktGM200ei0zY0EycDNkalZ1Y0h1em9udUdxZEZnTGg4VTVBNHZOOTdpZGxKVDFiVzNGZDh1ejB6Q3hiWkhnSU9Od25tNGVBQ2JfLWg0QzRCZDBBVGtvNk5iSndIX0h0N09QZ1hla1NJWkVCQXdzdlZuM29OaU94NS1SblZ4Tg?oc=5",
-      "primary_category": "NEWS",
-      "possible_categories": [
-        "NEWS"
-      ],
-      "published": "Fri, 27 Nov 2026 08:07:13 GMT",
-      "summary": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxOZG9ReG14SlB5ZVh6Q1Z5dno1SU9la3BJNE9RRWJHbHJZSmVUYlFxbXg2cktGM200ei0zY0EycDNkalZ1Y0h1em9udUdxZEZnTGg4VTVBNHZOOTdpZGxKVDFiVzNGZDh1ejB6Q3hiWkhnSU9Od25tNGVBQ2JfLWg0QzRCZDBBVGtvNk5iSndIX0h0N09QZ1hla1NJWkVCQXdzdlZuM29OaU94NS1SblZ4Tg?oc=5\" target=\"_blank\">人気テーマ株速報：Artificial Intelligence大幅高 華虹半導体などが注目＝香港株</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">Moomoo</font>",
-      "extra": {
-        "revenue_score": 0
-      },
-      "collected_at": "2026-11-27T21:00:48"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "Form Action Store",
-      "url": "https://www.producthunt.com/products/form-action-store",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> Discover, create and grow with powerful digital tools. </p> <p> <a href=\"https://www.producthunt.com/products/form-action-store?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1332478?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 0
-      },
-      "collected_at": "2026-11-27T21:00:49"
-    },
-    {
       "source": "Product Hunt",
       "title": "Spark AI",
       "url": "https://www.producthunt.com/products/spark-ai-7",
@@ -1653,23 +1623,6 @@
     },
     {
       "source": "Product Hunt",
-      "title": "AI Mobile Testing",
-      "url": "https://www.producthunt.com/products/qa-tech",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "MONEY",
-        "NEWS",
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> QA agents test and verify your app before every release </p> <p> <a href=\"https://www.producthunt.com/products/qa-tech?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1338738?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 3
-      },
-      "collected_at": "2026-12-04T19:36:55"
-    },
-    {
-      "source": "Product Hunt",
       "title": "Pictory",
       "url": "https://www.producthunt.com/products/pictory",
       "primary_category": "TOOL",
@@ -1697,7 +1650,84 @@
         "revenue_score": 0
       },
       "collected_at": "2026-12-04T19:36:55"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "ethanplusai/sellbird",
+      "url": "https://github.com/ethanplusai/sellbird",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "extra": {
+        "stars_today": "306 stars today"
+      },
+      "collected_at": "2026-12-04T23:29:59"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "vllm-project/vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "extra": {
+        "stars_today": "88 stars today"
+      },
+      "collected_at": "2026-12-04T23:29:59"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "airbytehq/airbyte",
+      "url": "https://github.com/airbytehq/airbyte",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "MONEY",
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "Open-source data movement for ELT pipelines and AI agents — from APIs, databases & files to warehouses, lakes, and AI applications. Both self-hosted and Cloud.",
+      "extra": {
+        "stars_today": "5 stars today"
+      },
+      "collected_at": "2026-12-04T23:29:59"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "MONEY"
+      ],
+      "published": "Fri, 04 Dec 2026 13:00:00 +0000",
+      "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "extra": {
+        "revenue_score": 6
+      },
+      "collected_at": "2026-12-04T23:29:59"
+    },
+    {
+      "source": "Product Hunt",
+      "title": "Zeniscan",
+      "url": "https://www.producthunt.com/products/zeniscan",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "MONEY",
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "<p> Accessibility risk scan & AI agent readiness, in 5 minutes </p> <p> <a href=\"https://www.producthunt.com/products/zeniscan?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1333246?app_id=339\">Link</a> </p>",
+      "extra": {
+        "revenue_score": 6
+      },
+      "collected_at": "2026-12-04T23:30:00"
     }
   ],
-  "updated_at": "2026-12-04T19:36:58.637150+09:00"
+  "updated_at": "2026-12-04T23:30:04.013429+09:00"
 }

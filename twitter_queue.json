@@ -15233,5 +15233,19 @@
     "image_path": "/images/posts/2026-12-04-ai-mobile-testing-qa-tech-comprehensive-review.jpg",
     "created_at": "2026-12-04T19:37:25.313186+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-04-claude-code-cursor-ai-coding-workflow",
+    "title": "Claude CodeとCursorを使い分ける最強のAIコーディング環境構築ガイド",
+    "url": "https://ai.negi-lab.com/posts/claude-code-cursor-ai-coding-workflow/",
+    "category": "GUIDE",
+    "viral_tags": "#ClaudeCode #Cursor",
+    "tweet_text": "Claude CodeとCursorの併用が今の開発環境の正解です。設計はCursorのComposerで、環境構築・テスト・Git操作はClaude Codeに丸投げ。1タスク数ドル飛ぶこともありますが、エラーを自律的に修正してテストを通すまでの速さは異常。M2/M3 Macにuvを入れる構成が最も体験良い。API代をケチらず、実務の雑務をAIエージェントに溶かしたい人向け。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-04-claude-code-cursor-ai-coding-workflow.jpg",
+    "created_at": "2026-12-04T23:33:43.772623+09:00",
+    "posted": false
   }
 ]
