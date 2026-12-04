@@ -15261,5 +15261,19 @@
     "image_path": "/images/posts/2026-12-05-airbyte-self-hosted-server-guide-for-ai-agent.jpg",
     "created_at": "2026-12-05T02:44:29.077152+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-05-sellbird-ai-outreach-hardware-guide",
+    "title": "Sellbird比較レビュー：AI営業自動化を自前で構築するためのPC選びと失敗しない注意点",
+    "url": "https://ai.negi-lab.com/posts/sellbird-ai-outreach-hardware-guide/",
+    "category": "MONEY",
+    "viral_tags": "#Sellbird #業務効率化",
+    "tweet_text": "GitHubで話題のSellbird、自前のLLM APIで営業自動化するなら最強の選択肢。ただ、ブラウザ操作とLLM処理が並行して走るからメモリ16GBじゃ全然足りない。実務で回すならVRAM 16GBのRTX 4060 Tiかメモリ36GB以上のMacが最低ライン。API代を気にする前に、まずは止まらない足回りに投資すべき。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-05-sellbird-ai-outreach-hardware-guide.jpg",
+    "created_at": "2026-12-05T05:33:00.164681+09:00",
+    "posted": false
   }
 ]
