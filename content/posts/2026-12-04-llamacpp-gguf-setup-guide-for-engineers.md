@@ -32,12 +32,7 @@ tags:
 
 ## 先に確認するスペック・料金
 
-ローカルLLMの世界では、CPUの計算性能よりも「メモリ（VRAM）の容量と帯域」がすべてを決めます。
-Windowsユーザーなら、NVIDIA製のGPUが事実上の標準です。RTX 3060 12GB、あるいはRTX 4060 Ti 16GBが「安く始めたい」エンジニアにとっての最低ラインといえます。VRAM 8GB以下でも動きますが、モデルを量子化（軽量化）しても一部がメインメモリにはみ出し、推論速度が1秒間に1〜2文字程度まで落ち込むため、仕事で使うにはストレスが溜まるはずです。
-
-Macユーザーの場合、Apple Silicon（M1/M2/M3/M4）搭載モデルであれば非常に有利です。MacはメインメモリをGPUと共有する「ユニファイドメモリ」構造のため、32GB以上のメモリを積んでいれば、Windowsで数枚のGPUを積まなければ動かないような巨大なモデルも動かせます。
-
-コスト面では、API利用料のような従量課金は一切発生しません。かかるのは電気代と、最初にハードウェアを揃える初期投資だけです。例えば、RTX 4090（2枚挿しで約60万円）を導入すれば、GPT-4に近い性能を持つ70Bクラスのモデルを、レスポンス秒間10〜20トークン（人間が読むより速い速度）で回し続けることが可能です。APIで月額数万円払っているなら、1年でペイする計算になります。
+まず手持ちのPCで小さな量子化モデルを試してください。必要なメモリと実際の速度は、モデルファイルのサイズ、文脈長、CPU・GPUの構成で変わります。MacのユニファイドメモリはOSやほかのアプリとも共有します。推論はローカルで行えますが、費用比較には電気代、機器代、環境を整える時間も含めてください。
 
 ## なぜこの方法を選ぶのか
 
@@ -75,7 +70,7 @@ Windowsで「CUDAがない」と怒られる場合、NVIDIAの公式サイトか
 
 llama.cppはモデルファイル（GGUF形式）を別途用意する必要があります。今回は現在最もバランスが良いとされる「Llama-3-8B-Instruct」を例にします。
 
-自分で量子化するのは手間がかかるため、まずはコミュニティが配布している量子化済みモデルを利用しましょう。Hugging Faceで「Bartowski Llama-3-8B-Instruct-GGUF」などを検索し、`Files and versions` タブからダウンロードします。
+この例では[QuantFactoryが配布するGGUF](https://huggingface.co/QuantFactory/Meta-Llama-3-8B-Instruct-GGUF/blob/main/Meta-Llama-3-8B-Instruct.Q4_K_M.gguf)を使います。再配布や商用利用の前に、元モデルと配布元の条件を確認してください。
 
 どの量子化ビット数を選ぶべきか、私の基準は以下の通りです。
 - **Q4_K_M:** 迷ったらこれ。精度とサイズのバランスが最高。
@@ -83,16 +78,14 @@ llama.cppはモデルファイル（GGUF形式）を別途用意する必要が�
 - **IQ3_M:** VRAMが極端に少ない（6GB以下）場合に使用。
 
 ```bash
-# huggingface-cliを使うとダウンロードが楽です
-pip install huggingface_hub
+# Python環境にHugging Face Hub CLIをインストール
+python -m pip install --upgrade huggingface_hub
 
-# Llama-3-8BのQ4_K_Mモデルをダウンロード
-huggingface-cli download mradermacher/Llama-3-8B-Instruct-GGUF \
-  Llama-3-8B-Instruct.Q4_K_M.gguf \
-  --local-dir . --local-dir-use-symlinks False
+# bash・PowerShell共通。カレントディレクトリへ保存
+hf download QuantFactory/Meta-Llama-3-8B-Instruct-GGUF Meta-Llama-3-8B-Instruct.Q4_K_M.gguf --local-dir .
 ```
 
-このコマンドで、カレントディレクトリに約5GBのモデルファイルが保存されます。
+手順の詳細は[公式CLIガイド](https://huggingface.co/docs/huggingface_hub/package_reference/cli)を参照してください。モデルは数GBあるため、保存先の空き容量を確認してください。
 
 ## Step 3: 動かしてみる
 
@@ -100,27 +93,22 @@ huggingface-cli download mradermacher/Llama-3-8B-Instruct-GGUF \
 
 ```bash
 # llama-cliを使用して対話モードを起動
-llama-cli -m Llama-3-8B-Instruct.Q4_K_M.gguf \
-  -n 512 \
-  --color \
-  -i \
-  -ngl 99 \
-  -p "あなたは優秀なエンジニアです。日本語で答えてください。"
+llama-cli -m Meta-Llama-3-8B-Instruct.Q4_K_M.gguf -cnv -c 2048 -n 512 -ngl 99 -p "日本語で、昨日の残りご飯を使う献立を提案してください。"
 ```
 
 ### パラメータの解説
 - `-m`: モデルファイルのパス。
 - `-n`: 生成する最大トークン数。512程度が検証には適しています。
-- `-i`: インタラクティブモード。チャット形式で対話できます。
-- `-ngl 99`: **最重要設定**。GPUにオフロードするレイヤー数です。99を指定しておけば、モデルの全レイヤーをVRAMに載せようと試みます。VRAMが足りない場合は、自動で載る分だけがGPUに割り振られます。
-- `-c 8192`: コンテキストサイズ（記憶できる長さ）。デフォルトは512と短いことが多いので、実用時は8192以上を指定するのが一般的です。
+- `-cnv`: 対話モード。
+- `-ngl 99`: **最重要設定**。GPUにオフロードするレイヤー数です。99を指定しておけば、モデルの全レイヤーをVRAMに載せようと試みます。収まらない場合はGPUに渡すレイヤー数や `-c` を下げて試してください。
+- `-c 2048`: 初回確認用の文脈長。長くするとメモリ消費も増えます。
 
 ### 期待される出力
 ```text
 > 昨日の晩御飯の献立を考えて
 優秀なエンジニアとして、効率的で栄養バランスの取れた献立を提案します...
 ```
-私のRTX 4090環境では、この規模のモデルなら一瞬で（約100 tokens/sec）出力が完了します。もし1文字ずつゆっくり出てくるようなら、`-ngl` が効いていないか、VRAM不足を疑ってください。
+生成が遅いときは、起動ログでGPUへ渡したレイヤー数を確認してください。速度は実機で測定し、文字数とトークン数は混同しないようにします。
 
 ## Step 4: 実用レベルにする（サーバー化とPython連携）
 
@@ -128,10 +116,7 @@ CLIで動かせるようになったら、次は「APIサーバー」として�
 
 ```bash
 # サーバーモードで起動
-llama-server -m Llama-3-8B-Instruct.Q4_K_M.gguf \
-  --port 8080 \
-  -ngl 99 \
-  -c 8192
+llama-server -m Meta-Llama-3-8B-Instruct.Q4_K_M.gguf --host 127.0.0.1 --port 8080 -ngl 99 -c 2048
 ```
 
 この状態で、`http://localhost:8080` にOpenAI互換のAPIエンドポイントが立ち上がります。これを利用して、Pythonから呼び出すコードを書きましょう。
@@ -196,7 +181,7 @@ if __name__ == "__main__":
    Llama 3以外にも、日本語に強い「Gemma-2-9b-it」や、コーディングに特化した「DeepSeek-Coder」など、GGUF形式で公開されているモデルは無数にあります。タスクに応じて最適なモデルを切り替える経験を積むと、ローカル運用の楽しさが倍増します。
 
 3. **コンテキストサイズの限界に挑む**:
-   llama.cppの強みは、`-c` パラメータでコンテキストサイズを柔軟に変えられることです。16GBのVRAMがあれば、32kや64kといった長いドキュメントを一度に読み込ませることも可能です。ただし、コンテキストを増やすほどKVキャッシュ（メモリ）を消費するため、そのバランス調整をマスターすることが、実務レベルへの近道になります。
+   llama.cppの強みは、`-c` パラメータでコンテキストサイズを柔軟に変えられることです。使える文脈長はモデルの仕様と利用可能なメモリに依存します。ただし、コンテキストを増やすほどKVキャッシュ（メモリ）を消費するため、そのバランス調整をマスターすることが、実務レベルへの近道になります。
 
 ## よくある質問
 
@@ -206,25 +191,19 @@ if __name__ == "__main__":
 
 ### Q2: OpenAI APIと比較して精度はどうですか？
 
-モデルによります。7B〜8BクラスはGPT-3.5と同等か、特定のタスクではそれ以上です。しかし、GPT-4クラスの論理的思考を求めるなら、70B以上のモデル（Llama-3-70B）をQ4量子化で動かす必要があります。これにはVRAMが40GB以上必要になります。
+精度はモデルと作業内容によります。パラメータ数だけで特定のクラウドモデルと同等とは言えません。実際の質問やコードで正答率と手直しの量を比較してください。
 
 ### Q3: Pythonから使うときに llama-cpp-python を使わないのはなぜですか？
 
 llama-cpp-pythonはインストール時のビルド設定（CMakeのフラグなど）で初心者が最もつまづきやすいポイントだからです。まずは `llama-server` で疎通を確認し、API経由で触る方が開発体験が安定します。慣れてからライブラリ導入を検討してください。
 
 ---
-**1. X投稿用ツイート本文 (TWEET_TEXT)**
-**2. アフィリエイト商品情報 (AFFILIATE_CONTEXT)**
-
-**3. SNS拡散用ハッシュタグ (HASHTAGS)**
-**4. SEOタグ (SEO_TAGS)**
-**5. URLスラッグ (SLUG)**
 
 {{< rawhtml >}}
 <div style="border:1px solid #e0e0e0;border-radius:8px;padding:16px;margin:20px 0;background:#fafafa">
 <p style="margin:0 0 4px;font-size:13px;color:#888">📦 この記事に関連する商品（楽天メインで価格確認）</p>
 <strong style="font-size:16px">RTX 4060 Ti 16GB</strong>
-<p style="color:#555;margin:8px 0;font-size:14px">VRAM 16GBでローカルLLM入門に現実的。8Bモデルが余裕で全載りします。</p>
+<p style="color:#555;margin:8px 0;font-size:14px">VRAM 16GBの参考機種。必要容量はモデルと設定によって変わります。</p>
 <div style="display:flex;gap:8px;flex-wrap:wrap">
 <a href="https://hb.afl.rakuten.co.jp/hgc/5000cbfd.5f52567b.5000cbff.924460a4/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRTX%25204060%2520Ti%252016GB%2F&m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRTX%25204060%2520Ti%252016GB%2F" target="_blank" rel="noopener sponsored" style="padding:10px 18px;background:#bf0000;color:#fff;text-decoration:none;border-radius:4px;font-size:14px;font-weight:bold">楽天で価格を見る</a>
 <a href="https://www.amazon.co.jp/s?k=RTX%204060%20Ti%2016GB&tag=negi3939-22" target="_blank" rel="noopener sponsored" style="padding:8px 16px;background:#ff9900;color:#fff;text-decoration:none;border-radius:4px;font-size:13px;font-weight:bold">Amazonでも確認</a>
@@ -251,7 +230,7 @@ llama-cpp-pythonはインストール時のビルド設定（CMakeのフラグ�
       "name": "メモリ8GBのMacBook Airでも動きますか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "動きますが、かなり工夫が必要です。モデルは「3B」クラス（Llama-3.2-3Bなど）を選び、量子化はQ4KM以下にしてください。ブラウザ（Chromeなど）を閉じ、OSのメモリ負荷を下げた状態で動かすのがコツです。"
+        "text": "動きますが、かなり工夫が必要です。モデルは「3B」クラス（Llama-3.2-3Bなど）を選び、量子化はQ4_K_M以下にしてください。ブラウザ（Chromeなど）を閉じ、OSのメモリ負荷を下げた状態で動かすのがコツです。"
       }
     },
     {
@@ -259,7 +238,7 @@ llama-cpp-pythonはインストール時のビルド設定（CMakeのフラグ�
       "name": "OpenAI APIと比較して精度はどうですか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "モデルによります。7B〜8BクラスはGPT-3.5と同等か、特定のタスクではそれ以上です。しかし、GPT-4クラスの論理的思考を求めるなら、70B以上のモデル（Llama-3-70B）をQ4量子化で動かす必要があります。これにはVRAMが40GB以上必要になります。"
+        "text": "精度はモデルと作業内容によります。パラメータ数だけで特定のクラウドモデルと同等とは言えません。実際の質問やコードで正答率と手直しの量を比較してください。"
       }
     },
     {
@@ -267,7 +246,7 @@ llama-cpp-pythonはインストール時のビルド設定（CMakeのフラグ�
       "name": "Pythonから使うときに llama-cpp-python を使わないのはなぜですか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "llama-cpp-pythonはインストール時のビルド設定（CMakeのフラグなど）で初心者が最もつまづきやすいポイントだからです。まずは llama-server で疎通を確認し、API経由で触る方が開発体験が安定します。慣れてからライブラリ導入を検討してください。 --- 1. X投稿用ツイート本文 (TWEETTEXT) 2. アフィリエイト商品情報 (AFFILIATECONTEXT) 3. SNS拡散用ハッシュタグ (HASHTAGS) 4. SEOタグ (SEOTAGS) 5. URLスラッグ (SLUG) {{< rawhtml >}} <div style=\"border:1px solid #e0e0e0;border-radius:8px;padding:16px;margin:20px 0;background:#fafafa\"> <p style=\"margin:0 0 4px;font-size:13px;color:#888\">📦 この記事に関連する商品（楽天メインで価格確認）</p> <strong style=\"font-size:16px\">RTX 4060 Ti 16GB</strong> <p style=\"color:#555;margin:8px 0;font-size:14px\">VRAM 16GBでローカルLLM入門に現実的。8Bモデルが余裕で全載りします。</p> <div style=\"display:flex;gap:8px;flex-wrap:wrap\"> <a href=\"https://hb.afl.rakuten.co.jp/hgc/5000cbfd.5f52567b.5000cbff.924460a4/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRTX%25204060%2520Ti%252016GB%2F&m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FRTX%25204060%2520Ti%252016GB%2F\" target=\"blank\" rel=\"noopener sponsored\" style=\"padding:10px 18px;background:#bf0000;color:#fff;text-decoration:none;border-radius:4px;font-size:14px;font-weight:bold\">楽天で価格を見る</a> <a href=\"https://www.amazon.co.jp/s?k=RTX%204060%20Ti%2016GB&tag=negi3939-22\" target=\"blank\" rel=\"noopener sponsored\" style=\"padding:8px 16px;background:#ff9900;color:#fff;text-decoration:none;border-radius:4px;font-size:13px;font-weight:bold\">Amazonでも確認</a> </div> <p style=\"margin:8px 0 0;font-size:11px;color:#aaa\">※アフィリエイトリンクを含みます</p> </div> {{< /rawhtml >}} ---"
+        "text": "llama-cpp-pythonはインストール時のビルド設定（CMakeのフラグなど）で初心者が最もつまづきやすいポイントだからです。まずは llama-server で疎通を確認し、API経由で触る方が開発体験が安定します。慣れてからライブラリ導入を検討してください。"
       }
     }
   ]
