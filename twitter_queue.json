@@ -15275,5 +15275,19 @@
     "image_path": "/images/posts/2026-12-05-docker-sandbox-ai-agent-tutorial.jpg",
     "created_at": "2026-12-05T07:09:29.935148+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-05-apple-silicon-mlx-local-llm-guide",
+    "title": "MLX 使い方 Apple Silicon ローカルLLM 入門",
+    "url": "https://ai.negi-lab.com/posts/apple-silicon-mlx-local-llm-guide/",
+    "category": "GUIDE",
+    "viral_tags": "#ローカルLLM #AppleSilicon",
+    "tweet_text": "Apple SiliconのMacを眠らせておくのは勿体ない。MLXを使えばLlama 3 8Bクラスが40 tokens/sec超えで爆速。16GBメモリあれば誰でも「自分専用の機密保持AI」が手に入る。API代は￥0。メモリさえ積めば数十万円のGPU搭載PCに匹敵する推論環境が作れる。環境構築からストリーミング実装まで徹底解説。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-05-apple-silicon-mlx-local-llm-guide.jpg",
+    "created_at": "2026-12-05T08:40:02.862283+09:00",
+    "posted": false
   }
 ]
