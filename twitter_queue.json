@@ -15275,5 +15275,19 @@
     "image_path": "/images/posts/2026-12-05-sellbird-ai-outreach-hardware-guide.jpg",
     "created_at": "2026-12-05T05:33:00.164681+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-05-docker-sandbox-ai-agent-tutorial",
+    "title": "Dockerで構築するAIエージェント専用サンドボックスの作り方",
+    "url": "https://ai.negi-lab.com/posts/docker-sandbox-ai-agent-tutorial/",
+    "category": "GUIDE",
+    "viral_tags": "#AIエージェント #Python",
+    "tweet_text": "AIエージェントにコード実行させるならDockerサンドボックス一択。\n「os.remove('/')」を叩かれても死なない環境をPython SDKで作る。\nNetwork=noneで外部通信を遮断し、Mem/CPU制限で暴走を抑え込むのが実務の鉄則。\nGPT-4oやClaude 3.5にセルフデバッグさせる仕組みまで構築。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-05-docker-sandbox-ai-agent-tutorial.jpg",
+    "created_at": "2026-12-05T07:09:29.935148+09:00",
+    "posted": false
   }
 ]
