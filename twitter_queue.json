@@ -15247,5 +15247,19 @@
     "image_path": "/images/posts/2026-12-04-gemini-4-live-translate-pixel-9-pro-guide.jpg",
     "created_at": "2026-12-04T05:58:58.947877+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-04-llamacpp-gguf-setup-guide-for-engineers",
+    "title": "llama.cpp 使い方とGGUF量子化の基本",
+    "url": "https://ai.negi-lab.com/posts/llamacpp-gguf-setup-guide-for-engineers/",
+    "category": "GUIDE",
+    "viral_tags": "#ローカルLLM #エンジニア",
+    "tweet_text": "ローカルLLMを仕事で使うならOllamaも良いですが、llama.cppを直接叩くのが最強です。\n\nVRAM 16GBあればLlama-3-8Bが爆速で動き、API代は一生無料。GPUレイヤーを指定する -ngl 99 の設定ひとつで、推論速度が10倍以上変わります。\n\nPythonからOpenAI互換APIとして呼び出す構成なら、既存のコードも数行書き換えるだけでローカル化が完了。ネット不要の爆速AI環境を30分で構築しましょう。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-04-llamacpp-gguf-setup-guide-for-engineers.jpg",
+    "created_at": "2026-12-04T09:48:02.988813+09:00",
+    "posted": false
   }
 ]
