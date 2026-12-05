@@ -15275,5 +15275,19 @@
     "image_path": "/images/posts/2026-12-05-apple-silicon-mlx-local-llm-guide.jpg",
     "created_at": "2026-12-05T08:40:02.862283+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-05-decepticon-autonomous-hacking-agent-review",
+    "title": "Decepticon 自律型ハッキングエージェントによるレッドチーム演習の自動化",
+    "url": "https://ai.negi-lab.com/posts/decepticon-autonomous-hacking-agent-review/",
+    "category": "TOOL",
+    "viral_tags": "#サイバーセキュリティ #AIエージェント",
+    "tweet_text": "自律型ハッキングエージェント「Decepticon」の進化が凄まじい。LLMがNmapやMetasploitを操り、自ら侵入経路を思考して攻撃を組み立てる。\n従来のスキャナーとの決定的な違いは「文脈の理解」にあり。ただしGPT-4o等のAPIコストと破壊的挙動のリスクは無視できない。\nローカルLLM＋VRAM 48GB環境で外部漏洩を防ぎつつ回すのが、実務的なレッドチーム演習の最適解になりそう。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-05-decepticon-autonomous-hacking-agent-review.jpg",
+    "created_at": "2026-12-05T11:53:05.519781+09:00",
+    "posted": false
   }
 ]
