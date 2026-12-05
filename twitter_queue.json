@@ -15303,5 +15303,19 @@
     "image_path": "/images/posts/2026-12-06-local-llm-gpu-mac-comparison-guide.jpg",
     "created_at": "2026-12-06T05:08:28.894883+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-06-ai-agent-docker-sandbox-tutorial",
+    "title": "DockerでAIエージェント用実行環境を安全に構築する方法",
+    "url": "https://ai.negi-lab.com/posts/ai-agent-docker-sandbox-tutorial/",
+    "category": "GUIDE",
+    "viral_tags": "#AIエージェント #Python",
+    "tweet_text": "AIエージェントにコードを書かせるなら、Dockerサンドボックス化は必須。自分の環境変数を抜かれたり、ファイルを全消去されるリスクを「network_disabled=True」とメモリ制限で物理的に遮断する。月額課金のクラウド型もいいが、自前なら無料かつセキュアに無限試行できる。RTX4090環境でなくても、古いPCを専用サーバーにするのが賢い選択。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-06-ai-agent-docker-sandbox-tutorial.jpg",
+    "created_at": "2026-12-06T07:00:33.603954+09:00",
+    "posted": false
   }
 ]
