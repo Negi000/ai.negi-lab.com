@@ -15275,5 +15275,19 @@
     "image_path": "/images/posts/2026-12-05-nvidia-sec-filing-governance-issue-huang.jpg",
     "created_at": "2026-12-05T20:46:16.519535+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-06-local-llm-hardware-guide-rtx-vs-mac",
+    "title": "Claudeの制限を回避して自由な開発環境を！ローカルLLM構築用RTX・Mac比較と選び方",
+    "url": "https://ai.negi-lab.com/posts/local-llm-hardware-guide-rtx-vs-mac/",
+    "category": "MONEY",
+    "viral_tags": "#ローカルLLM #エンジニア",
+    "tweet_text": "ClaudeやGPT-4oの「回答拒否」に疲れたエンジニアは、今すぐローカルLLM環境を整えるべき。VRAM 16GB以上のRTX 4060 Tiか、メモリ32GB以上のMacがあれば、検閲なしのLlama 3やGemmaが爆速で動く。\n実務で使うなら、チップの速さより「VRAM容量」が全て。8GBモデルを買うと確実に後悔する。予算別のおすすめ構成を実機ベースで比較しました。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-06-local-llm-hardware-guide-rtx-vs-mac.jpg",
+    "created_at": "2026-12-06T02:46:40.266414+09:00",
+    "posted": false
   }
 ]
