@@ -15109,48 +15109,6 @@
     "posted": true
   },
   {
-    "article_id": "2026-12-05-sellbird-ai-outreach-hardware-guide",
-    "title": "Sellbird比較レビュー：AI営業自動化を自前で構築するためのPC選びと失敗しない注意点",
-    "url": "https://ai.negi-lab.com/posts/sellbird-ai-outreach-hardware-guide/",
-    "category": "MONEY",
-    "viral_tags": "#Sellbird #業務効率化",
-    "tweet_text": "GitHubで話題のSellbird、自前のLLM APIで営業自動化するなら最強の選択肢。ただ、ブラウザ操作とLLM処理が並行して走るからメモリ16GBじゃ全然足りない。実務で回すならVRAM 16GBのRTX 4060 Tiかメモリ36GB以上のMacが最低ライン。API代を気にする前に、まずは止まらない足回りに投資すべき。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-05-sellbird-ai-outreach-hardware-guide.jpg",
-    "created_at": "2026-12-05T05:33:00.164681+09:00",
-    "posted": false
-  },
-  {
-    "article_id": "2026-12-05-docker-sandbox-ai-agent-tutorial",
-    "title": "Dockerで構築するAIエージェント専用サンドボックスの作り方",
-    "url": "https://ai.negi-lab.com/posts/docker-sandbox-ai-agent-tutorial/",
-    "category": "GUIDE",
-    "viral_tags": "#AIエージェント #Python",
-    "tweet_text": "AIエージェントにコード実行させるならDockerサンドボックス一択。\n「os.remove('/')」を叩かれても死なない環境をPython SDKで作る。\nNetwork=noneで外部通信を遮断し、Mem/CPU制限で暴走を抑え込むのが実務の鉄則。\nGPT-4oやClaude 3.5にセルフデバッグさせる仕組みまで構築。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-05-docker-sandbox-ai-agent-tutorial.jpg",
-    "created_at": "2026-12-05T07:09:29.935148+09:00",
-    "posted": false
-  },
-  {
-    "article_id": "2026-12-05-apple-silicon-mlx-local-llm-guide",
-    "title": "MLX 使い方 Apple Silicon ローカルLLM 入門",
-    "url": "https://ai.negi-lab.com/posts/apple-silicon-mlx-local-llm-guide/",
-    "category": "GUIDE",
-    "viral_tags": "#ローカルLLM #AppleSilicon",
-    "tweet_text": "Apple SiliconのMacを眠らせておくのは勿体ない。MLXを使えばLlama 3 8Bクラスが40 tokens/sec超えで爆速。16GBメモリあれば誰でも「自分専用の機密保持AI」が手に入る。API代は￥0。メモリさえ積めば数十万円のGPU搭載PCに匹敵する推論環境が作れる。環境構築からストリーミング実装まで徹底解説。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-05-apple-silicon-mlx-local-llm-guide.jpg",
-    "created_at": "2026-12-05T08:40:02.862283+09:00",
-    "posted": false
-  },
-  {
     "article_id": "2026-12-05-decepticon-autonomous-hacking-agent-review",
     "title": "Decepticon 自律型ハッキングエージェントによるレッドチーム演習の自動化",
     "url": "https://ai.negi-lab.com/posts/decepticon-autonomous-hacking-agent-review/",
