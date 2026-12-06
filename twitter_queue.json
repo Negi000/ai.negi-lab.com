@@ -15109,34 +15109,6 @@
     "posted": true
   },
   {
-    "article_id": "2026-12-04-claude-code-cursor-ai-coding-workflow",
-    "title": "Claude CodeとCursorを使い分ける最強のAIコーディング環境構築ガイド",
-    "url": "https://ai.negi-lab.com/posts/claude-code-cursor-ai-coding-workflow/",
-    "category": "GUIDE",
-    "viral_tags": "#ClaudeCode #Cursor",
-    "tweet_text": "Claude CodeとCursorの併用が今の開発環境の正解です。設計はCursorのComposerで、環境構築・テスト・Git操作はClaude Codeに丸投げ。1タスク数ドル飛ぶこともありますが、エラーを自律的に修正してテストを通すまでの速さは異常。M2/M3 Macにuvを入れる構成が最も体験良い。API代をケチらず、実務の雑務をAIエージェントに溶かしたい人向け。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-04-claude-code-cursor-ai-coding-workflow.jpg",
-    "created_at": "2026-12-04T23:33:43.772623+09:00",
-    "posted": false
-  },
-  {
-    "article_id": "2026-12-05-airbyte-self-hosted-server-guide-for-ai-agent",
-    "title": "AirbyteでRAG/AIエージェント構築を加速する選び方と推奨サーバー構成",
-    "url": "https://ai.negi-lab.com/posts/airbyte-self-hosted-server-guide-for-ai-agent/",
-    "category": "MONEY",
-    "viral_tags": "#Airbyte #RAG",
-    "tweet_text": "RAGやAIエージェント構築で、データの同期スクリプトを自作するのはもう限界。AirbyteをセルフホストすればNotionやSlackのデータを自動でベクトルDBへ飛ばせます。ただしメモリ消費は凶悪。最低16GB、実務なら32GBは必須です。楽天の中古ワークステーションにUbuntuを入れるのが、商用SaaSに課金し続けるより圧倒的に賢い選択。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-05-airbyte-self-hosted-server-guide-for-ai-agent.jpg",
-    "created_at": "2026-12-05T02:44:29.077152+09:00",
-    "posted": false
-  },
-  {
     "article_id": "2026-12-05-sellbird-ai-outreach-hardware-guide",
     "title": "Sellbird比較レビュー：AI営業自動化を自前で構築するためのPC選びと失敗しない注意点",
     "url": "https://ai.negi-lab.com/posts/sellbird-ai-outreach-hardware-guide/",
