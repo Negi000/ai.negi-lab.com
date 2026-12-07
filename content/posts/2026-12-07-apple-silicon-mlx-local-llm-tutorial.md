@@ -47,7 +47,7 @@ PyTorchに近い直感的な記述が可能でありながら、計算グラフ�
 ```bash
 # MLX専用の仮想環境を作成
 python3 -m venv mlx_env
-source mlx_env/bin_activate
+source mlx_env/bin/activate
 
 # mlx-lmパッケージをインストール
 # mlx-lmは、MLX上でLLMを簡単に扱うためのハイレベルライブラリです
@@ -189,12 +189,6 @@ Hugging Faceで「mlx-community」というユーザーが公開しているも�
 自分で変換する手間が省けるため、まずはここにあるモデルを使うのが正解です。
 
 ---
-**1. X投稿用ツイート本文 (TWEET_TEXT)**
-**2. アフィリエイト商品情報 (AFFILIATE_CONTEXT)**
-
-**3. SNS拡散用ハッシュタグ (HASHTAGS)**
-**4. SEOタグ (SEO_TAGS)**
-**5. URLスラッグ (SLUG)**
 
 {{< rawhtml >}}
 <div style="border:1px solid #e0e0e0;border-radius:8px;padding:16px;margin:20px 0;background:#fafafa">
@@ -243,7 +237,7 @@ Hugging Faceで「mlx-community」というユーザーが公開しているも�
       "name": "モデルをダウンロードする際、どのリポジトリを選べばいいですか？",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hugging Faceで「mlx-community」というユーザーが公開しているものを探してください。 彼らは新しいモデルが出るたびに、MLX形式に変換し、さらに量子化（4bit/8bit）したものをアップロードしてくれています。 自分で変換する手間が省けるため、まずはここにあるモデルを使うのが正解です。 --- 1. X投稿用ツイート本文 (TWEETTEXT) 2. アフィリエイト商品情報 (AFFILIATECONTEXT) 3. SNS拡散用ハッシュタグ (HASHTAGS) 4. SEOタグ (SEOTAGS) 5. URLスラッグ (SLUG) {{< rawhtml >}} <div style=\"border:1px solid #e0e0e0;border-radius:8px;padding:16px;margin:20px 0;background:#fafafa\"> <p style=\"margin:0 0 4px;font-size:13px;color:#888\">📦 この記事に関連する商品（楽天メインで価格確認）</p> <strong style=\"font-size:16px\">MacBook Pro M3 36GB</strong> <p style=\"color:#555;margin:8px 0;font-size:14px\">MLXで8B〜14Bクラスのモデルを快適に動かすための理想的なメモリ容量</p> <div style=\"display:flex;gap:8px;flex-wrap:wrap\"> <a href=\"https://hb.afl.rakuten.co.jp/hgc/5000cbfd.5f52567b.5000cbff.924460a4/?pc=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FMacBook%2520Pro%2520M3%252036GB%2F&m=https%3A%2F%2Fsearch.rakuten.co.jp%2Fsearch%2Fmall%2FMacBook%2520Pro%2520M3%252036GB%2F\" target=\"blank\" rel=\"noopener sponsored\" style=\"padding:10px 18px;background:#bf0000;color:#fff;text-decoration:none;border-radius:4px;font-size:14px;font-weight:bold\">楽天で価格を見る</a> <a href=\"https://www.amazon.co.jp/s?k=MacBook%20Pro%20M3%2036GB&tag=negi3939-22\" target=\"blank\" rel=\"noopener sponsored\" style=\"padding:8px 16px;background:#ff9900;color:#fff;text-decoration:none;border-radius:4px;font-size:13px;font-weight:bold\">Amazonでも確認</a> </div> <p style=\"margin:8px 0 0;font-size:11px;color:#aaa\">※アフィリエイトリンクを含みます</p> </div> {{< /rawhtml >}} ---"
+        "text": "Hugging Faceで「mlx-community」というユーザーが公開しているものを探してください。 彼らは新しいモデルが出るたびに、MLX形式に変換し、さらに量子化（4bit/8bit）したものをアップロードしてくれています。 自分で変換する手間が省けるため、まずはここにあるモデルを使うのが正解です。"
       }
     }
   ]
