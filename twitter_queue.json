@@ -15233,5 +15233,19 @@
     "image_path": "/images/posts/2026-12-08-claude-code-vs-local-llm-pc-selection-guide.jpg",
     "created_at": "2026-12-08T10:38:17.292126+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-08-openbase-afterfault-browser-infrastructure-review",
+    "title": "OpenBase by Afterfault 使い方とAIエージェント用ブラウザインフラの実力",
+    "url": "https://ai.negi-lab.com/posts/openbase-afterfault-browser-infrastructure-review/",
+    "category": "TOOL",
+    "viral_tags": "#AIエージェント #個人開発",
+    "tweet_text": "AIエージェント開発で一番泥臭い「ブラウザ操作のインフラ」をAPIで解決するOpenBase by Afterfault。Playwrightの環境構築やIP制限に消耗するのはもう終わり。クラウド経由でスケーラブルにブラウザを叩ける。RTX4090環境でも、ブラウザ実行を外出しすればVRAMを推論に全振りできるのが強い。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-08-openbase-afterfault-browser-infrastructure-review.jpg",
+    "created_at": "2026-12-08T12:45:55.360209+09:00",
+    "posted": false
   }
 ]
