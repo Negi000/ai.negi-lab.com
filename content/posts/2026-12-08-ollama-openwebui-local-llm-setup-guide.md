@@ -2,6 +2,7 @@
 title: "OllamaとOpen WebUIでプライバシーを完全に保護した自分専用のローカルLLM環境を構築します。"
 date: 2026-12-08T00:00:00+09:00
 slug: "ollama-openwebui-local-llm-setup-guide"
+draft: true
 cover:
   image: "/images/posts/2026-12-08-ollama-openwebui-local-llm-setup-guide.jpg"
   alt: "AI generated thumbnail"
