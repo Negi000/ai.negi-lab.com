@@ -15247,5 +15247,19 @@
     "image_path": "/images/posts/2026-12-08-ollama-openwebui-local-llm-setup-guide.jpg",
     "created_at": "2026-12-08T19:40:52.982803+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-08-inco-ai-agent-inference-optimization-news",
+    "title": "AI推論のボトルネックを「AIエージェント」自身に解決させるIncoの試みは、推論コストを劇的に下げ、リアルタイム性を重視するエージェント開発の分岐点になります。",
+    "url": "https://ai.negi-lab.com/posts/inco-ai-agent-inference-optimization-news/",
+    "category": "NEWS",
+    "viral_tags": "#AIエージェント #GPU",
+    "tweet_text": "AI推論の遅さを「AIエージェント」が解決する。設立半年のIncoが4500万ドルを調達。\n従来のような静的な量子化ではなく、実行時にAIが推論パスを動的に最適化するアプローチ。\n研究は公開するが、H100クラスの物量と実装力で勝負する姿勢は極めて現実的。推論コスト半減の時代がすぐそこまで来ている。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-08-inco-ai-agent-inference-optimization-news.jpg",
+    "created_at": "2026-12-08T23:12:41.899357+09:00",
+    "posted": false
   }
 ]
