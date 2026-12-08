@@ -2,6 +2,7 @@
 title: "OllamaとOpen WebUIで自分専用のローカルChatGPT環境を構築する方法"
 date: 2026-11-11T00:00:00+09:00
 slug: "ollama-openwebui-local-llm-setup-guide"
+draft: true
 cover:
   image: "/images/posts/2026-11-11-ollama-openwebui-local-llm-setup-guide.jpg"
   alt: "AI generated thumbnail"
