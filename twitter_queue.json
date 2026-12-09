@@ -15303,5 +15303,19 @@
     "image_path": "/images/posts/2026-12-10-hindsight-ai-agent-memory-hardware-guide.jpg",
     "created_at": "2026-12-10T05:12:26.286286+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-10-ai-coding-hardware-guide-claude-code-cursor",
+    "title": "Claude Code・Cursor開発環境おすすめ周辺機器比較｜ローカルLLM対応RTXとMacの選び方",
+    "url": "https://ai.negi-lab.com/posts/ai-coding-hardware-guide-claude-code-cursor/",
+    "category": "MONEY",
+    "viral_tags": "#ローカルLLM #個人開発",
+    "tweet_text": "AI開発やClaude Code用にPCを新調するなら、RTX 4060 Ti 16GBかメモリ64GB以上のMacが投資対効果の分岐点。\n\nAPI課金もいいけど、ローカルLLM（Ollama等）とIDEを併用すると一気にメモリ不足が露呈します。\n\n・VRAM 16GB以上（32Bモデル対応）\n・メモリ 32GB以上（スワップ回避）\n・4Kモニター（AIチャット領域確保）\n\nこの3点さえ押さえれば、開発効率は劇的に変わる。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-10-ai-coding-hardware-guide-claude-code-cursor.jpg",
+    "created_at": "2026-12-10T08:55:03.650375+09:00",
+    "posted": false
   }
 ]
