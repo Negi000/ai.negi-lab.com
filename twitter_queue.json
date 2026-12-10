@@ -15233,5 +15233,19 @@
     "image_path": "/images/posts/2026-12-11-google-artemis-android-automation-pc-guide.jpg",
     "created_at": "2026-12-11T02:58:32.499663+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-11-claude-silent-changes-local-llm-hardware-guide",
+    "title": "Claude CodeとローカルLLMどっちを買う？Anthropicの「サイレント規約変更」で見直すべきAI開発環境の選び方",
+    "url": "https://ai.negi-lab.com/posts/claude-silent-changes-local-llm-hardware-guide/",
+    "category": "MONEY",
+    "viral_tags": "#ローカルLLM #エンジニア",
+    "tweet_text": "Anthropicのサイレントな規約・挙動変更が話題ですが、AI開発をAPI一本足打法にするのはリスク。昨日まで動いたプロンプトが突然死ぬ世界で、今こそ「物理VRAM」への投資が光る。\n\n選ぶべきはRTX 4060 Ti 16GB以上のGPUか、メモリ64GB以上のMac。仕事で使うなら「VRAM 16GB」が令和の最低人権です。妥協すると結局API課金に戻ることになります。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-11-claude-silent-changes-local-llm-hardware-guide.jpg",
+    "created_at": "2026-12-11T07:09:05.909231+09:00",
+    "posted": false
   }
 ]
