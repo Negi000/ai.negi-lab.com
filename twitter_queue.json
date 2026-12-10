@@ -15109,34 +15109,6 @@
     "posted": true
   },
   {
-    "article_id": "2026-12-09-llamacpp-gguf-local-llm-tutorial",
-    "title": "llama.cppとGGUF量子化をマスターしてローカルLLMを爆速で動かす環境構築ガイド",
-    "url": "https://ai.negi-lab.com/posts/llamacpp-gguf-local-llm-tutorial/",
-    "category": "GUIDE",
-    "viral_tags": "#ローカルLLM #llamacpp",
-    "tweet_text": "ローカルLLMを動かすなら、まずはllama.cppとGGUF量子化をマスターすべき。\nRTX 4060 Ti（16GB）ならLlama 3 8Bが爆速で、しかもVRAM消費はわずか5GB程度。\n「Q4_K_M」量子化なら精度を維持しつつメモリを4分の1に削れる。\nビルド時にCUDA/Metalを有効にするのが最速への近道ですね。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-09-llamacpp-gguf-local-llm-tutorial.jpg",
-    "created_at": "2026-12-09T08:21:57.100796+09:00",
-    "posted": false
-  },
-  {
-    "article_id": "2026-12-09-claude-code-cursor-workflow-guide",
-    "title": "Claude CodeとCursorを併用して爆速で開発するAIコーディング環境構築ガイド",
-    "url": "https://ai.negi-lab.com/posts/claude-code-cursor-workflow-guide/",
-    "category": "GUIDE",
-    "viral_tags": "#ClaudeCode #Cursor",
-    "tweet_text": "Claude CodeとCursorを併用したら、開発効率が異次元に跳ね上がった。Cursorで全体設計し、Claude Codeにリサーチとデバッグを丸投げ。API料金は1時間$2程度かかるが、30分悩む時間を数円で買えるなら安すぎる。2025年の標準になる「AI二刀流」環境、今のうちに構築しておくのが正解。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-09-claude-code-cursor-workflow-guide.jpg",
-    "created_at": "2026-12-09T09:56:35.224004+09:00",
-    "posted": false
-  },
-  {
     "article_id": "2026-12-09-hestia-ai-agent-task-management-review",
     "title": "Hestia 使い方：AIエージェントと共生する「許容型」タスク管理の実力",
     "url": "https://ai.negi-lab.com/posts/hestia-ai-agent-task-management-review/",
