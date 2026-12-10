@@ -1,66 +1,6 @@
 {
   "items": [
     {
-      "source": "TechCrunch AI",
-      "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
-      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-      "primary_category": "NEWS",
-      "possible_categories": [
-        "MONEY"
-      ],
-      "published": "Thu, 03 Dec 2026 02:10:36 +0000",
-      "summary": "Despite the long and rocky history of the leaders of these two companies, OpenAI has decided not to ditch Cursor after all.",
-      "extra": {
-        "revenue_score": 3
-      },
-      "collected_at": "2026-12-03T20:00:27"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "Faraday for iPhone",
-      "url": "https://www.producthunt.com/products/faraday-4",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> The tidy & clever email inbox for organized mail </p> <p> <a href=\"https://www.producthunt.com/products/faraday-4?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1336929?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 0
-      },
-      "collected_at": "2026-12-03T20:00:28"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "Lexi's World",
-      "url": "https://www.producthunt.com/products/lexi-s-world",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> Kids use words as spells to bring a planet to life </p> <p> <a href=\"https://www.producthunt.com/products/lexi-s-world?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1341284?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 0
-      },
-      "collected_at": "2026-12-03T20:00:28"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "Reverbot",
-      "url": "https://www.producthunt.com/products/reverbot",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> Voice assistant that answers in your earbuds, hands-free </p> <p> <a href=\"https://www.producthunt.com/products/reverbot?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1340822?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 0
-      },
-      "collected_at": "2026-12-03T20:00:28"
-    },
-    {
       "source": "HN AI Hot",
       "title": "SubQSavant: 4M Context Window LLM",
       "url": "https://subq.ai/",
@@ -2316,22 +2256,6 @@
     },
     {
       "source": "Product Hunt",
-      "title": "Crew Chief",
-      "url": "https://www.producthunt.com/products/crew-chief-2",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "MONEY",
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> Claude Code as a manager that picks the best model per task </p> <p> <a href=\"https://www.producthunt.com/products/crew-chief-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1351563?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 3
-      },
-      "collected_at": "2026-12-10T18:24:30"
-    },
-    {
-      "source": "Product Hunt",
       "title": "Dicta",
       "url": "https://www.producthunt.com/products/dicta-2",
       "primary_category": "TOOL",
@@ -2344,7 +2268,112 @@
         "revenue_score": 0
       },
       "collected_at": "2026-12-10T18:24:30"
+    },
+    {
+      "source": "HN AI Hot",
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "NEWS"
+      ],
+      "published": "Thu, 10 Dec 2026 08:34:00 +0000",
+      "summary": "",
+      "extra": {},
+      "collected_at": "2026-12-10T23:05:01"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "jamiepine/voicebox",
+      "url": "https://github.com/jamiepine/voicebox",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "The open-source AI voice studio. Clone, dictate, create.",
+      "extra": {
+        "stars_today": "276 stars today"
+      },
+      "collected_at": "2026-12-10T23:05:12"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "google/artemis",
+      "url": "https://github.com/google/artemis",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "MONEY"
+      ],
+      "published": "",
+      "summary": "ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code. It also achieves 99%+ success rate on AndroidWorld Benchmark.",
+      "extra": {
+        "stars_today": "119 stars today"
+      },
+      "collected_at": "2026-12-10T23:05:12"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Palantir alums hit $1.35B valuation betting on what AI coding tools miss",
+      "url": "https://techcrunch.com/2026/12/10/palantir-alums-hit-1-35b-valuation-betting-on-what-ai-coding-tools-miss/",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "MONEY",
+        "TOOL"
+      ],
+      "published": "Thu, 10 Dec 2026 13:00:00 +0000",
+      "summary": "Conduct's valuation has jumped 4.5-fold in less than six months as investors double down on AI-driven software modernization for enterprises.",
+      "extra": {
+        "revenue_score": 3
+      },
+      "collected_at": "2026-12-10T23:05:12"
+    },
+    {
+      "source": "Product Hunt",
+      "title": "Smooth AI",
+      "url": "https://www.producthunt.com/products/smooth-ai-2",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "<p> Real-time AI for global professionals </p> <p> <a href=\"https://www.producthunt.com/products/smooth-ai-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1313526?app_id=339\">Link</a> </p>",
+      "extra": {
+        "revenue_score": 0
+      },
+      "collected_at": "2026-12-10T23:05:13"
+    },
+    {
+      "source": "Product Hunt",
+      "title": "Bond",
+      "url": "https://www.producthunt.com/products/bond-12",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "<p> The AI manager for your work </p> <p> <a href=\"https://www.producthunt.com/products/bond-12?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1351243?app_id=339\">Link</a> </p>",
+      "extra": {
+        "revenue_score": 0
+      },
+      "collected_at": "2026-12-10T23:05:13"
+    },
+    {
+      "source": "Product Hunt",
+      "title": "Mantle | Funding Round Calculator",
+      "url": "https://www.producthunt.com/products/withmantle",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "NEWS",
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "<p> Model your next round in real time. </p> <p> <a href=\"https://www.producthunt.com/products/withmantle?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1342434?app_id=339\">Link</a> </p>",
+      "extra": {
+        "revenue_score": -2
+      },
+      "collected_at": "2026-12-10T23:05:13"
     }
   ],
-  "updated_at": "2026-12-10T18:24:34.327863+09:00"
+  "updated_at": "2026-12-10T23:05:17.228036+09:00"
 }
