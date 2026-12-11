@@ -15247,5 +15247,19 @@
     "image_path": "/images/posts/2026-12-11-llama-cpp-gguf-local-llm-guide.jpg",
     "created_at": "2026-12-11T11:21:04.797857+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-11-encore-backend-framework-review-ai-agent",
+    "title": "Encore バックエンド開発とインフラ管理をコードで完結させる開発プラットフォーム",
+    "url": "https://ai.negi-lab.com/posts/encore-backend-framework-review-ai-agent/",
+    "category": "TOOL",
+    "viral_tags": "#個人開発 #バックエンド",
+    "tweet_text": "バックエンド開発の「インフラ設定地獄」を終わらせるEncore。Terraform不要、コードを書くだけでAWS/GCPにマイクロサービスが自動構築される。\n特にCursorやClaude Codeとの相性が異常に高い。インフラの正解が1つのファイルに集約されるから、AIエージェントのデプロイ成功率が跳格的に上がる。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/og-default.png",
+    "created_at": "2026-12-11T14:35:50.496678+09:00",
+    "posted": false
   }
 ]
