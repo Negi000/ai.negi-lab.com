@@ -15247,5 +15247,19 @@
     "image_path": "/images/posts/2026-12-11-claude-silent-changes-local-llm-hardware-guide.jpg",
     "created_at": "2026-12-11T07:09:05.909231+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-11-llama-cpp-gguf-local-llm-guide",
+    "title": "llama.cppとGGUF量子化によるローカルLLM構築入門",
+    "url": "https://ai.negi-lab.com/posts/llama-cpp-gguf-local-llm-guide/",
+    "category": "GUIDE",
+    "viral_tags": "#ローカルLLM #llama_cpp",
+    "tweet_text": "RTX 3060でもLlama 3.1がサクサク動く。ローカルLLMを「動かしてみた」で終わらせず、実務で使うならllama.cppとGGUFの組み合わせが現状の解です。\n\n・VRAM消費を1/4に抑える量子化\n・OpenAI互換APIサーバー機能\n・Pythonからの簡単な呼び出し\n\n既存のコードをbase_url書き換えだけでローカル化できる。セキュリティ重視の現場でこそ威力を発揮する構築手順をまとめました。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-11-llama-cpp-gguf-local-llm-guide.jpg",
+    "created_at": "2026-12-11T11:21:04.797857+09:00",
+    "posted": false
   }
 ]
