@@ -1,37 +1,6 @@
 {
   "items": [
     {
-      "source": "Product Hunt",
-      "title": "Deeta",
-      "url": "https://www.producthunt.com/products/deeta",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> Remembers what you need to know about your contacts </p> <p> <a href=\"https://www.producthunt.com/products/deeta?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1342382?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 0
-      },
-      "collected_at": "2026-12-05T02:43:51"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "NotchOne",
-      "url": "https://www.producthunt.com/products/notchone",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "MONEY",
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> Claude Code and Codex, living in your notch </p> <p> <a href=\"https://www.producthunt.com/products/notchone?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1340173?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 3
-      },
-      "collected_at": "2026-12-05T02:43:51"
-    },
-    {
       "source": "TechCrunch AI",
       "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
       "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
@@ -2147,22 +2116,6 @@
       "collected_at": "2026-12-11T17:20:44"
     },
     {
-      "source": "TechCrunch AI",
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "primary_category": "NEWS",
-      "possible_categories": [
-        "MONEY",
-        "TOOL"
-      ],
-      "published": "Fri, 11 Dec 2026 07:41:20 +0000",
-      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "extra": {
-        "revenue_score": 6
-      },
-      "collected_at": "2026-12-11T17:20:56"
-    },
-    {
       "source": "Google News",
       "title": "Anthropic、Claudeの暗号ルールを厳格化：ブロックされるもの - eSecurity Planet",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRGNiZmM3WjJxcV9ZbTh1M1hCdll1ZUxGQ0ItUkZHS0ZrVG1pblBRek5mdEY3Tk5BVzFPWDNVVmxXenltMWJVSm4teVBEREN0OGdONUdiNUdwa09VTG1zRW41Slp4NUh3VnAwS2dOOUNENHAtSlV2dDY0VVB6RHFlVEdJdzdweUlYS1lxUnljMFg1TWVRY0p0cm9fUENJWkd6bnNVd0VpSzZnNl9PZlVhOA?oc=5",
@@ -2346,7 +2299,64 @@
         "revenue_score": 0
       },
       "collected_at": "2026-12-11T23:41:40"
+    },
+    {
+      "source": "HN AI Hot",
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "NEWS"
+      ],
+      "published": "Fri, 11 Dec 2026 18:57:48 +0000",
+      "summary": "",
+      "extra": {},
+      "collected_at": "2026-12-12T04:19:20"
+    },
+    {
+      "source": "HN AI Hot",
+      "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "NEWS"
+      ],
+      "published": "Fri, 11 Dec 2026 16:36:22 +0000",
+      "summary": "",
+      "extra": {},
+      "collected_at": "2026-12-12T04:19:20"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "MONEY"
+      ],
+      "published": "Fri, 11 Dec 2026 16:10:27 +0000",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "extra": {
+        "revenue_score": 1
+      },
+      "collected_at": "2026-12-12T04:19:32"
+    },
+    {
+      "source": "Product Hunt",
+      "title": "frugl",
+      "url": "https://www.producthunt.com/products/frugl-3",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "MONEY",
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "<p> Fine-tune a 1B LLM on your machine. No cloud GPU. </p> <p> <a href=\"https://www.producthunt.com/products/frugl-3?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1354313?app_id=339\">Link</a> </p>",
+      "extra": {
+        "revenue_score": 3
+      },
+      "collected_at": "2026-12-12T04:19:32"
     }
   ],
-  "updated_at": "2026-12-11T23:41:43.804518+09:00"
+  "updated_at": "2026-12-12T04:19:36.248881+09:00"
 }
