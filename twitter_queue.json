@@ -15261,5 +15261,19 @@
     "image_path": "/images/og-default.png",
     "created_at": "2026-12-11T14:35:50.496678+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-11-llama-cpp-gguf-python-beginner-guide",
+    "title": "llama.cpp 使い方 入門: GGUF量子化モデルをローカルPCで動かす最短ルート",
+    "url": "https://ai.negi-lab.com/posts/llama-cpp-gguf-python-beginner-guide/",
+    "category": "GUIDE",
+    "viral_tags": "#ローカルLLM #llamacpp",
+    "tweet_text": "RTX 4090を2枚挿す私が断言しますが、ローカルLLM入門はllama.cppとGGUFが正解です。VRAM 8GBの並のPCでも、量子化を使えば最新のLlama 3.1 8Bがサクサク動く。\n\nこの記事ではビルドからPython連携まで、私が現場でハマった「GPUオフロードの罠」を含めて全て言語化しました。まずは「Q4_K_M」のバランスの良さを体感してほしい。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-11-llama-cpp-gguf-python-beginner-guide.jpg",
+    "created_at": "2026-12-11T17:21:26.047370+09:00",
+    "posted": false
   }
 ]
