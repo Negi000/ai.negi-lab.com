@@ -15261,5 +15261,19 @@
     "image_path": "/images/og-default.png",
     "created_at": "2026-12-12T14:32:38.733743+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-12-python-rag-tutorial-local-faiss-search",
+    "title": "Pythonで作るRAG入門 自社ドキュメント検索の実装方法",
+    "url": "https://ai.negi-lab.com/posts/python-rag-tutorial-local-faiss-search/",
+    "category": "GUIDE",
+    "viral_tags": "#RAG #Python",
+    "tweet_text": "RAGの構築でクラウドDBを使うのは、コストとデータ管理の面で実はリスクが高い。まずはFAISSを使ってローカルにベクトルDBを構築する構成が正解です。OpenAIのAPI代はPDF100枚で数円レベル。RTX 4090等のGPUがあれば埋め込みは爆速ですが、CPUだけでも十分実用的な速度が出ます。ブラックボックスを作らない自作RAG、まずここから始めましょう。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-12-python-rag-tutorial-local-faiss-search.jpg",
+    "created_at": "2026-12-12T16:13:02.188746+09:00",
+    "posted": false
   }
 ]
