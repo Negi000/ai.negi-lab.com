@@ -15261,5 +15261,19 @@
     "image_path": "/images/posts/2026-12-13-ai-coding-hardware-selection-guide-2025.jpg",
     "created_at": "2026-12-13T02:59:34.310865+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-13-ollama-pc-selection-vram-memory-guide",
+    "title": "Ollama用PCの選び方｜VRAMとメモリで失敗しないローカルLLM構築ガイド",
+    "url": "https://ai.negi-lab.com/posts/ollama-pc-selection-vram-memory-guide/",
+    "category": "MONEY",
+    "viral_tags": "#ローカルLLM #Ollama",
+    "tweet_text": "ローカルLLMを実務で使うなら、VRAM 8GBのPCは避けるべき。Llama 3やQwenの動作可否はVRAM容量で決まり、レスポンスの質はメモリ帯域で決まる。狙い目は「RTX 4060 Ti 16GB」か「MacBook 36GB」。ここをケチると数秒の待ち時間が積もり、結局APIの方が速いという結論になります。買う前に見るべきスペックの鉄則をまとめました。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-13-ollama-pc-selection-vram-memory-guide.jpg",
+    "created_at": "2026-12-13T06:47:13.637286+09:00",
+    "posted": false
   }
 ]
