@@ -15247,5 +15247,19 @@
     "image_path": "/images/posts/2026-12-12-llamacpp-gguf-quantization-tutorial-python.jpg",
     "created_at": "2026-12-12T11:11:04.830747+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-12-frugl-local-llm-1b-fine-tuning-review",
+    "title": "frugl 1BモデルをクラウドGPUなしでローカルファインチューニングする",
+    "url": "https://ai.negi-lab.com/posts/frugl-local-llm-1b-fine-tuning-review/",
+    "category": "TOOL",
+    "viral_tags": "#ローカルLLM #個人開発",
+    "tweet_text": "VRAM 8GBでLLMが育つ時代。fruglは1Bモデルのローカルファインチューニングに特化した異色のツール。RTX 3060や4060 TiがあればクラウドGPU代を払わずに特定タスク専用の爆速モデルを自作できる。\n巨大な汎用モデルより、用途を絞った1Bの方が実務では低コスト・低遅延で強い。エッジAIを攻めるなら必携の選択肢。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/og-default.png",
+    "created_at": "2026-12-12T14:32:38.733743+09:00",
+    "posted": false
   }
 ]
