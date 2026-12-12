@@ -15247,5 +15247,19 @@
     "image_path": "/images/posts/2026-12-12-gpt-6-3-astra-vs-claude-fable-gpu-selection.jpg",
     "created_at": "2026-12-12T08:01:42.474926+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-12-llamacpp-gguf-quantization-tutorial-python",
+    "title": "llama.cppとGGUF量子化でローカルLLMを最速で動かす方法",
+    "url": "https://ai.negi-lab.com/posts/llamacpp-gguf-quantization-tutorial-python/",
+    "category": "GUIDE",
+    "viral_tags": "#ローカルLLM #llama_cpp",
+    "tweet_text": "RTX 4090を2枚挿して確信した。ローカルLLMを仕事で使うならllama.cpp＋GGUF量子化が最強の選択肢。VRAM 12GBの3060でも、4bit量子化すればLlama-3-8Bが秒間20トークン以上で爆速稼働する。API料金もプライバシーも気にせず、自分だけの推論環境をPythonで組む手順を徹底解説した。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-12-llamacpp-gguf-quantization-tutorial-python.jpg",
+    "created_at": "2026-12-12T11:11:04.830747+09:00",
+    "posted": false
   }
 ]
