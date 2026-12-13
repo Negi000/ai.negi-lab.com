@@ -15275,5 +15275,19 @@
     "image_path": "/images/posts/2026-12-13-ollama-pc-selection-vram-memory-guide.jpg",
     "created_at": "2026-12-13T06:47:13.637286+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-13-llamacpp-gguf-quantization-guide-beginners",
+    "title": "llama.cppとGGUF量子化でローカルLLMを実務投入する方法",
+    "url": "https://ai.negi-lab.com/posts/llamacpp-gguf-quantization-guide-beginners/",
+    "category": "GUIDE",
+    "viral_tags": "#ローカルLLM #個人開発",
+    "tweet_text": "ローカルLLMを実務で使うならllama.cpp＋GGUF量子化が現状の正解。\nRTX 4060 Ti（16GB）ならLlama 3-8Bが爆速、4bit量子化（Q4_K_M）なら精度を維持しつつメモリ消費を1/4まで抑えられます。\n「API代が不安」「機密情報を投げたくない」という方は、まずこの構成で自分専用のAIサーバーを立てるべき。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/og-default.png",
+    "created_at": "2026-12-13T09:54:54.273896+09:00",
+    "posted": false
   }
 ]
