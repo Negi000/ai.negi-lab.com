@@ -15109,34 +15109,6 @@
     "posted": true
   },
   {
-    "article_id": "2026-12-11-llama-cpp-gguf-python-beginner-guide",
-    "title": "llama.cpp 使い方 入門: GGUF量子化モデルをローカルPCで動かす最短ルート",
-    "url": "https://ai.negi-lab.com/posts/llama-cpp-gguf-python-beginner-guide/",
-    "category": "GUIDE",
-    "viral_tags": "#ローカルLLM #llamacpp",
-    "tweet_text": "RTX 4090を2枚挿す私が断言しますが、ローカルLLM入門はllama.cppとGGUFが正解です。VRAM 8GBの並のPCでも、量子化を使えば最新のLlama 3.1 8Bがサクサク動く。\n\nこの記事ではビルドからPython連携まで、私が現場でハマった「GPUオフロードの罠」を含めて全て言語化しました。まずは「Q4_K_M」のバランスの良さを体感してほしい。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-11-llama-cpp-gguf-python-beginner-guide.jpg",
-    "created_at": "2026-12-11T17:21:26.047370+09:00",
-    "posted": false
-  },
-  {
-    "article_id": "2026-12-11-khazix-skills-ai-agent-toolkit-review",
-    "title": "KKKKhazix/khazix-skills 40種類以上の実戦的AIエージェント活用法",
-    "url": "https://ai.negi-lab.com/posts/khazix-skills-ai-agent-toolkit-review/",
-    "category": "TOOL",
-    "viral_tags": "#AIAgent #GitHubTrending",
-    "tweet_text": "GitHubで話題の「khazix-skills」が想像以上に実戦的。40以上のエージェントをGPT-4o/Claude 3.5/Gemini 1.5 Proで最適に使い分ける「agent-cast」の設計が秀逸すぎる。単なるプロンプト集じゃなく、API連携のワークフローがPythonで抽象化されているのが強み。中級以上のエンジニアなら秘伝のタレとしてクローン推奨。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-11-khazix-skills-ai-agent-toolkit-review.jpg",
-    "created_at": "2026-12-11T19:52:47.527955+09:00",
-    "posted": false
-  },
-  {
     "article_id": "2026-12-11-instinct-ai-agent-whatsapp-removal-app-strategy",
     "title": "AIエージェントInstinctがWhatsAppから独立 自社アプリ移行が示す開発者の生存戦略",
     "url": "https://ai.negi-lab.com/posts/instinct-ai-agent-whatsapp-removal-app-strategy/",
