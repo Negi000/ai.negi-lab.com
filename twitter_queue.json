@@ -15289,5 +15289,19 @@
     "image_path": "/images/posts/2026-12-13-ollama-open-webui-local-llm-tutorial.jpg",
     "created_at": "2026-12-13T15:46:15.127610+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-13-google-pauses-mercor-ai-data-strategy-shift",
+    "title": "GoogleによるMercorとの提携停止は、AIモデル開発の心臓部である「学習データ調達」の不透明なリスクを浮き彫りにしました。",
+    "url": "https://ai.negi-lab.com/posts/google-pauses-mercor-ai-data-strategy-shift/",
+    "category": "NEWS",
+    "viral_tags": "#GoogleGemini #データラベリング",
+    "tweet_text": "Googleがデータ学習支援のMercorと提携停止。これは単なる契約問題ではなく「AI学習データの信頼性崩壊」への警告です。RLHFの外注モデルは、品質と倫理の面で限界に来ています。これからの開発者は、安価な外部ラベリングへの依存を捨て、合成データの活用や自社でのデータ品質管理（DataOps）を徹底しないと、モデルの性能で勝負できなくなる。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-13-google-pauses-mercor-ai-data-strategy-shift.jpg",
+    "created_at": "2026-12-13T18:04:12.521689+09:00",
+    "posted": false
   }
 ]
