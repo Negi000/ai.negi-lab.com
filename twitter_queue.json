@@ -15109,20 +15109,6 @@
     "posted": true
   },
   {
-    "article_id": "2026-12-14-blackbird-osint-tool-pc-specs-comparison",
-    "title": "BlackbirdでOSINT調査を自動化するなら？ローカルLLM連携に最適なPCスペック比較と選び方",
-    "url": "https://ai.negi-lab.com/posts/blackbird-osint-tool-pc-specs-comparison/",
-    "category": "MONEY",
-    "viral_tags": "#OSINT #ローカルLLM",
-    "tweet_text": "OSINTツールのBlackbirdを試すなら、単体動作より「ローカルLLM連携」を見越した環境構築が必須。\nPythonの非同期処理と推論を並列で回すならメモリ32GBが最低ライン。\nApple Siliconなら統一メモリの恩恵でLlama 3もサクサク動く。\n実務で使うならクラウドAPIに依存せず、プライバシーを守れるオンデバイス環境に投資すべき。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-14-blackbird-osint-tool-pc-specs-comparison.jpg",
-    "created_at": "2026-12-14T02:25:05.005454+09:00",
-    "posted": false
-  },
-  {
     "article_id": "2026-12-14-ai-video-generation-ssd-gpu-mic-guide",
     "title": "AI動画生成・ローカルLLM構築で後悔しないSSD・GPU・マイクの選び方とおすすめ型番比較",
     "url": "https://ai.negi-lab.com/posts/ai-video-generation-ssd-gpu-mic-guide/",
