@@ -15135,19 +15135,5 @@
     "image_path": "/images/posts/2026-12-14-apple-smart-glasses-2027-iphone-anniversary-ai-roadmap.jpg",
     "created_at": "2026-12-14T18:27:56.383904+09:00",
     "posted": false
-  },
-  {
-    "article_id": "2026-12-15-llamacpp-gguf-local-llm-guide-for-beginners",
-    "title": "ローカルLLMを爆速で動かす llama.cpp 使い方とGGUF量子化の基本ガイド",
-    "url": "https://ai.negi-lab.com/posts/llamacpp-gguf-local-llm-guide-for-beginners/",
-    "category": "GUIDE",
-    "viral_tags": "#ローカルLLM #llamacpp",
-    "tweet_text": "ローカルLLMを実務で使うなら、llama.cppとGGUF量子化の習得は必須。RTX 4090を2枚挿す私でも、MacBookでの爆速推論には驚く。API料金やプライバシーを気にせず、自分のPCでLlama 3.1やGemma 2を回す環境は、一度構築すれば最強の武器になる。VRAM 8GBあれば十分。まずはQ4_K_Mで「動かす」体験を。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/og-default.png",
-    "created_at": "2026-12-15T15:10:09.587579+09:00",
-    "posted": false
   }
 ]
