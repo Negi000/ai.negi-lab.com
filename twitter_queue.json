@@ -15135,5 +15135,19 @@
     "image_path": "/images/posts/2026-12-16-nvidia-pauses-ai-chip-shipments-china-h20-analysis.jpg",
     "created_at": "2026-12-16T00:22:03.714672+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-16-harnesskg-hypergraph-memory-gpu-comparison-guide",
+    "title": "ローカルLLM環境の選び方比較：HarnessKG時代のグラフRAG構築に最適なRTXとMac",
+    "url": "https://ai.negi-lab.com/posts/harnesskg-hypergraph-memory-gpu-comparison-guide/",
+    "category": "MONEY",
+    "viral_tags": "#ローカルLLM #GraphRAG",
+    "tweet_text": "RAGは「検索」から「グラフ推論」へ。最新論文HarnessKGが示す通り、LLMの記憶保持はハイパーグラフ化して動的に進化する段階に来ました。\n\n実務でこれを回すならRTX 4090のVRAM 24GBか、Macの統一メモリ64GB以上が必須。8GB環境で粘るのは時間の無駄です。失敗しないためのハード選びをまとめました。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-16-harnesskg-hypergraph-memory-gpu-comparison-guide.jpg",
+    "created_at": "2026-12-16T04:17:17.256219+09:00",
+    "posted": false
   }
 ]
