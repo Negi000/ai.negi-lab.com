@@ -2,6 +2,7 @@
 title: "ローカルLLMを爆速で動かす llama.cpp 使い方とGGUF量子化の基本ガイド"
 date: 2026-12-15T00:00:00+09:00
 slug: "llamacpp-gguf-local-llm-guide-for-beginners"
+draft: true
 cover:
   image: "/images/og-default.png"
   alt: "AI generated thumbnail"
