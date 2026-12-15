@@ -15219,5 +15219,19 @@
     "image_path": "/images/posts/2026-12-14-apple-smart-glasses-2027-iphone-anniversary-ai-roadmap.jpg",
     "created_at": "2026-12-14T18:27:56.383904+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-15-local-llm-hardware-guide-security-rtx-mac",
+    "title": "ローカルLLM環境の選び方と比較｜セキュリティリスクを回避してClaude CodeやCursorを安全に使うためのハードウェア投資ガイド",
+    "url": "https://ai.negi-lab.com/posts/local-llm-hardware-guide-security-rtx-mac/",
+    "category": "MONEY",
+    "viral_tags": "#ローカルLLM #AIコーディング",
+    "tweet_text": "米セキュリティ企業のコードがスパイウェアに悪用された件、他人事じゃない。AI開発で機密コードをクラウドに投げるリスクを再認識。\n\n今こそローカルLLM環境へ投資すべき。VRAM 16GB（RTX 4060 Ti等）が最低ライン。メモリ不足で推論が数分かかる環境では仕事にならない。\n\n買う前に見るべきVRAM容量と、Mac vs NVIDIAの判断基準を実務者視点で整理した。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-15-local-llm-hardware-guide-security-rtx-mac.jpg",
+    "created_at": "2026-12-15T09:56:51.290876+09:00",
+    "posted": false
   }
 ]
