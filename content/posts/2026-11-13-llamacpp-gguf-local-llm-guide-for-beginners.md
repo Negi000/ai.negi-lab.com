@@ -2,6 +2,7 @@
 title: "llama.cppとGGUF入門：CPUでの動作確認からPython・GPU設定まで"
 date: 2026-11-13T00:00:00+09:00
 slug: "llamacpp-gguf-local-llm-guide-for-beginners"
+description: "llama.cppでGGUFモデルをCPUから試し、GPU設定とPython連携を別々に確認する手順。"
 cover:
   image: "/images/posts/2026-11-13-llamacpp-gguf-local-llm-guide-for-beginners.jpg"
   alt: "AI generated thumbnail"
