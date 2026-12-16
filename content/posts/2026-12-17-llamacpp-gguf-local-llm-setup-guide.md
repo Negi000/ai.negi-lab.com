@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "llama.cppとGGUFでローカルLLMを爆速動作させる環境構築ガイド"
 date: 2026-12-17T00:00:00+09:00
 slug: "llamacpp-gguf-local-llm-setup-guide"
