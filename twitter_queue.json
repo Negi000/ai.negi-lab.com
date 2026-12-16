@@ -15107,5 +15107,19 @@
     "image_path": "/images/posts/2026-05-29-claude-code-dynamic-workflows-hardware-guide.jpg",
     "created_at": "2026-05-29T07:45:36.807935+09:00",
     "posted": true
+  },
+  {
+    "article_id": "2026-12-17-llamacpp-gguf-local-llm-setup-guide",
+    "title": "llama.cppとGGUFでローカルLLMを爆速動作させる環境構築ガイド",
+    "url": "https://ai.negi-lab.com/posts/llamacpp-gguf-local-llm-setup-guide/",
+    "category": "GUIDE",
+    "viral_tags": "#ローカルLLM #エンジニア",
+    "tweet_text": "ローカルLLMを動かすならllama.cppとGGUFの組み合わせが最適解。RTX 4060 Ti 16GBなら8Bモデルが秒速40トークン以上で爆走します。\n\n・Transformersより圧倒的に軽量\n・VRAM不足でもCPU併用で「落ちない」\n・Apple Siliconへの最適化が最強\n\n「動かしてみた」の先にある、実務で使える高速な推論環境の作り方をまとめました。買うべきGPUの基準も数字で解説。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-17-llamacpp-gguf-local-llm-setup-guide.jpg",
+    "created_at": "2026-12-17T07:20:14.940729+09:00",
+    "posted": false
   }
 ]
