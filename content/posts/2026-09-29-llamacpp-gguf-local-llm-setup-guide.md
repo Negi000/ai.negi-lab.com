@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "llama.cpp 使い方 入門！GGUF量子化でローカルLLMを動かす全手順"
 date: 2026-09-29T00:00:00+09:00
 slug: "llamacpp-gguf-local-llm-setup-guide"
