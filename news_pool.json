@@ -1,82 +1,6 @@
 {
   "items": [
     {
-      "source": "HN AI Hot",
-      "title": "Gemini Transcribe 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "primary_category": "NEWS",
-      "possible_categories": [
-        "NEWS"
-      ],
-      "published": "Thu, 10 Dec 2026 17:17:34 +0000",
-      "summary": "",
-      "extra": {},
-      "collected_at": "2026-12-11T02:57:44"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Instinct brings its AI agent to Google Messages with RCS support",
-      "url": "https://techcrunch.com/2026/12/10/instinct-brings-its-ai-agent-to-google-messages-with-rcs-support/",
-      "primary_category": "NEWS",
-      "possible_categories": [
-        "MONEY",
-        "NEWS",
-        "TOOL"
-      ],
-      "published": "Thu, 10 Dec 2026 16:39:55 +0000",
-      "summary": "The AI assistant is expanding its reach through a Google partnership that lets users interact with it via RCS, with no new app to download.",
-      "extra": {
-        "revenue_score": 6
-      },
-      "collected_at": "2026-12-11T02:57:55"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "Gemini Minis",
-      "url": "https://www.producthunt.com/products/g-suite-2",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "MONEY",
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> An agent model built for privacy and teamwork </p> <p> <a href=\"https://www.producthunt.com/products/g-suite-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1352652?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 3
-      },
-      "collected_at": "2026-12-11T02:57:56"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "Global Weather Data",
-      "url": "https://www.producthunt.com/products/global-weather-data",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> precise weather data anytime via API or download buttons </p> <p> <a href=\"https://www.producthunt.com/products/global-weather-data?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1351273?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 0
-      },
-      "collected_at": "2026-12-11T02:57:56"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "Ink",
-      "url": "https://www.producthunt.com/products/ink-9",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> Remove AI slop from text while keeping facts and meaning. </p> <p> <a href=\"https://www.producthunt.com/products/ink-9?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1350657?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 0
-      },
-      "collected_at": "2026-12-11T02:57:56"
-    },
-    {
       "source": "TechCrunch AI",
       "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
       "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
@@ -2413,22 +2337,6 @@
       "collected_at": "2026-12-17T18:37:56"
     },
     {
-      "source": "GitHub Trending",
-      "title": "google-gemini/gemini-skills",
-      "url": "https://github.com/google-gemini/gemini-skills",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "MONEY",
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "Skills for the Gemini API, SDK and model/agent interactions",
-      "extra": {
-        "stars_today": "242 stars today"
-      },
-      "collected_at": "2026-12-17T21:36:47"
-    },
-    {
       "source": "Product Hunt",
       "title": "Asa: Calendar",
       "url": "https://www.producthunt.com/products/asa-calendar",
@@ -2548,7 +2456,78 @@
         "revenue_score": 0
       },
       "collected_at": "2026-12-18T02:49:14"
+    },
+    {
+      "source": "HN AI Hot",
+      "title": "Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "NEWS"
+      ],
+      "published": "Thu, 17 Dec 2026 17:05:34 +0000",
+      "summary": "",
+      "extra": {},
+      "collected_at": "2026-12-18T04:15:59"
+    },
+    {
+      "source": "HN AI Hot",
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "NEWS"
+      ],
+      "published": "Thu, 17 Dec 2026 16:45:43 +0000",
+      "summary": "",
+      "extra": {},
+      "collected_at": "2026-12-18T04:15:59"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "NEWS"
+      ],
+      "published": "Thu, 17 Dec 2026 18:29:37 +0000",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
+      "extra": {
+        "revenue_score": 0
+      },
+      "collected_at": "2026-12-18T04:16:08"
+    },
+    {
+      "source": "Product Hunt",
+      "title": "SideChime",
+      "url": "https://www.producthunt.com/products/sidechime",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "<p> Find your next customers in social conversations </p> <p> <a href=\"https://www.producthunt.com/products/sidechime?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1364606?app_id=339\">Link</a> </p>",
+      "extra": {
+        "revenue_score": 0
+      },
+      "collected_at": "2026-12-18T04:16:09"
+    },
+    {
+      "source": "Product Hunt",
+      "title": "Google Maps Driving Simulator",
+      "url": "https://www.producthunt.com/products/google-maps-driving-simulator",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "<p> Drive cars and trains anywhere on Earth in your browser </p> <p> <a href=\"https://www.producthunt.com/products/google-maps-driving-simulator?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1366350?app_id=339\">Link</a> </p>",
+      "extra": {
+        "revenue_score": 0
+      },
+      "collected_at": "2026-12-18T04:16:09"
     }
   ],
-  "updated_at": "2026-12-18T02:49:18.158880+09:00"
+  "updated_at": "2026-12-18T04:16:12.852755+09:00"
 }
