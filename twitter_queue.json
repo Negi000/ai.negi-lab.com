@@ -15107,5 +15107,19 @@
     "image_path": "/images/posts/2026-05-29-claude-code-dynamic-workflows-hardware-guide.jpg",
     "created_at": "2026-05-29T07:45:36.807935+09:00",
     "posted": true
+  },
+  {
+    "article_id": "2026-12-18-gemini-skills-pc-spec-guide-vram",
+    "title": "Gemini Skillsを使い倒すためのPCスペック比較と選び方｜ローカルLLM併用派の最適解",
+    "url": "https://ai.negi-lab.com/posts/gemini-skills-pc-spec-guide-vram/",
+    "category": "MONEY",
+    "viral_tags": "#GeminiAPI #個人開発",
+    "tweet_text": "Gemini Skillsを活用したエージェント開発、APIベースだからと低スペックPCで挑むのは罠。実務ではローカルでの試行錯誤と補助LLMの並走が必須。VRAM 16GB以上のRTX 40シリーズか、メモリ32GB以上のMacが投資の分岐点になる。8GB機で「待ち時間」に時給を溶かす前に、開発環境の足腰を固めるのが収益化への最短ルート。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-18-gemini-skills-pc-spec-guide-vram.jpg",
+    "created_at": "2026-12-18T02:49:45.915036+09:00",
+    "posted": false
   }
 ]
