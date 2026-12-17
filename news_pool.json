@@ -1,80 +1,6 @@
 {
   "items": [
     {
-      "source": "TechCrunch AI",
-      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
-      "url": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
-      "primary_category": "NEWS",
-      "possible_categories": [
-        "NEWS"
-      ],
-      "published": "Thu, 10 Dec 2026 02:00:00 +0000",
-      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.",
-      "extra": {
-        "revenue_score": 0
-      },
-      "collected_at": "2026-12-10T11:41:42"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "Sphere",
-      "url": "https://www.producthunt.com/products/sphere-7",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> Fast calorie tracking, built on USDA data </p> <p> <a href=\"https://www.producthunt.com/products/sphere-7?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1338935?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 0
-      },
-      "collected_at": "2026-12-10T11:41:43"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "Blutui",
-      "url": "https://www.producthunt.com/products/blutui",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> The all-in-one CMS for every site your agency builds </p> <p> <a href=\"https://www.producthunt.com/products/blutui?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1336292?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 0
-      },
-      "collected_at": "2026-12-10T11:41:43"
-    },
-    {
-      "source": "HN AI Hot",
-      "title": "Anthropic announces Explore, a Claude artifacts app store",
-      "url": "https://claude.com/resources/articles/explore-artifacts",
-      "primary_category": "NEWS",
-      "possible_categories": [
-        "NEWS",
-        "TOOL"
-      ],
-      "published": "Wed, 09 Dec 2026 21:50:25 +0000",
-      "summary": "",
-      "extra": {},
-      "collected_at": "2026-12-10T14:12:26"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "Motionmallow",
-      "url": "https://www.producthunt.com/products/motionmallow",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> The video editor that does the editing for you </p> <p> <a href=\"https://www.producthunt.com/products/motionmallow?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1346031?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 0
-      },
-      "collected_at": "2026-12-10T14:12:38"
-    },
-    {
       "source": "Product Hunt",
       "title": "Nekomi",
       "url": "https://www.producthunt.com/products/nekomi",
@@ -2520,7 +2446,76 @@
         "revenue_score": 0
       },
       "collected_at": "2026-12-17T10:45:52"
+    },
+    {
+      "source": "HN Local AI",
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "url": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "NEWS"
+      ],
+      "published": "Thu, 17 Dec 2026 01:12:08 +0000",
+      "summary": "",
+      "extra": {},
+      "collected_at": "2026-12-17T14:30:42"
+    },
+    {
+      "source": "HN Local AI",
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "url": "https://seclists.org/oss-sec/2026/q4/1214",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "NEWS"
+      ],
+      "published": "Thu, 17 Dec 2026 00:04:32 +0000",
+      "summary": "",
+      "extra": {},
+      "collected_at": "2026-12-17T14:30:42"
+    },
+    {
+      "source": "HN Local AI",
+      "title": "Muse Ember 1.1",
+      "url": "https://dev.meta.ai/models/muse-ember",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "NEWS"
+      ],
+      "published": "Wed, 16 Dec 2026 20:31:53 +0000",
+      "summary": "",
+      "extra": {},
+      "collected_at": "2026-12-17T14:30:42"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "TOOL"
+      ],
+      "published": "Thu, 17 Dec 2026 04:53:24 +0000",
+      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "extra": {
+        "revenue_score": 0
+      },
+      "collected_at": "2026-12-17T14:30:53"
+    },
+    {
+      "source": "Product Hunt",
+      "title": "G-MOS",
+      "url": "https://www.producthunt.com/products/g-mos",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "<p> Create self-updating ad creatives from your product feed </p> <p> <a href=\"https://www.producthunt.com/products/g-mos?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1322958?app_id=339\">Link</a> </p>",
+      "extra": {
+        "revenue_score": 0
+      },
+      "collected_at": "2026-12-17T14:30:54"
     }
   ],
-  "updated_at": "2026-12-17T10:45:55.450160+09:00"
+  "updated_at": "2026-12-17T14:30:57.214577+09:00"
 }

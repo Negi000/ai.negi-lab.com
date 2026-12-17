@@ -15107,5 +15107,19 @@
     "image_path": "/images/posts/2026-05-29-claude-code-dynamic-workflows-hardware-guide.jpg",
     "created_at": "2026-05-29T07:45:36.807935+09:00",
     "posted": true
+  },
+  {
+    "article_id": "2026-12-17-vllm-ascend-huawei-npu-inference-guide",
+    "title": "vLLM-Ascend Huawei Ascend NPUでLLM推論を高速化する新たな選択肢",
+    "url": "https://ai.negi-lab.com/posts/vllm-ascend-huawei-npu-inference-guide/",
+    "category": "TOOL",
+    "viral_tags": "#vLLM #HuaweiAscend",
+    "tweet_text": "Huawei Ascend NPUでvLLMを動かす「vllm-ascend」が熱い。910B等の強力なハード性能を、PagedAttentionなどvLLMの高速推論技術で引き出せる。NVIDIA一強の状況下で、エンタープライズが脱ベンダーロックインを狙うための現実解。CANN 8.0環境が必要だが、既存のAPI構成をそのまま移植できるメリットは計り知れない。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/og-default.png",
+    "created_at": "2026-12-17T14:31:22.229380+09:00",
+    "posted": false
   }
 ]
