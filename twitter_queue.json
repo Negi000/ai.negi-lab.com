@@ -15107,5 +15107,19 @@
     "image_path": "/images/posts/2026-05-29-claude-code-dynamic-workflows-hardware-guide.jpg",
     "created_at": "2026-05-29T07:45:36.807935+09:00",
     "posted": true
+  },
+  {
+    "article_id": "2026-12-18-llamacpp-gguf-beginner-guide-python",
+    "title": "llama.cppとGGUF量子化でローカルLLMをビジネス活用する最短ルート",
+    "url": "https://ai.negi-lab.com/posts/llamacpp-gguf-beginner-guide-python/",
+    "category": "GUIDE",
+    "viral_tags": "#ローカルLLM #llama.cpp",
+    "tweet_text": "ローカルLLMを「動かした」で終わらせていませんか？実務で使うならllama.cppでのビルドとGGUF量子化の理解は避けて通れません。\n\nRTX 3060なら12GB、Macなら16GBあれば、Llama 3クラスが爆速で動きます。Q4_K_M量子化なら精度を維持しつつメモリ消費を半分に抑制。\n\nOpenAI API互換サーバーを自前で立てれば、既存スクリプトの接続先を変えるだけで「機密情報が外に出ない」最強の開発環境が完成します。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-18-llamacpp-gguf-beginner-guide-python.jpg",
+    "created_at": "2026-12-18T05:59:01.092651+09:00",
+    "posted": false
   }
 ]

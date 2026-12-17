@@ -2459,19 +2459,6 @@
     },
     {
       "source": "HN AI Hot",
-      "title": "Claude Conjectures",
-      "url": "https://www.anthropic.com/conjectures",
-      "primary_category": "NEWS",
-      "possible_categories": [
-        "NEWS"
-      ],
-      "published": "Thu, 17 Dec 2026 17:05:34 +0000",
-      "summary": "",
-      "extra": {},
-      "collected_at": "2026-12-18T04:15:59"
-    },
-    {
-      "source": "HN AI Hot",
       "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
       "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
       "primary_category": "NEWS",
@@ -2527,7 +2514,50 @@
         "revenue_score": 0
       },
       "collected_at": "2026-12-18T04:16:09"
+    },
+    {
+      "source": "HN AI Coding",
+      "title": "Claude started blocking family history DNA research",
+      "url": "https://www.reddit.com/r/claude/s/7DUn5Mtcie",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "NEWS"
+      ],
+      "published": "Thu, 17 Dec 2026 13:55:55 +0000",
+      "summary": "",
+      "extra": {},
+      "collected_at": "2026-12-18T05:58:21"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "MONEY"
+      ],
+      "published": "Thu, 17 Dec 2026 20:52:29 +0000",
+      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.",
+      "extra": {
+        "revenue_score": 1
+      },
+      "collected_at": "2026-12-18T05:58:31"
+    },
+    {
+      "source": "Product Hunt",
+      "title": "Tonen",
+      "url": "https://www.producthunt.com/products/tonen",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "<p> Comments directly on your websites and prototypes </p> <p> <a href=\"https://www.producthunt.com/products/tonen?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1364911?app_id=339\">Link</a> </p>",
+      "extra": {
+        "revenue_score": 0
+      },
+      "collected_at": "2026-12-18T05:58:32"
     }
   ],
-  "updated_at": "2026-12-18T04:16:12.852755+09:00"
+  "updated_at": "2026-12-18T05:58:36.029312+09:00"
 }
