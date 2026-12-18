@@ -2,47 +2,6 @@
   "items": [
     {
       "source": "HN AI Hot",
-      "title": "GPT-6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "primary_category": "NEWS",
-      "possible_categories": [
-        "NEWS"
-      ],
-      "published": "Fri, 11 Dec 2026 18:57:48 +0000",
-      "summary": "",
-      "extra": {},
-      "collected_at": "2026-12-12T04:19:20"
-    },
-    {
-      "source": "HN AI Hot",
-      "title": "Claude suspected I was removing DRM from Kindle books (I own) & shut itself down",
-      "url": "https://twitter.com/jcenters/status/2131159012800626885",
-      "primary_category": "NEWS",
-      "possible_categories": [
-        "NEWS"
-      ],
-      "published": "Fri, 11 Dec 2026 16:36:22 +0000",
-      "summary": "",
-      "extra": {},
-      "collected_at": "2026-12-12T04:19:20"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
-      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
-      "primary_category": "NEWS",
-      "possible_categories": [
-        "MONEY"
-      ],
-      "published": "Fri, 11 Dec 2026 16:10:27 +0000",
-      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
-      "extra": {
-        "revenue_score": 1
-      },
-      "collected_at": "2026-12-12T04:19:32"
-    },
-    {
-      "source": "HN AI Hot",
       "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
       "url": "https://arxiv.org/abs/2509.24372",
       "primary_category": "NEWS",
@@ -2570,19 +2529,6 @@
     {
       "source": "HN AI Hot",
       "title": "Gemini Helium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-      "primary_category": "NEWS",
-      "possible_categories": [
-        "NEWS"
-      ],
-      "published": "Fri, 18 Dec 2026 16:33:12 +0000",
-      "summary": "",
-      "extra": {},
-      "collected_at": "2026-12-19T04:13:40"
-    },
-    {
-      "source": "HN AI Hot",
-      "title": "Gemini Helium",
       "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
       "primary_category": "NEWS",
       "possible_categories": [
@@ -2652,7 +2598,54 @@
         "revenue_score": 6
       },
       "collected_at": "2026-12-19T04:13:51"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "NEWS"
+      ],
+      "published": "Fri, 18 Dec 2026 20:48:26 +0000",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
+      "extra": {
+        "revenue_score": 0
+      },
+      "collected_at": "2026-12-19T05:57:09"
+    },
+    {
+      "source": "Product Hunt",
+      "title": "B8Grid",
+      "url": "https://www.producthunt.com/products/b8grid",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "MONEY",
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "<p> Source control for parallel AI coding agents </p> <p> <a href=\"https://www.producthunt.com/products/b8grid?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1364475?app_id=339\">Link</a> </p>",
+      "extra": {
+        "revenue_score": 6
+      },
+      "collected_at": "2026-12-19T05:57:10"
+    },
+    {
+      "source": "Product Hunt",
+      "title": "Agentcall",
+      "url": "https://www.producthunt.com/products/agentcall-3",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "MONEY",
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "<p> Your AI agents join meetings and speak 90+ languages </p> <p> <a href=\"https://www.producthunt.com/products/agentcall-3?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1355591?app_id=339\">Link</a> </p>",
+      "extra": {
+        "revenue_score": 6
+      },
+      "collected_at": "2026-12-19T05:57:10"
     }
   ],
-  "updated_at": "2026-12-19T04:13:55.179888+09:00"
+  "updated_at": "2026-12-19T05:57:13.506753+09:00"
 }
