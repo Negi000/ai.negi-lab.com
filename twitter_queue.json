@@ -15149,5 +15149,19 @@
     "image_path": "/images/posts/2026-12-19-nvidia-physicsnemo-gpu-comparison-guide.jpg",
     "created_at": "2026-12-19T02:32:43.943926+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-19-gemini-helium-ai-coding-gpu-guide",
+    "title": "Gemini Helium比較と選び方｜コーディングAIに最適なGPUとMacの推奨スペック",
+    "url": "https://ai.negi-lab.com/posts/gemini-helium-ai-coding-gpu-guide/",
+    "category": "MONEY",
+    "viral_tags": "#GeminiHelium #ローカルLLM",
+    "tweet_text": "Gemini Helium、爆速すぎてCursorやClaude Codeの運用が変わる。APIレスポンス0.5秒圏内なのに推論はPro並み。\n\n仕事で使うなら「APIだからGPU不要」は罠。Heliumで生成したコードをローカルのGemma 2やQwenで即検証するハイブリッド構成が最強。\n\n投資するならVRAM 16GBのRTX 4060 Tiか、メモリ24GB以上のM4 Macが今の最低ライン。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-19-gemini-helium-ai-coding-gpu-guide.jpg",
+    "created_at": "2026-12-19T04:14:18.332928+09:00",
+    "posted": false
   }
 ]
