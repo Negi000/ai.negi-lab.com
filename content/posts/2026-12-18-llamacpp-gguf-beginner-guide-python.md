@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "llama.cppとGGUF量子化でローカルLLMをビジネス活用する最短ルート"
 date: 2026-12-18T00:00:00+09:00
 slug: "llamacpp-gguf-beginner-guide-python"
