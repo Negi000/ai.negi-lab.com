@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "llama.cpp 使い方 入門：GGUF量子化モデルをローカルで爆速実行する方法"
 date: 2026-12-19T00:00:00+09:00
 slug: "llamacpp-gguf-setup-guide-for-beginners"
