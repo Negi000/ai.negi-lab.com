@@ -15177,5 +15177,19 @@
     "image_path": "/images/og-default.png",
     "created_at": "2026-12-19T20:40:00.259463+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-20-llamacpp-gguf-local-llm-guide-beginners",
+    "title": "llama.cppとGGUFでローカルLLMを動かす方法：PCスペック別設定ガイド",
+    "url": "https://ai.negi-lab.com/posts/llamacpp-gguf-local-llm-guide-beginners/",
+    "category": "GUIDE",
+    "viral_tags": "#ローカルLLM #llamacpp",
+    "tweet_text": "ローカルLLMを実務で使うなら、llama.cppとGGUF量子化のマスターは必須。RTX 3060 12GBさえあれば、Llama-3.1-8Bが秒間30トークン以上で爆速稼働する。Q4_K_M量子化は精度とVRAM消費のバランスが黄金律。クラウドAPIに課金・データ送信する前に、この「完全無料・オフライン」の環境を構築すべき。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-20-llamacpp-gguf-local-llm-guide-beginners.jpg",
+    "created_at": "2026-12-20T08:50:50.148177+09:00",
+    "posted": false
   }
 ]
