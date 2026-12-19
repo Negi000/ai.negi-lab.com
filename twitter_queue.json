@@ -15177,19 +15177,5 @@
     "image_path": "/images/og-default.png",
     "created_at": "2026-12-19T20:40:00.259463+09:00",
     "posted": false
-  },
-  {
-    "article_id": "2026-12-20-mitnc-license-claude-local-llm-gpu-guide",
-    "title": "MITNC-1.0登場で考える「脱Claude」環境の作り方！ローカルLLMにおすすめのGPU・Mac比較選び方ガイド",
-    "url": "https://ai.negi-lab.com/posts/mitnc-license-claude-local-llm-gpu-guide/",
-    "category": "MONEY",
-    "viral_tags": "#ローカルLLM #エンジニア",
-    "tweet_text": "MITNC-1.0ライセンスの登場で、特定のAIにコードを学習させない動きが加速。開発者が今選ぶべきは「脱Claude」も視野に入れたローカル環境です。\n\n実務ならVRAM 16GBが最低ライン。RTX 4060 Ti（16GB）か、メモリ36GB以上のMacが現実的な投資。VRAM不足はAI開発において即「死」を意味します。失敗しないためのハード選びをまとめました。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-20-mitnc-license-claude-local-llm-gpu-guide.jpg",
-    "created_at": "2026-12-20T05:03:06.474955+09:00",
-    "posted": false
   }
 ]
