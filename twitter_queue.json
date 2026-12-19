@@ -15177,5 +15177,19 @@
     "image_path": "/images/posts/2026-12-19-faster-whisper-local-gpu-tutorial.jpg",
     "created_at": "2026-12-19T05:57:36.501625+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-19-llamacpp-gguf-setup-guide-for-beginners",
+    "title": "llama.cpp 使い方 入門：GGUF量子化モデルをローカルで爆速実行する方法",
+    "url": "https://ai.negi-lab.com/posts/llamacpp-gguf-setup-guide-for-beginners/",
+    "category": "GUIDE",
+    "viral_tags": "#ローカルLLM #llamacpp",
+    "tweet_text": "ローカルLLMを仕事で使うなら、llama.cppとGGUF量子化のマスターは避けて通れません。RTX 3060 12GB一枚あれば、Llama 3 8BをQ4_K_Mで爆速運用できます。VRAM不足で詰まる人はn_gpu_layersの調整が鍵。クラウドAPIに課金し続ける前に、手元のリソースを限界まで使い倒す環境を構築しましょう。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-19-llamacpp-gguf-setup-guide-for-beginners.jpg",
+    "created_at": "2026-12-19T09:20:30.834838+09:00",
+    "posted": false
   }
 ]
