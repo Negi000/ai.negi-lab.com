@@ -15149,5 +15149,19 @@
     "image_path": "/images/posts/2026-12-21-google-gnm-head-pc-specs-comparison.jpg",
     "created_at": "2026-12-21T02:03:59.466556+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-21-google-research-harness2-gpu-guide",
+    "title": "Harness2でLLM評価を爆速化！ローカルLLM開発で失敗しないGPUとPCの選び方",
+    "url": "https://ai.negi-lab.com/posts/google-research-harness2-gpu-guide/",
+    "category": "MONEY",
+    "viral_tags": "#ローカルLLM #エンジニア",
+    "tweet_text": "Google Researchのharness2公開で、LLM評価は「なんとなく」から「定量化」の時代へ。仕事で使うならRTX 4090の24GBか、Macのメモリ32GB以上が必須。評価タスクを回すたびにAPI課金で削られるより、ローカル環境を整えたほうが圧倒的にタイパが良い。VRAM 16GB以下は正直もう厳しいです。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-21-google-research-harness2-gpu-guide.jpg",
+    "created_at": "2026-12-21T03:47:16.590051+09:00",
+    "posted": false
   }
 ]
