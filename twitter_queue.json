@@ -15121,47 +15121,5 @@
     "image_path": "/images/og-default.png",
     "created_at": "2026-12-19T20:40:00.259463+09:00",
     "posted": false
-  },
-  {
-    "article_id": "2026-12-21-faa-ai-smart-system-whistleblower-controversy",
-    "title": "FAAのAI導入が空の安全を脅かす？現場が「混乱」する致命的な理由",
-    "url": "https://ai.negi-lab.com/posts/faa-ai-smart-system-whistleblower-controversy/",
-    "category": "NEWS",
-    "viral_tags": "#航空管制 #AI実装",
-    "tweet_text": "航空管制AI「SMART」の導入で現場が大混乱。FAAの内部告発が突きつけたのは、ミッションクリティカルな場での「説明不可能なAI」の危うさ。\n\n・現場の直感と乖離するAI予測\n・認知負荷を高めるUI/UX\n・異常時のオーバーライド欠如\n\n性能以前に、人間を監視役に降格させる設計がリスクを招く。エンジニアは「信頼スコア」の表示と即時停止機能の重要性を再認識すべき。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-21-faa-ai-smart-system-whistleblower-controversy.jpg",
-    "created_at": "2026-12-21T00:03:40.368717+09:00",
-    "posted": false
-  },
-  {
-    "article_id": "2026-12-21-google-gnm-head-pc-specs-comparison",
-    "title": "google/GNM（GNM Head）開発用PCの選び方とおすすめスペック比較：3D知覚AIに失敗しない環境構築ガイド",
-    "url": "https://ai.negi-lab.com/posts/google-gnm-head-pc-specs-comparison/",
-    "category": "MONEY",
-    "viral_tags": "#GNM #ローカルAI",
-    "tweet_text": "Googleが公開したGNM（GNM Head）のエコシステム、3D知覚AIの基盤として期待大。検証するならVRAM 16GBが最低ライン。RTX 4060 Ti 16GB版か、Mac mini M4 24GB以上が失敗しない選択肢。8GB以下のGPUだと3Dメッシュ処理でメモリ不足に泣きます。開発環境への投資は、まずVRAM容量から固めるのが鉄則ですね。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-21-google-gnm-head-pc-specs-comparison.jpg",
-    "created_at": "2026-12-21T02:03:59.466556+09:00",
-    "posted": false
-  },
-  {
-    "article_id": "2026-12-21-google-research-harness2-gpu-guide",
-    "title": "Harness2でLLM評価を爆速化！ローカルLLM開発で失敗しないGPUとPCの選び方",
-    "url": "https://ai.negi-lab.com/posts/google-research-harness2-gpu-guide/",
-    "category": "MONEY",
-    "viral_tags": "#ローカルLLM #エンジニア",
-    "tweet_text": "Google Researchのharness2公開で、LLM評価は「なんとなく」から「定量化」の時代へ。仕事で使うならRTX 4090の24GBか、Macのメモリ32GB以上が必須。評価タスクを回すたびにAPI課金で削られるより、ローカル環境を整えたほうが圧倒的にタイパが良い。VRAM 16GB以下は正直もう厳しいです。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-21-google-research-harness2-gpu-guide.jpg",
-    "created_at": "2026-12-21T03:47:16.590051+09:00",
-    "posted": false
   }
 ]
