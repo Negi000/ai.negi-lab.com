@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "MLX 使い方 入門 Apple SiliconでローカルLLMを動かす"
 date: 2026-12-21T00:00:00+09:00
 slug: "mlx-apple-silicon-local-llm-tutorial-guide"
