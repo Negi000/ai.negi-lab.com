@@ -15121,19 +15121,5 @@
     "image_path": "/images/og-default.png",
     "created_at": "2026-12-19T20:40:00.259463+09:00",
     "posted": false
-  },
-  {
-    "article_id": "2026-12-20-apple-silicon-mlx-local-llm-tutorial",
-    "title": "Apple Siliconの性能を限界まで引き出すMLXでローカルLLMを動かす方法",
-    "url": "https://ai.negi-lab.com/posts/apple-silicon-mlx-local-llm-tutorial/",
-    "category": "GUIDE",
-    "viral_tags": "#ローカルLLM #MLX",
-    "tweet_text": "Apple Siliconの真価はMLXにある。MacのGPUとユニファイドメモリをフル活用すれば、Llama 3 8Bクラスが驚くほど爆速で動く。\n実務で使えるレベルのローカルLLM環境をPythonで作る手順をまとめました。\n「16GB以上のメモリ」があれば、もうAPI料金もプライバシーも気にせず最新AIを使い倒せます。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/og-default.png",
-    "created_at": "2026-12-20T20:47:58.238186+09:00",
-    "posted": false
   }
 ]
