@@ -15109,34 +15109,6 @@
     "posted": true
   },
   {
-    "article_id": "2026-12-19-nvidia-physicsnemo-gpu-comparison-guide",
-    "title": "NVIDIA PhysicsNeMoを動かすGPU選びと比較！物理AI開発にRTX 4090は必須か？",
-    "url": "https://ai.negi-lab.com/posts/nvidia-physicsnemo-gpu-comparison-guide/",
-    "category": "MONEY",
-    "viral_tags": "#PhysicsAI #RTX4090",
-    "tweet_text": "NVIDIAのPhysicsNeMoを動かすならVRAM容量が全て。物理AIは微分方程式を解くプロセスでメモリを激しく消費するため、仕事で使うならRTX 4090（24GB）が実質的な標準機です。12GB以下のカードだとサンプル完走すら怪しいレベル。Macでの検証は現時点では遠回り。まずはCUDA環境を整えるのが最短ルートです。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-19-nvidia-physicsnemo-gpu-comparison-guide.jpg",
-    "created_at": "2026-12-19T02:32:43.943926+09:00",
-    "posted": false
-  },
-  {
-    "article_id": "2026-12-19-faster-whisper-local-gpu-tutorial",
-    "title": "faster-whisperで構築する商用レベルの超高速ローカル文字起こし環境の作り方",
-    "url": "https://ai.negi-lab.com/posts/faster-whisper-local-gpu-tutorial/",
-    "category": "GUIDE",
-    "viral_tags": "#Whisper #ローカルLLM",
-    "tweet_text": "文字起こしに月数万円払うのはもう終わり。faster-whisperをローカルで回せば、1時間の会議がRTX 4090で3分、API費用は永年0円。実務で使うならOpenAI本家ライブラリより4倍速いCTranslate2ベース一択です。VRAM 8GBあればlarge-v3がサクサク動く。プライバシー重視の議事録自動化はこれが正解。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-19-faster-whisper-local-gpu-tutorial.jpg",
-    "created_at": "2026-12-19T05:57:36.501625+09:00",
-    "posted": false
-  },
-  {
     "article_id": "2026-12-19-ai-security-apocalypse-defense-advantage-a16z",
     "title": "AIセキュリティの「終末」は来ない？a16zが語る防御側有利の真実",
     "url": "https://ai.negi-lab.com/posts/ai-security-apocalypse-defense-advantage-a16z/",
