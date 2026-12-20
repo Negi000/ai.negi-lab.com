@@ -1,34 +1,6 @@
 {
   "items": [
     {
-      "source": "HN AI Hot",
-      "title": "Claude Ultra Plan now only 10x Pro",
-      "url": "https://claude.com/pricing",
-      "primary_category": "NEWS",
-      "possible_categories": [
-        "NEWS"
-      ],
-      "published": "Sat, 12 Dec 2026 21:12:15 +0000",
-      "summary": "",
-      "extra": {},
-      "collected_at": "2026-12-13T09:54:16"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "Wenya",
-      "url": "https://www.producthunt.com/products/wenya",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> Find a time that works for everyone, right in the chat </p> <p> <a href=\"https://www.producthunt.com/products/wenya?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1343842?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 0
-      },
-      "collected_at": "2026-12-13T13:06:57"
-    },
-    {
       "source": "HN AI Companies",
       "title": "OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
       "url": "https://math.mit.edu/~drew/erh/",
@@ -2631,7 +2603,47 @@
         "revenue_score": 6
       },
       "collected_at": "2026-12-20T08:50:05"
+    },
+    {
+      "source": "HN AI Companies",
+      "title": "OpenAI's proof of the rank conjecture of Birch and Swinnerton-Dyer for EC over ℚ",
+      "url": "https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "NEWS"
+      ],
+      "published": "Sun, 20 Dec 2026 01:22:26 +0000",
+      "summary": "",
+      "extra": {},
+      "collected_at": "2026-12-20T13:38:11"
+    },
+    {
+      "source": "HN AI Companies",
+      "title": "SSHush – a policy-aware SSH agent",
+      "url": "https://sshu.sh/",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "MONEY",
+        "NEWS"
+      ],
+      "published": "Sat, 19 Dec 2026 22:27:57 +0000",
+      "summary": "",
+      "extra": {},
+      "collected_at": "2026-12-20T13:38:11"
+    },
+    {
+      "source": "HN AI Companies",
+      "title": "Cancel Claude and Keep AI Research Open",
+      "url": "https://dumpclaude.com/",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "NEWS"
+      ],
+      "published": "Sat, 19 Dec 2026 21:29:21 +0000",
+      "summary": "",
+      "extra": {},
+      "collected_at": "2026-12-20T13:38:11"
     }
   ],
-  "updated_at": "2026-12-20T08:50:08.273277+09:00"
+  "updated_at": "2026-12-20T13:38:26.128689+09:00"
 }
