@@ -15135,5 +15135,19 @@
     "image_path": "/images/posts/2026-12-22-skills-sh-infostealer-secure-ai-hardware.jpg",
     "created_at": "2026-12-22T03:39:30.220048+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-22-nvidia-garak-llm-scanner-gpu-selection-guide",
+    "title": "NVIDIA garakで始めるローカルLLM脆弱性診断：失敗しないGPUとMacの選び方",
+    "url": "https://ai.negi-lab.com/posts/nvidia-garak-llm-scanner-gpu-selection-guide/",
+    "category": "MONEY",
+    "viral_tags": "#ローカルLLM #NVIDIAgarak",
+    "tweet_text": "NVIDIA garakでLLMの脆弱性スキャンを回すなら、VRAM 16GBが絶対的な境界線。8GB環境ではクラッシュが頻発し、仕事になりません。\n安全性を担保するためのフルスキャンは想像以上にリソースを食います。\nRTX 4060 Ti 16GBか、Macならメモリ32GB以上。ここをケチるとAPI代で結局高くつく。導入前にVRAM容量だけは再確認を。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-22-nvidia-garak-llm-scanner-gpu-selection-guide.jpg",
+    "created_at": "2026-12-22T05:57:13.579225+09:00",
+    "posted": false
   }
 ]
