@@ -15107,47 +15107,5 @@
     "image_path": "/images/posts/2026-05-29-claude-code-dynamic-workflows-hardware-guide.jpg",
     "created_at": "2026-05-29T07:45:36.807935+09:00",
     "posted": true
-  },
-  {
-    "article_id": "2026-12-21-openai-perplexity-frontier-model-regulation",
-    "title": "OpenAIが提唱するPerplexityによるAI規制とその死角",
-    "url": "https://ai.negi-lab.com/posts/openai-perplexity-frontier-model-regulation/",
-    "category": "NEWS",
-    "viral_tags": "#OpenAI #AI規制",
-    "tweet_text": "OpenAIがAI規制の指標に「Perplexity（困惑度）」を提案。計算量ベースの規制から出力精度ベースへの転換を狙うが、研究者からは「特定の危険な知能を平均化して見逃す」との批判も。開発者は将来の速度制限に備え、Loss以外の多角的な評価パイプラインを構築しておくべき。単一の数学指標で知能は測れない。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-21-openai-perplexity-frontier-model-regulation.jpg",
-    "created_at": "2026-12-21T23:35:10.106862+09:00",
-    "posted": false
-  },
-  {
-    "article_id": "2026-12-22-skills-sh-infostealer-secure-ai-hardware",
-    "title": "AIエージェントの能力拡張プラットフォーム「skills.sh」において、4,000件以上の悪意あるスキルが公開され、Windowsの情報を盗み出すインフォスティーラー（情報窃取ツール）が仕込まれていたことが判明しました。これからのAI開発において「外部のスクリプトを安易に実行するリスク」は無視できないレベルに達しています。この記事では、AIエージェントやローカルLLMを安全かつ高速に動かすために、今エンジニアが選ぶべきハードウェアと環境構築の正解を解説します。",
-    "url": "https://ai.negi-lab.com/posts/skills-sh-infostealer-secure-ai-hardware/",
-    "category": "MONEY",
-    "viral_tags": "#ローカルLLM #セキュリティ",
-    "tweet_text": "AIエージェントの拡張スキルに4000件超のウイルス混入。もはや外部コードを無防備に実行するのは自殺行為ですね。\n\n今のエンジニアが投資すべきは「物理隔離された環境」と「VRAM 16GB以上の推論パワー」。\nRTX 4060 Ti 16GB版やM3 Macの32GB盛りなど、失敗しないハード選びの基準を実務者視点でまとめました。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-22-skills-sh-infostealer-secure-ai-hardware.jpg",
-    "created_at": "2026-12-22T03:39:30.220048+09:00",
-    "posted": false
-  },
-  {
-    "article_id": "2026-12-22-nvidia-garak-llm-scanner-gpu-selection-guide",
-    "title": "NVIDIA garakで始めるローカルLLM脆弱性診断：失敗しないGPUとMacの選び方",
-    "url": "https://ai.negi-lab.com/posts/nvidia-garak-llm-scanner-gpu-selection-guide/",
-    "category": "MONEY",
-    "viral_tags": "#ローカルLLM #NVIDIAgarak",
-    "tweet_text": "NVIDIA garakでLLMの脆弱性スキャンを回すなら、VRAM 16GBが絶対的な境界線。8GB環境ではクラッシュが頻発し、仕事になりません。\n安全性を担保するためのフルスキャンは想像以上にリソースを食います。\nRTX 4060 Ti 16GBか、Macならメモリ32GB以上。ここをケチるとAPI代で結局高くつく。導入前にVRAM容量だけは再確認を。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-22-nvidia-garak-llm-scanner-gpu-selection-guide.jpg",
-    "created_at": "2026-12-22T05:57:13.579225+09:00",
-    "posted": false
   }
 ]
