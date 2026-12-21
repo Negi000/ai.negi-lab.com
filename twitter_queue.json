@@ -15121,5 +15121,19 @@
     "image_path": "/images/posts/2026-12-21-openai-perplexity-frontier-model-regulation.jpg",
     "created_at": "2026-12-21T23:35:10.106862+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-22-skills-sh-infostealer-secure-ai-hardware",
+    "title": "AIエージェントの能力拡張プラットフォーム「skills.sh」において、4,000件以上の悪意あるスキルが公開され、Windowsの情報を盗み出すインフォスティーラー（情報窃取ツール）が仕込まれていたことが判明しました。これからのAI開発において「外部のスクリプトを安易に実行するリスク」は無視できないレベルに達しています。この記事では、AIエージェントやローカルLLMを安全かつ高速に動かすために、今エンジニアが選ぶべきハードウェアと環境構築の正解を解説します。",
+    "url": "https://ai.negi-lab.com/posts/skills-sh-infostealer-secure-ai-hardware/",
+    "category": "MONEY",
+    "viral_tags": "#ローカルLLM #セキュリティ",
+    "tweet_text": "AIエージェントの拡張スキルに4000件超のウイルス混入。もはや外部コードを無防備に実行するのは自殺行為ですね。\n\n今のエンジニアが投資すべきは「物理隔離された環境」と「VRAM 16GB以上の推論パワー」。\nRTX 4060 Ti 16GB版やM3 Macの32GB盛りなど、失敗しないハード選びの基準を実務者視点でまとめました。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-22-skills-sh-infostealer-secure-ai-hardware.jpg",
+    "created_at": "2026-12-22T03:39:30.220048+09:00",
+    "posted": false
   }
 ]
