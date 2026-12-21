@@ -15107,5 +15107,19 @@
     "image_path": "/images/posts/2026-05-29-claude-code-dynamic-workflows-hardware-guide.jpg",
     "created_at": "2026-05-29T07:45:36.807935+09:00",
     "posted": true
+  },
+  {
+    "article_id": "2026-12-21-rocky-ai-code-review-self-hosted-llm-guide",
+    "title": "Rocky 使い方：自社LLMで完結するコードレビュー環境の構築",
+    "url": "https://ai.negi-lab.com/posts/rocky-ai-code-review-self-hosted-llm-guide/",
+    "category": "TOOL",
+    "viral_tags": "#ローカルLLM #GitHub",
+    "tweet_text": "コードを外部SaaSに投げられない現場の救世主「Rocky」を検証。\n\n自前のLLMやVPC内のAPIをレビューアーに指定できるから、セキュリティ要件が厳しいSIerや金融案件でもAIレビューを導入できる。RTX 4090環境ならLlama 3 70Bを接続して、社内規約に特化した爆速レビュー環境が15分で作れる。\n\nGitHub Copilotで満足できないプロ向けの選択肢。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-21-rocky-ai-code-review-self-hosted-llm-guide.jpg",
+    "created_at": "2026-12-21T14:03:35.874798+09:00",
+    "posted": false
   }
 ]
