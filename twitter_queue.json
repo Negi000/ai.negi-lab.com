@@ -15107,5 +15107,19 @@
     "image_path": "/images/posts/2026-05-29-claude-code-dynamic-workflows-hardware-guide.jpg",
     "created_at": "2026-05-29T07:45:36.807935+09:00",
     "posted": true
+  },
+  {
+    "article_id": "2026-12-21-openai-perplexity-frontier-model-regulation",
+    "title": "OpenAIが提唱するPerplexityによるAI規制とその死角",
+    "url": "https://ai.negi-lab.com/posts/openai-perplexity-frontier-model-regulation/",
+    "category": "NEWS",
+    "viral_tags": "#OpenAI #AI規制",
+    "tweet_text": "OpenAIがAI規制の指標に「Perplexity（困惑度）」を提案。計算量ベースの規制から出力精度ベースへの転換を狙うが、研究者からは「特定の危険な知能を平均化して見逃す」との批判も。開発者は将来の速度制限に備え、Loss以外の多角的な評価パイプラインを構築しておくべき。単一の数学指標で知能は測れない。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-21-openai-perplexity-frontier-model-regulation.jpg",
+    "created_at": "2026-12-21T23:35:10.106862+09:00",
+    "posted": false
   }
 ]
