@@ -15135,33 +15135,5 @@
     "image_path": "/images/posts/2026-12-22-owasp-aisvs-ai-coding-security-guide.jpg",
     "created_at": "2026-12-22T19:01:33.350503+09:00",
     "posted": false
-  },
-  {
-    "article_id": "2026-12-23-reverse-api-engineer-hardware-guide-for-ai-coding",
-    "title": "Claude CodeやCursorを加速させるreverse-api-engineer活用術と推奨ハードウェア比較",
-    "url": "https://ai.negi-lab.com/posts/reverse-api-engineer-hardware-guide-for-ai-coding/",
-    "category": "MONEY",
-    "viral_tags": "#AIコーディング #エンジニア",
-    "tweet_text": "Webサイトを即座に型定義付きAPIに変えるreverse-api-engineerが熱い。Claude CodeやCursorと組み合わせれば、スクレイピングの実装工数はほぼゼロになる。ただし、巨大なDOM解析をローカルで回すならVRAM 24GB、Macならメモリ64GBが実務上の防衛線。APIコストで消耗する前に、ハードウェアへの投資判断が必要ですね。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-23-reverse-api-engineer-hardware-guide-for-ai-coding.jpg",
-    "created_at": "2026-12-23T05:31:30.433897+09:00",
-    "posted": false
-  },
-  {
-    "article_id": "2026-12-23-claude-code-cursor-ai-workflow-guide",
-    "title": "Claude CodeとCursorを併用した最強のAIコーディング環境構築と実践",
-    "url": "https://ai.negi-lab.com/posts/claude-code-cursor-ai-workflow-guide/",
-    "category": "GUIDE",
-    "viral_tags": "#ClaudeCode #Cursor",
-    "tweet_text": "Claude CodeとCursor、どっちを使うか迷う必要はない。両方使えば開発効率は3倍以上に跳ね上がる。\nCLIで自律的に土台を組ませるClaude Codeと、エディタで細部を磨き上げるCursor。\nこの「生成と編集」の役割分担が、2024年のAIコーディングの正解。実務で使える株価監視Botを例に、具体的な連携フローを徹底解説。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-23-claude-code-cursor-ai-workflow-guide.jpg",
-    "created_at": "2026-12-23T06:49:52.558498+09:00",
-    "posted": false
   }
 ]
