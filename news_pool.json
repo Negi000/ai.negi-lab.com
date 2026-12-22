@@ -1,49 +1,6 @@
 {
   "items": [
     {
-      "source": "HN Local AI",
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era",
-      "primary_category": "NEWS",
-      "possible_categories": [
-        "NEWS"
-      ],
-      "published": "Tue, 15 Dec 2026 14:53:47 +0000",
-      "summary": "",
-      "extra": {},
-      "collected_at": "2026-12-16T04:16:38"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
-      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
-      "primary_category": "NEWS",
-      "possible_categories": [
-        "TOOL"
-      ],
-      "published": "Tue, 15 Dec 2026 14:00:00 +0000",
-      "summary": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
-      "extra": {
-        "revenue_score": -2
-      },
-      "collected_at": "2026-12-16T04:16:48"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "notarity",
-      "url": "https://www.producthunt.com/products/notarity",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> Sign, notarise and apostille documents online </p> <p> <a href=\"https://www.producthunt.com/products/notarity?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1359242?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 0
-      },
-      "collected_at": "2026-12-16T04:16:49"
-    },
-    {
       "source": "HN AI Companies",
       "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
       "url": "https://jo3-l.dev/posts/chonky-sdk/",
@@ -2490,21 +2447,6 @@
     },
     {
       "source": "GitHub Trending",
-      "title": "NVIDIA/NOCA",
-      "url": "https://github.com/NVIDIA/NOCA",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "MONEY"
-      ],
-      "published": "",
-      "summary": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "extra": {
-        "stars_today": "2,494 stars today"
-      },
-      "collected_at": "2026-12-22T22:41:29"
-    },
-    {
-      "source": "GitHub Trending",
       "title": "kalil0321/reverse-api-engineer",
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "primary_category": "TOOL",
@@ -2697,7 +2639,78 @@
         "revenue_score": 0
       },
       "collected_at": "2026-12-23T03:58:58"
+    },
+    {
+      "source": "HN Local AI",
+      "title": "Chinese espionage op. has compromised The Intercept's confidential tip platform",
+      "url": "https://www.hewa.is/articles/2026/12/21/chinese-cyber-espionage-operation-targeted-us-journalists.html",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "TOOL"
+      ],
+      "published": "Tue, 22 Dec 2026 17:23:25 +0000",
+      "summary": "",
+      "extra": {},
+      "collected_at": "2026-12-23T05:30:53"
+    },
+    {
+      "source": "HN Local AI",
+      "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
+      "url": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "NEWS"
+      ],
+      "published": "Tue, 22 Dec 2026 15:33:22 +0000",
+      "summary": "",
+      "extra": {},
+      "collected_at": "2026-12-23T05:30:53"
+    },
+    {
+      "source": "Product Hunt",
+      "title": "Kimi K3.2 Flash",
+      "url": "https://www.producthunt.com/products/kimi-ai-assistant",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "<p> Kimi’s first Flash model for everyday work </p> <p> <a href=\"https://www.producthunt.com/products/kimi-ai-assistant?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1375804?app_id=339\">Link</a> </p>",
+      "extra": {
+        "revenue_score": 0
+      },
+      "collected_at": "2026-12-23T05:31:06"
+    },
+    {
+      "source": "Product Hunt",
+      "title": "Suno Studio 2.1",
+      "url": "https://www.producthunt.com/products/suno",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "<p> More control over video, vocals, and tools. </p> <p> <a href=\"https://www.producthunt.com/products/suno?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1375408?app_id=339\">Link</a> </p>",
+      "extra": {
+        "revenue_score": 0
+      },
+      "collected_at": "2026-12-23T05:31:06"
+    },
+    {
+      "source": "Product Hunt",
+      "title": "Flowhow",
+      "url": "https://www.producthunt.com/products/flowhow",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "<p> The context layer for how your company works </p> <p> <a href=\"https://www.producthunt.com/products/flowhow?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1374482?app_id=339\">Link</a> </p>",
+      "extra": {
+        "revenue_score": 0
+      },
+      "collected_at": "2026-12-23T05:31:06"
     }
   ],
-  "updated_at": "2026-12-23T03:59:01.520915+09:00"
+  "updated_at": "2026-12-23T05:31:09.560683+09:00"
 }
