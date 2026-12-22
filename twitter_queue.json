@@ -15121,5 +15121,19 @@
     "image_path": "/images/posts/2026-12-22-elyx-review-visual-ui-ai-development.jpg",
     "created_at": "2026-12-22T15:22:04.546205+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-22-owasp-aisvs-ai-coding-security-guide",
+    "title": "OWASP AISVSで判明したAIコーディングツールの死角と実務で守るべき3つのセキュリティ境界線",
+    "url": "https://ai.negi-lab.com/posts/owasp-aisvs-ai-coding-security-guide/",
+    "category": "NEWS",
+    "viral_tags": "#OWASP #GitHubCopilot",
+    "tweet_text": "AIコーディングツールの「オプトアウト設定」だけで安心していませんか？OWASP AISVSが示すリスクは、データ流出よりむしろ「AIが生成する脆弱なコード」にあります。CursorやCopilotを使うなら、プロンプトにセキュリティ要件を組み込むのは必須。究極の安全策としてローカルLLMを併用する時代が来ています。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-22-owasp-aisvs-ai-coding-security-guide.jpg",
+    "created_at": "2026-12-22T19:01:33.350503+09:00",
+    "posted": false
   }
 ]
