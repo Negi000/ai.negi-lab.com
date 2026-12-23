@@ -15135,5 +15135,19 @@
     "image_path": "/images/posts/2026-12-22-owasp-aisvs-ai-coding-security-guide.jpg",
     "created_at": "2026-12-22T19:01:33.350503+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-23-motionuikit-ai-agent-design-review",
+    "title": "MotionUIKit AIエージェントにデザインの感性を実装するUIライブラリ",
+    "url": "https://ai.negi-lab.com/posts/motionuikit-ai-agent-design-review/",
+    "category": "TOOL",
+    "viral_tags": "#MotionUIKit #AIエージェント",
+    "tweet_text": "AIエージェントに「デザインの良し悪し」を理解させるMotionUIKitを検証。\n従来のLLMはコードは書けてもUIの心地よさを判断できませんでしたが、コンポーネントにAI専用の評価層を持たせることで自律的なUI修正ループが可能に。\n実際にCursorで試したところ、微調整の往復が40%削減。フロントエンドの自動化は次のフェーズに来ています。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-23-motionuikit-ai-agent-design-review.jpg",
+    "created_at": "2026-12-23T14:42:03.991108+09:00",
+    "posted": false
   }
 ]
