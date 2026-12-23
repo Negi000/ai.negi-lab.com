@@ -15149,5 +15149,19 @@
     "image_path": "/images/posts/2026-12-24-inferrax-llm-engine-mac-rtx-comparison-guide.jpg",
     "created_at": "2026-12-24T03:51:35.517799+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-24-claude-5-6-json-billing-local-llm-hardware-guide",
+    "title": "Claude 5.6のJSON保証廃止で変わるAI開発。失敗で課金されないためのローカルLLM環境とおすすめGPU比較",
+    "url": "https://ai.negi-lab.com/posts/claude-5-6-json-billing-local-llm-hardware-guide/",
+    "category": "MONEY",
+    "viral_tags": "#ローカルLLM #エンジニア",
+    "tweet_text": "Claude 5.6の「JSON保証廃止」と「失敗時も課金」はエンジニアにとって死活問題。構造化データの不安定さをAPI課金でカバーする時代は終わりました。\n\n今こそVRAM 16GB以上のRTX 4060 Tiや、メモリ32GB以上のMac miniへ投資すべき。ローカルで制約付き生成を回せば、APIガチャから解放されてコストも安定します。買う前に見るべきスペックをまとめました。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-24-claude-5-6-json-billing-local-llm-hardware-guide.jpg",
+    "created_at": "2026-12-24T05:09:05.841188+09:00",
+    "posted": false
   }
 ]

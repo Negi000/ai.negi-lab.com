@@ -1,95 +1,6 @@
 {
   "items": [
     {
-      "source": "HN Local AI",
-      "title": "Ladybird 2026.51.0 (alpha) released with browser extension support",
-      "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.51.0",
-      "primary_category": "NEWS",
-      "possible_categories": [
-        "NEWS",
-        "TOOL"
-      ],
-      "published": "Wed, 16 Dec 2026 17:44:53 +0000",
-      "summary": "",
-      "extra": {},
-      "collected_at": "2026-12-17T04:18:26"
-    },
-    {
-      "source": "HN Local AI",
-      "title": "Lutnick Demanded a 15% Stake in Samsung Before Last Year's U.S.-S.Korea Summit",
-      "url": "https://www.ft.com/content/7113f4f7-7e41-493f-be6a-20a53878bc6b",
-      "primary_category": "NEWS",
-      "possible_categories": [
-        "NEWS"
-      ],
-      "published": "Wed, 16 Dec 2026 12:26:54 +0000",
-      "summary": "",
-      "extra": {},
-      "collected_at": "2026-12-17T04:18:26"
-    },
-    {
-      "source": "TechCrunch AI",
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "primary_category": "NEWS",
-      "possible_categories": [
-        "MONEY",
-        "TOOL"
-      ],
-      "published": "Wed, 16 Dec 2026 19:13:34 +0000",
-      "summary": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-      "extra": {
-        "revenue_score": 1
-      },
-      "collected_at": "2026-12-17T04:18:37"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "Validere",
-      "url": "https://www.producthunt.com/products/validere",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> Environmental Operations Software </p> <p> <a href=\"https://www.producthunt.com/products/validere?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1363387?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 0
-      },
-      "collected_at": "2026-12-17T04:18:38"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "Final Call",
-      "url": "https://www.producthunt.com/products/final-call",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> Fullscreen meeting alarm and notch teleprompter for Mac </p> <p> <a href=\"https://www.producthunt.com/products/final-call?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1325560?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 0
-      },
-      "collected_at": "2026-12-17T04:18:38"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "Paradev Cloud",
-      "url": "https://www.producthunt.com/products/superset-5",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "MONEY",
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> Run your coding agents in cloud workspaces </p> <p> <a href=\"https://www.producthunt.com/products/superset-5?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1351100?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 3
-      },
-      "collected_at": "2026-12-17T04:18:38"
-    },
-    {
       "source": "HN AI Hot",
       "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
       "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
@@ -2414,19 +2325,6 @@
     },
     {
       "source": "HN AI Hot",
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://github.com/erfanzar/inferrex",
-      "primary_category": "NEWS",
-      "possible_categories": [
-        "NEWS"
-      ],
-      "published": "Wed, 23 Dec 2026 13:43:24 +0000",
-      "summary": "",
-      "extra": {},
-      "collected_at": "2026-12-24T03:50:57"
-    },
-    {
-      "source": "HN AI Hot",
       "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
       "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
       "primary_category": "NEWS",
@@ -2482,7 +2380,69 @@
         "revenue_score": 0
       },
       "collected_at": "2026-12-24T03:51:09"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Inside Anthropic, AI agents run the show and humans try to catch up",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "MONEY"
+      ],
+      "published": "Wed, 23 Dec 2026 18:51:10 +0000",
+      "summary": "Anthropic, the first publicly-traded AI company is operated by tens of thousands of agents while humans struggle to catch up, according to employees and two new reports from independent researchers embedded inside the frontier lab.",
+      "extra": {
+        "revenue_score": 6
+      },
+      "collected_at": "2026-12-24T05:08:37"
+    },
+    {
+      "source": "Product Hunt",
+      "title": "Snugward",
+      "url": "https://www.producthunt.com/products/snugward",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "<p> Find leaked API keys on your Mac and clear out the junk </p> <p> <a href=\"https://www.producthunt.com/products/snugward?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1377833?app_id=339\">Link</a> </p>",
+      "extra": {
+        "revenue_score": 0
+      },
+      "collected_at": "2026-12-24T05:08:38"
+    },
+    {
+      "source": "Product Hunt",
+      "title": "Lelu",
+      "url": "https://www.producthunt.com/products/lelu-ai",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "MONEY",
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "<p> Guardrails for Claude Code, Codex and AI Agents </p> <p> <a href=\"https://www.producthunt.com/products/lelu-ai?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1378161?app_id=339\">Link</a> </p>",
+      "extra": {
+        "revenue_score": 9
+      },
+      "collected_at": "2026-12-24T05:08:38"
+    },
+    {
+      "source": "Product Hunt",
+      "title": "Bob",
+      "url": "https://www.producthunt.com/products/bob-6",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "MONEY",
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "<p> Open-source 3D engine your AI agent can drive </p> <p> <a href=\"https://www.producthunt.com/products/bob-6?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1377569?app_id=339\">Link</a> </p>",
+      "extra": {
+        "revenue_score": 6
+      },
+      "collected_at": "2026-12-24T05:08:38"
     }
   ],
-  "updated_at": "2026-12-24T03:51:13.098562+09:00"
+  "updated_at": "2026-12-24T05:08:41.589658+09:00"
 }
