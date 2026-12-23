@@ -15135,5 +15135,19 @@
     "image_path": "/images/posts/2026-12-22-owasp-aisvs-ai-coding-security-guide.jpg",
     "created_at": "2026-12-22T19:01:33.350503+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-23-ai-agent-docker-sandbox-python-guide",
+    "title": "DockerとPythonで作るAIエージェント専用安全サンドボックス構築",
+    "url": "https://ai.negi-lab.com/posts/ai-agent-docker-sandbox-python-guide/",
+    "category": "GUIDE",
+    "viral_tags": "#AIエージェント #Python",
+    "tweet_text": "AIエージェントにコード実行をさせるならDockerサンドボックス自作が鉄板。LangChainの標準REPLだと「rm -rf /」一発で詰むけど、Docker SDKで隔離すれば安全。\nメモリ32GBあればコンテナ起動0.8秒で回せる。\nコスト、セキュリティ、自由度のバランスならこの構成。実務で使えるレベルのPython実装手順をまとめました。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-23-ai-agent-docker-sandbox-python-guide.jpg",
+    "created_at": "2026-12-23T10:16:02.436477+09:00",
+    "posted": false
   }
 ]
