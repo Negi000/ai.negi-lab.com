@@ -1,66 +1,6 @@
 {
   "items": [
     {
-      "source": "TechCrunch AI",
-      "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
-      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "primary_category": "NEWS",
-      "possible_categories": [
-        "TOOL"
-      ],
-      "published": "Wed, 16 Dec 2026 15:54:58 +0000",
-      "summary": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-      "extra": {
-        "revenue_score": 0
-      },
-      "collected_at": "2026-12-17T01:51:37"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "SparrowCRM",
-      "url": "https://www.producthunt.com/products/sparrowcrm",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> Unified context AI CRM to research, reach & retain customers </p> <p> <a href=\"https://www.producthunt.com/products/sparrowcrm?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1343388?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 0
-      },
-      "collected_at": "2026-12-17T01:51:38"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "Anime.js Editor",
-      "url": "https://www.producthunt.com/products/anime-js-editor",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> Animation editor for the web </p> <p> <a href=\"https://www.producthunt.com/products/anime-js-editor?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1352152?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 0
-      },
-      "collected_at": "2026-12-17T01:51:38"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "CapTable by Lovie",
-      "url": "https://www.producthunt.com/products/captable-by-lovie",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> Your cap table, MCP first. Built from the SAFEs you signed. </p> <p> <a href=\"https://www.producthunt.com/products/captable-by-lovie?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1358116?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 0
-      },
-      "collected_at": "2026-12-17T01:51:38"
-    },
-    {
       "source": "HN Local AI",
       "title": "Ladybird 2026.51.0 (alpha) released with browser extension support",
       "url": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.51.0",
@@ -2471,7 +2411,78 @@
         "revenue_score": 6
       },
       "collected_at": "2026-12-24T01:19:32"
+    },
+    {
+      "source": "HN AI Hot",
+      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+      "url": "https://github.com/erfanzar/inferrex",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "NEWS"
+      ],
+      "published": "Wed, 23 Dec 2026 13:43:24 +0000",
+      "summary": "",
+      "extra": {},
+      "collected_at": "2026-12-24T03:50:57"
+    },
+    {
+      "source": "HN AI Hot",
+      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "NEWS"
+      ],
+      "published": "Wed, 23 Dec 2026 13:19:20 +0000",
+      "summary": "",
+      "extra": {},
+      "collected_at": "2026-12-24T03:50:57"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "TOOL"
+      ],
+      "published": "Wed, 23 Dec 2026 16:43:29 +0000",
+      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
+      "extra": {
+        "revenue_score": 0
+      },
+      "collected_at": "2026-12-24T03:51:08"
+    },
+    {
+      "source": "Product Hunt",
+      "title": "Speechless",
+      "url": "https://www.producthunt.com/products/speechless-2",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "<p> Silent Dictation for Mac </p> <p> <a href=\"https://www.producthunt.com/products/speechless-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1376837?app_id=339\">Link</a> </p>",
+      "extra": {
+        "revenue_score": 0
+      },
+      "collected_at": "2026-12-24T03:51:09"
+    },
+    {
+      "source": "Product Hunt",
+      "title": "Things MCP",
+      "url": "https://www.producthunt.com/products/things",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "<p> Let your AI assistant organize your to-dos in Things </p> <p> <a href=\"https://www.producthunt.com/products/things?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1377353?app_id=339\">Link</a> </p>",
+      "extra": {
+        "revenue_score": 0
+      },
+      "collected_at": "2026-12-24T03:51:09"
     }
   ],
-  "updated_at": "2026-12-24T01:19:36.326084+09:00"
+  "updated_at": "2026-12-24T03:51:13.098562+09:00"
 }

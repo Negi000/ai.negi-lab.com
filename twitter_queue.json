@@ -15149,5 +15149,19 @@
     "image_path": "/images/og-default.png",
     "created_at": "2026-12-23T22:19:37.252030+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-24-inferrax-llm-engine-mac-rtx-comparison-guide",
+    "title": "ローカルLLM用MacとRTXの選び方：95Bモデルを23GiBで動かすInferrax時代のハードウェア投資術",
+    "url": "https://ai.negi-lab.com/posts/inferrax-llm-engine-mac-rtx-comparison-guide/",
+    "category": "MONEY",
+    "viral_tags": "#ローカルLLM #MacStudio",
+    "tweet_text": "Macで95Bの超巨大AIモデルが23GiBで動く時代。Inferraxの登場でApple Siliconの統一メモリが完全に勝利した感がある。実務でローカルLLMを回すなら、もはやRTX4090単体よりMac Studioのメモリ128GB以上の方が潰しが効く。VRAM不足で悩む時間は一番の損失。買うならメモリだけは妥協しちゃダメだ。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-24-inferrax-llm-engine-mac-rtx-comparison-guide.jpg",
+    "created_at": "2026-12-24T03:51:35.517799+09:00",
+    "posted": false
   }
 ]
