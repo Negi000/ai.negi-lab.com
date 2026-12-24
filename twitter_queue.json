@@ -15121,5 +15121,19 @@
     "image_path": "/images/posts/2026-12-24-ollama-openwebui-local-llm-setup-guide.jpg",
     "created_at": "2026-12-24T10:21:19.320827+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-24-mlflow-llm-engineering-platform-review",
+    "title": "MLflow 使い方と実務でのLLM開発管理を徹底レビュー",
+    "url": "https://ai.negi-lab.com/posts/mlflow-llm-engineering-platform-review/",
+    "category": "TOOL",
+    "viral_tags": "#MLOps #LLM開発",
+    "tweet_text": "LLM開発で「3日前のプロンプトの方が精度良かった気がする…」という迷子から卒業。MLflow 2.xは単なる実験管理ではなく、RAG評価やAIエージェントの挙動を追跡する最強の基盤に進化した。RTX 4090でのローカル検証も、autolog( )一行で全記録。組織でAIを資産にするなら、スプレッドシート管理はやめてこれを入れるべき。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-24-mlflow-llm-engineering-platform-review.jpg",
+    "created_at": "2026-12-24T14:45:13.832170+09:00",
+    "posted": false
   }
 ]
