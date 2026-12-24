@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "Claude CodeとCursor併用で爆速AI開発環境を作る方法"
 date: 2026-11-23T00:00:00+09:00
 slug: "claude-code-cursor-ai-workflow-guide"

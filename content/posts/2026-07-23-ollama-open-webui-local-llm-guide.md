@@ -1,4 +1,5 @@
 ---
+draft: true
 title: "OllamaとOpen WebUIで自分専用の機密保持ローカルLLM環境を作る方法"
 date: 2026-07-23T00:00:00+09:00
 slug: "ollama-open-webui-local-llm-guide"
