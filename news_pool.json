@@ -2,51 +2,6 @@
   "items": [
     {
       "source": "TechCrunch AI",
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "primary_category": "NEWS",
-      "possible_categories": [
-        "NEWS"
-      ],
-      "published": "Thu, 17 Dec 2026 15:21:16 +0000",
-      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-      "extra": {
-        "revenue_score": 0
-      },
-      "collected_at": "2026-12-18T00:38:21"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "Gemini Decision 2",
-      "url": "https://www.producthunt.com/products/gemini-decision-2",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> Faster multimodal decisions, tied #1 on AA Decision Index </p> <p> <a href=\"https://www.producthunt.com/products/gemini-decision-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1365295?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 0
-      },
-      "collected_at": "2026-12-18T00:38:22"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "Caramel-2",
-      "url": "https://www.producthunt.com/products/caramel-2-3",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> A free, open source voice model that sounds very human </p> <p> <a href=\"https://www.producthunt.com/products/caramel-2-3?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1365820?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 0
-      },
-      "collected_at": "2026-12-18T00:38:22"
-    },
-    {
-      "source": "TechCrunch AI",
       "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
       "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
       "primary_category": "NEWS",
@@ -2246,21 +2201,6 @@
       "collected_at": "2026-12-24T10:20:46"
     },
     {
-      "source": "TechCrunch AI",
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "primary_category": "NEWS",
-      "possible_categories": [
-        "NEWS"
-      ],
-      "published": "Wed, 23 Dec 2026 22:19:38 +0000",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "extra": {
-        "revenue_score": 0
-      },
-      "collected_at": "2026-12-24T10:20:46"
-    },
-    {
       "source": "Product Hunt",
       "title": "GentleMail",
       "url": "https://www.producthunt.com/products/gentlemail",
@@ -2408,7 +2348,76 @@
         "revenue_score": 3
       },
       "collected_at": "2026-12-24T22:28:49"
+    },
+    {
+      "source": "HN AI Coding",
+      "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
+      "url": "https://twitter.com/choblin29/status/2135375741286338975",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "TOOL"
+      ],
+      "published": "Thu, 24 Dec 2026 07:32:26 +0000",
+      "summary": "",
+      "extra": {},
+      "collected_at": "2026-12-25T01:09:22"
+    },
+    {
+      "source": "HN AI Coding",
+      "title": "Did OpenAI just ban Codex from composing music through code?",
+      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "NEWS"
+      ],
+      "published": "Thu, 24 Dec 2026 05:23:39 +0000",
+      "summary": "",
+      "extra": {},
+      "collected_at": "2026-12-25T01:09:22"
+    },
+    {
+      "source": "HN AI Coding",
+      "title": "Perplexity for Engineering",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "NEWS"
+      ],
+      "published": "Wed, 23 Dec 2026 20:41:53 +0000",
+      "summary": "",
+      "extra": {},
+      "collected_at": "2026-12-25T01:09:22"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "NEWS"
+      ],
+      "published": "Thu, 24 Dec 2026 16:01:28 +0000",
+      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "extra": {
+        "revenue_score": 0
+      },
+      "collected_at": "2026-12-25T01:09:34"
+    },
+    {
+      "source": "Product Hunt",
+      "title": "Roblox Build",
+      "url": "https://www.producthunt.com/products/roblox",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "<p> Describe a game and Roblox builds it, right on your phone </p> <p> <a href=\"https://www.producthunt.com/products/roblox?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1379336?app_id=339\">Link</a> </p>",
+      "extra": {
+        "revenue_score": 0
+      },
+      "collected_at": "2026-12-25T01:09:34"
     }
   ],
-  "updated_at": "2026-12-24T22:28:52.394609+09:00"
+  "updated_at": "2026-12-25T01:09:38.381454+09:00"
 }
