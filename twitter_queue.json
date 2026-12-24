@@ -15135,5 +15135,19 @@
     "image_path": "/images/posts/2026-12-24-mlflow-llm-engineering-platform-review.jpg",
     "created_at": "2026-12-24T14:45:13.832170+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-24-plainreq-vscode-cursor-api-client-review",
+    "title": "PlainReq レビュー VS Code・Cursorで完結するGitネイティブなAPIクライアント",
+    "url": "https://ai.negi-lab.com/posts/plainreq-vscode-cursor-api-client-review/",
+    "category": "TOOL",
+    "viral_tags": "#VSCode #API開発",
+    "tweet_text": "Postmanの重さに疲弊している全エンジニアに伝えたい。VS Code/Cursor完結の「PlainReq」がAPI開発の正解でした。\n\nリクエスト定義を .http ファイルでGit管理するだけ。\nコンテキストスイッチが消え、チーム間の「API仕様どこ？」問題も解決。\n\n10MBの巨大JSONも爆速でパース。エディタから一歩も出ずに開発に没頭できる、控えめに言って最高な環境。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-24-plainreq-vscode-cursor-api-client-review.jpg",
+    "created_at": "2026-12-24T19:07:11.181767+09:00",
+    "posted": false
   }
 ]
