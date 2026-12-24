@@ -15191,5 +15191,19 @@
     "image_path": "/images/posts/2026-12-25-claude-bias-local-llm-gpu-guide.jpg",
     "created_at": "2026-12-25T05:12:59.180225+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-25-claude-code-cursor-hybrid-workflow-guide",
+    "title": "Claude CodeとCursorを併用して爆速でアプリ開発する方法",
+    "url": "https://ai.negi-lab.com/posts/claude-code-cursor-hybrid-workflow-guide/",
+    "category": "GUIDE",
+    "viral_tags": "#ClaudeCode #Cursor",
+    "tweet_text": "Claude CodeとCursorの使い分け、結論は「司令塔」と「職人」の分離です。ターミナル操作や環境構築はClaude Codeに全振りし、ロジックの微調整や視覚的なリファクタリングをCursorで担当する。このハイブリッド体制なら、FastAPIのAPI構築からテストまで30分で完結します。APIキーの残高確認だけは忘れずに。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-25-claude-code-cursor-hybrid-workflow-guide.jpg",
+    "created_at": "2026-12-25T06:51:58.580097+09:00",
+    "posted": false
   }
 ]
