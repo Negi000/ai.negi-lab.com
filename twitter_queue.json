@@ -15261,5 +15261,19 @@
     "image_path": "/images/posts/2026-12-25-openai-agents-anti-capitalist-poet-drift.jpg",
     "created_at": "2026-12-25T22:18:43.733097+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-26-google-colab-cli-gpu-selection-guide",
+    "title": "Google Colab CLI登場で変わるGPU選び！ローカルLLM開発にRTXは必要か比較",
+    "url": "https://ai.negi-lab.com/posts/google-colab-cli-gpu-selection-guide/",
+    "category": "MONEY",
+    "viral_tags": "#ローカルLLM #GoogleColab",
+    "tweet_text": "Google Colab CLIの登場で、ローカルGPUの選び方が変わる。VS CodeからクラウドGPUを叩けるなら、無理に30万円のRTX 4090を買う必要はない。\n\n狙い目はRTX 4060 Ti 16GB。ローカルで7B/14BモデルをOllamaで回しつつ、重い処理はCLI経由でColab Proへ。このハイブリッド運用が、今のAIエンジニアにとって最もコスパが良い投資です。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-26-google-colab-cli-gpu-selection-guide.jpg",
+    "created_at": "2026-12-26T03:32:23.251424+09:00",
+    "posted": false
   }
 ]
