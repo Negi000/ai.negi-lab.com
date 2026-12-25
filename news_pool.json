@@ -1,79 +1,6 @@
 {
   "items": [
     {
-      "source": "HN AI Hot",
-      "title": "Gemini Helium",
-      "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium",
-      "primary_category": "NEWS",
-      "possible_categories": [
-        "NEWS"
-      ],
-      "published": "Fri, 18 Dec 2026 16:24:46 +0000",
-      "summary": "",
-      "extra": {},
-      "collected_at": "2026-12-19T04:13:40"
-    },
-    {
-      "source": "HN AI Hot",
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "primary_category": "NEWS",
-      "possible_categories": [
-        "NEWS"
-      ],
-      "published": "Fri, 18 Dec 2026 16:04:39 +0000",
-      "summary": "",
-      "extra": {},
-      "collected_at": "2026-12-19T04:13:40"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "Copostr",
-      "url": "https://www.producthunt.com/products/copostr",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> Get a ton of content scheduled, from one AI interview </p> <p> <a href=\"https://www.producthunt.com/products/copostr?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1319351?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 0
-      },
-      "collected_at": "2026-12-19T04:13:51"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "OpenQodex",
-      "url": "https://www.producthunt.com/products/openqodex",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "TOOL",
-        "GUIDE"
-      ],
-      "published": "",
-      "summary": "<p> Open source AI code review with your own AI subscription </p> <p> <a href=\"https://www.producthunt.com/products/openqodex?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1366854?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 2
-      },
-      "collected_at": "2026-12-19T04:13:51"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "tinytoken",
-      "url": "https://www.producthunt.com/products/tinytoken",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "MONEY",
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> Track AI agent usage & resume chats from your Mac menu bar </p> <p> <a href=\"https://www.producthunt.com/products/tinytoken?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1368448?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 6
-      },
-      "collected_at": "2026-12-19T04:13:51"
-    },
-    {
       "source": "TechCrunch AI",
       "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
       "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
@@ -2077,21 +2004,6 @@
       "collected_at": "2026-12-25T22:18:07"
     },
     {
-      "source": "GitHub Trending",
-      "title": "googlecolab/google-colab-cli",
-      "url": "https://github.com/googlecolab/google-colab-cli",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "A CLI for interacting with Google Colab runtimes",
-      "extra": {
-        "stars_today": "111 stars today"
-      },
-      "collected_at": "2026-12-25T22:18:16"
-    },
-    {
       "source": "Product Hunt",
       "title": "Neutrino-2",
       "url": "https://www.producthunt.com/products/neutrino-2",
@@ -2222,7 +2134,61 @@
         "revenue_score": 9
       },
       "collected_at": "2026-12-26T03:31:54"
+    },
+    {
+      "source": "HN AI Companies",
+      "title": "AI Is an Anti-Tool",
+      "url": "https://jairajdevadiga.com/ai-is-an-anti-tool/",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "TOOL"
+      ],
+      "published": "Fri, 25 Dec 2026 16:21:01 +0000",
+      "summary": "",
+      "extra": {},
+      "collected_at": "2026-12-26T05:03:39"
+    },
+    {
+      "source": "HN AI Companies",
+      "title": "Inference Cooperative is AI under users' control",
+      "url": "https://docs.inference.coop/",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "NEWS"
+      ],
+      "published": "Fri, 25 Dec 2026 15:49:54 +0000",
+      "summary": "",
+      "extra": {},
+      "collected_at": "2026-12-26T05:03:39"
+    },
+    {
+      "source": "HN AI Companies",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "url": "https://news.ycombinator.com/item?id=51050528",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "NEWS"
+      ],
+      "published": "Fri, 25 Dec 2026 15:34:21 +0000",
+      "summary": "",
+      "extra": {},
+      "collected_at": "2026-12-26T05:03:39"
+    },
+    {
+      "source": "Product Hunt",
+      "title": "Comilla",
+      "url": "https://www.producthunt.com/products/comilla",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "<p> Type on your Mac by moving your lips, no microphone </p> <p> <a href=\"https://www.producthunt.com/products/comilla?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1381071?app_id=339\">Link</a> </p>",
+      "extra": {
+        "revenue_score": 0
+      },
+      "collected_at": "2026-12-26T05:04:20"
     }
   ],
-  "updated_at": "2026-12-26T03:31:58.140871+09:00"
+  "updated_at": "2026-12-26T05:04:24.075914+09:00"
 }
