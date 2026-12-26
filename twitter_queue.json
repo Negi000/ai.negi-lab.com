@@ -15261,5 +15261,19 @@
     "image_path": "/images/og-default.png",
     "created_at": "2026-12-26T21:39:50.033991+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-27-future-agi-setup-hardware-guide-rtx-mac",
+    "title": "FutureAGI導入前に知るべきLLM評価環境の選び方｜RTX 4090 vs Apple Silicon比較",
+    "url": "https://ai.negi-lab.com/posts/future-agi-setup-hardware-guide-rtx-mac/",
+    "category": "MONEY",
+    "viral_tags": "#ローカルLLM #FutureAGI",
+    "tweet_text": "AIエージェントの思考プロセスを可視化する「FutureAGI」が凄い。LangSmithのSaaS課金に震える個人開発者は、今すぐローカルに構築すべき。\n\nただし「VRAM 16GB」が快適さの絶対条件。Docker環境とLLM推論を並列で動かすなら、RTX 4060 Ti 16GBかメモリ32GB以上のMacが投資の最低ラインです。後悔しないハード選びの基準をまとめました。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-27-future-agi-setup-hardware-guide-rtx-mac.jpg",
+    "created_at": "2026-12-27T02:31:52.214645+09:00",
+    "posted": false
   }
 ]
