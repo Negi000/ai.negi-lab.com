@@ -15275,5 +15275,19 @@
     "image_path": "/images/posts/2026-12-26-claude-code-cursor-hybrid-workflow-guide.jpg",
     "created_at": "2026-12-26T10:03:31.909791+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-26-langchain-raven-1-agent-evaluation-review",
+    "title": "LangChain raven-1 エージェントの思考プロセスを証拠に基づいて自動評価する",
+    "url": "https://ai.negi-lab.com/posts/langchain-raven-1-agent-evaluation-review/",
+    "category": "TOOL",
+    "viral_tags": "#LangChain #AIエージェント",
+    "tweet_text": "AIエージェントの「推論の軌跡」を自動評価するLangChain raven-1を検証。\n最終回答が正解かだけでなく、途中のステップで証拠（Evidence）を正しく引用しているかをGPT-4で厳格に採点。\nRAGの精度向上で「どこを直せばいいか分からない」状態から脱却するなら、この検品工程は必須。\n100件のテストで数千円飛ぶが、手動レビューの工数を考えれば安い投資。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-26-langchain-raven-1-agent-evaluation-review.jpg",
+    "created_at": "2026-12-26T14:30:34.374284+09:00",
+    "posted": false
   }
 ]
