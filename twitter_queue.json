@@ -15261,5 +15261,19 @@
     "image_path": "/images/posts/2026-12-27-future-agi-setup-hardware-guide-rtx-mac.jpg",
     "created_at": "2026-12-27T02:31:52.214645+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-27-linkedin-skills-claude-code-guide-hardware",
+    "title": "Claude CodeでLinkedInを自動化。linkedin-skills導入前に揃えるべきPCスペックとAPI予算の選び方",
+    "url": "https://ai.negi-lab.com/posts/linkedin-skills-claude-code-guide-hardware/",
+    "category": "MONEY",
+    "viral_tags": "#ClaudeCode #LinkedIn運用",
+    "tweet_text": "LinkedIn運用をClaude Codeで自動化する「linkedin-skills」が熱い。ターミナル完結で人間味のある投稿やコメントを生成できるが、API消費が激しいのが難点。\n\n実務で回すなら、下書きをLlama 3等のローカルLLMに投げるハイブリッド構成が鉄則。RTX 4060 Ti 16GBかメモリ32GB以上のMacが、投資回収の最低ラインです。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-27-linkedin-skills-claude-code-guide-hardware.jpg",
+    "created_at": "2026-12-27T04:04:57.499358+09:00",
+    "posted": false
   }
 ]
