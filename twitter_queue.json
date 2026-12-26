@@ -15109,48 +15109,6 @@
     "posted": true
   },
   {
-    "article_id": "2026-12-25-claude-saas-security-hardware-guide",
-    "title": "Claude CodeやCursorでSaaSセキュリティは守れるか？失敗しないためのAI開発環境・GPU選び方",
-    "url": "https://ai.negi-lab.com/posts/claude-saas-security-hardware-guide/",
-    "category": "MONEY",
-    "viral_tags": "#ローカルLLM #エンジニア",
-    "tweet_text": "Claude 3.5 SonnetやCursorでSaaSセキュリティは守れるのか？答えはNO。AIは構文ミスは見抜けても、ビジネスロジックの脆弱性にはまだ弱い。本気で監査するなら、API依存を脱却して「VRAM 16GB以上のローカルLLM環境」への投資が最短ルート。RTX 4060 Ti 16GBやMac 64GBモデルがなぜ必須なのか、実務視点で比較しました。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-25-claude-saas-security-hardware-guide.jpg",
-    "created_at": "2026-12-25T03:31:14.375071+09:00",
-    "posted": false
-  },
-  {
-    "article_id": "2026-12-25-claude-bias-local-llm-gpu-guide",
-    "title": "Claudeの「批判削除」から考えるローカルLLM環境の選び方とおすすめGPU比較",
-    "url": "https://ai.negi-lab.com/posts/claude-bias-local-llm-gpu-guide/",
-    "category": "MONEY",
-    "viral_tags": "#ローカルLLM #RTX4090",
-    "tweet_text": "Claudeが学習データから「自社批判」を削除していた事実が判明。クラウドAIの透明性が揺らぐ中、エンジニアが取るべき生存戦略は、検閲のないローカルLLM環境への投資です。VRAM 24GBを積んだRTX 4090か、大容量メモリのMacか。忖度しないAIを手元で動かすための具体的な機材選定基準をまとめました。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-25-claude-bias-local-llm-gpu-guide.jpg",
-    "created_at": "2026-12-25T05:12:59.180225+09:00",
-    "posted": false
-  },
-  {
-    "article_id": "2026-12-25-claude-code-cursor-hybrid-workflow-guide",
-    "title": "Claude CodeとCursorを併用して爆速でアプリ開発する方法",
-    "url": "https://ai.negi-lab.com/posts/claude-code-cursor-hybrid-workflow-guide/",
-    "category": "GUIDE",
-    "viral_tags": "#ClaudeCode #Cursor",
-    "tweet_text": "Claude CodeとCursorの使い分け、結論は「司令塔」と「職人」の分離です。ターミナル操作や環境構築はClaude Codeに全振りし、ロジックの微調整や視覚的なリファクタリングをCursorで担当する。このハイブリッド体制なら、FastAPIのAPI構築からテストまで30分で完結します。APIキーの残高確認だけは忘れずに。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-25-claude-code-cursor-hybrid-workflow-guide.jpg",
-    "created_at": "2026-12-25T06:51:58.580097+09:00",
-    "posted": false
-  },
-  {
     "article_id": "2026-12-25-claude-code-cursor-ai-workflow-guide",
     "title": "Claude CodeとCursorを併用して爆速で開発するAIコーディング環境の構築方法",
     "url": "https://ai.negi-lab.com/posts/claude-code-cursor-ai-workflow-guide/",
