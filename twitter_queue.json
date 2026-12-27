@@ -15247,5 +15247,19 @@
     "image_path": "/images/posts/2026-12-28-local-llm-gpu-mac-comparison-guide.jpg",
     "created_at": "2026-12-28T02:55:14.914114+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-28-gemini-cryptanalysis-safeguards-local-llm-gpu",
+    "title": "Geminiの暗号解読制限で変わるAI開発環境の選び方とローカルLLM推奨デバイス比較",
+    "url": "https://ai.negi-lab.com/posts/gemini-cryptanalysis-safeguards-local-llm-gpu/",
+    "category": "MONEY",
+    "viral_tags": "#ローカルLLM #エンジニア",
+    "tweet_text": "GoogleがGeminiに強力な暗号解読制限を導入。セキュリティ検証や特定アルゴリズムの実装で「お答えできません」が増えるリスク。APIの検閲に左右されたくないなら、RTX 4090のVRAM 24GBか、Macの統一メモリ64GB以上でローカルLLM環境を固めるのが実務者の最適解。8GBのGPUを買うのは一番の失敗です。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-28-gemini-cryptanalysis-safeguards-local-llm-gpu.jpg",
+    "created_at": "2026-12-28T04:05:45.618282+09:00",
+    "posted": false
   }
 ]
