@@ -1,63 +1,6 @@
 {
   "items": [
     {
-      "source": "HN AI Hot",
-      "title": "Anthropic to block Claude from being used to pretrain new AI models",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "primary_category": "NEWS",
-      "possible_categories": [
-        "NEWS"
-      ],
-      "published": "Mon, 21 Dec 2026 01:30:52 +0000",
-      "summary": "",
-      "extra": {},
-      "collected_at": "2026-12-21T19:23:19"
-    },
-    {
-      "source": "HN AI Hot",
-      "title": "I got a live feed of everyone's Gemini chat titles",
-      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-      "primary_category": "NEWS",
-      "possible_categories": [
-        "NEWS"
-      ],
-      "published": "Sun, 20 Dec 2026 19:52:05 +0000",
-      "summary": "",
-      "extra": {},
-      "collected_at": "2026-12-21T19:23:19"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "Cape",
-      "url": "https://www.producthunt.com/products/cape-2",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "MONEY",
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> Visual canvas for agents + humans to design together </p> <p> <a href=\"https://www.producthunt.com/products/cape-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1373532?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 3
-      },
-      "collected_at": "2026-12-21T19:23:31"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "Pitch MCP",
-      "url": "https://www.producthunt.com/products/pitch",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> Pull context from your tools and generate on-brand decks </p> <p> <a href=\"https://www.producthunt.com/products/pitch?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1324216?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 0
-      },
-      "collected_at": "2026-12-21T19:23:31"
-    },
-    {
       "source": "Product Hunt",
       "title": "Tembo Bots",
       "url": "https://www.producthunt.com/products/tembo-bots",
@@ -1767,22 +1710,6 @@
     },
     {
       "source": "Product Hunt",
-      "title": "T3 Code v0.1.18",
-      "url": "https://www.producthunt.com/products/t3-code",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "MONEY",
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> Run all your coding agents from one open source app </p> <p> <a href=\"https://www.producthunt.com/products/t3-code?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1383495?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 3
-      },
-      "collected_at": "2026-12-27T21:51:06"
-    },
-    {
-      "source": "Product Hunt",
       "title": "Canva Dream Lab",
       "url": "https://www.producthunt.com/products/canva",
       "primary_category": "TOOL",
@@ -1965,7 +1892,83 @@
         "revenue_score": -2
       },
       "collected_at": "2026-12-28T14:49:48"
+    },
+    {
+      "source": "GitHub Trending",
+      "title": "NVIDIA/warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "MONEY",
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "extra": {
+        "stars_today": "230 stars today"
+      },
+      "collected_at": "2026-12-28T20:11:36"
+    },
+    {
+      "source": "Google News",
+      "title": "OpenAIのCEOを描く映画『Artificial』、アマゾンが配給を見送った背景とは？ - フロントロウ",
+      "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBiZ1dZMXZLSTNKZ3NXVV93Q2QzOGFodVdsdUhDQkx5X1prTGZRSDFiWmdDQ2NmT29GSWVnMVJFYlpWWm0xekhn?oc=5",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "NEWS"
+      ],
+      "published": "Mon, 28 Dec 2026 04:00:00 GMT",
+      "summary": "<a href=\"https://news.google.com/rss/articles/CBMiR0FVX3lxTFBiZ1dZMXZLSTNKZ3NXVV93Q2QzOGFodVdsdUhDQkx5X1prTGZRSDFiWmdDQ2NmT29GSWVnMVJFYlpWWm0xekhn?oc=5\" target=\"_blank\">OpenAIのCEOを描く映画『Artificial』、アマゾンが配給を見送った背景とは？</a>&nbsp;&nbsp;<font color=\"#6f6f6f\">フロントロウ</font>",
+      "extra": {
+        "revenue_score": -2
+      },
+      "collected_at": "2026-12-28T20:11:37"
+    },
+    {
+      "source": "Product Hunt",
+      "title": "ZigZag",
+      "url": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "<p> Modern tools for machine embroidery </p> <p> <a href=\"https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1386770?app_id=339\">Link</a> </p>",
+      "extra": {
+        "revenue_score": 0
+      },
+      "collected_at": "2026-12-28T20:11:37"
+    },
+    {
+      "source": "Product Hunt",
+      "title": "AIWriteBook",
+      "url": "https://www.producthunt.com/products/aiwritebook",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "<p> Write, edit, format and distribute books in your voice </p> <p> <a href=\"https://www.producthunt.com/products/aiwritebook?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1259002?app_id=339\">Link</a> </p>",
+      "extra": {
+        "revenue_score": 0
+      },
+      "collected_at": "2026-12-28T20:11:37"
+    },
+    {
+      "source": "Product Hunt",
+      "title": "AI Engineering from Scratch",
+      "url": "https://www.producthunt.com/products/ai-engineering-from-scratch",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "<p> From neural nets to production AI in 542 free lessons </p> <p> <a href=\"https://www.producthunt.com/products/ai-engineering-from-scratch?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1369654?app_id=339\">Link</a> </p>",
+      "extra": {
+        "revenue_score": 0
+      },
+      "collected_at": "2026-12-28T20:11:37"
     }
   ],
-  "updated_at": "2026-12-28T14:49:52.134151+09:00"
+  "updated_at": "2026-12-28T20:11:40.474334+09:00"
 }
