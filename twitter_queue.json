@@ -15247,5 +15247,19 @@
     "image_path": "/images/posts/2026-12-29-moltskin-browser-ai-agent-hardware-guide.jpg",
     "created_at": "2026-12-29T04:47:58.583860+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-29-claude-code-security-check-hardware-guide",
+    "title": "Claude Code利用時のリスク回避！AI開発を安全に進めるためのおすすめPC・ツール比較",
+    "url": "https://ai.negi-lab.com/posts/claude-code-security-check-hardware-guide/",
+    "category": "MONEY",
+    "viral_tags": "#ClaudeCode #ローカルLLM",
+    "tweet_text": "Claude CodeやCursor等のAIエージェントを使うなら、VRAM 16GB以上のRTXか、メモリ64GB以上のMacを確保すべき。\n\n「Umber-Finch-check」のような検知ツールが必要になる時代、最大の防御は「隔離環境（Sandbox）」をローカルに構築すること。VRAM不足で監視用LLMが動かない環境は、実務ではリスクでしかありません。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-29-claude-code-security-check-hardware-guide.jpg",
+    "created_at": "2026-12-29T07:11:24.024816+09:00",
+    "posted": false
   }
 ]

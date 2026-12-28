@@ -1,52 +1,6 @@
 {
   "items": [
     {
-      "source": "TechCrunch AI",
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "primary_category": "NEWS",
-      "possible_categories": [
-        "MONEY"
-      ],
-      "published": "Mon, 21 Dec 2026 20:14:47 +0000",
-      "summary": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-      "extra": {
-        "revenue_score": 3
-      },
-      "collected_at": "2026-12-22T05:56:42"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "Raycast Agents",
-      "url": "https://www.producthunt.com/products/raycast",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "MONEY",
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> Run Claude Code and Codex in one Mac app </p> <p> <a href=\"https://www.producthunt.com/products/raycast?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1373303?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 6
-      },
-      "collected_at": "2026-12-22T05:56:43"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "Add to Sheets for Chrome",
-      "url": "https://www.producthunt.com/products/add-to-sheets",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> Save to Google Sheets without switching tabs </p> <p> <a href=\"https://www.producthunt.com/products/add-to-sheets?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1372999?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 0
-      },
-      "collected_at": "2026-12-22T05:56:43"
-    },
-    {
       "source": "HN Local AI",
       "title": "macOS Golden Gate 27.3.1 Released",
       "url": "https://support.apple.com/en-us/150285",
@@ -1882,21 +1836,6 @@
       "collected_at": "2026-12-29T00:51:31"
     },
     {
-      "source": "GitHub Trending",
-      "title": "yushui2022/Moltskin-Browser",
-      "url": "https://github.com/yushui2022/Moltskin-Browser",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "MONEY"
-      ],
-      "published": "",
-      "summary": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-      "extra": {
-        "stars_today": "532 stars today"
-      },
-      "collected_at": "2026-12-29T04:47:30"
-    },
-    {
       "source": "Product Hunt",
       "title": "NotClass",
       "url": "https://www.producthunt.com/products/notclass",
@@ -1927,7 +1866,50 @@
         "revenue_score": 6
       },
       "collected_at": "2026-12-29T04:47:31"
+    },
+    {
+      "source": "HN AI Hot",
+      "title": "Check if Claude's trojan ran on your device",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "NEWS"
+      ],
+      "published": "Mon, 28 Dec 2026 20:36:56 +0000",
+      "summary": "",
+      "extra": {},
+      "collected_at": "2026-12-29T07:10:46"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "Can a word-guessing game keep AI under control?",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "NEWS"
+      ],
+      "published": "Mon, 28 Dec 2026 21:27:00 +0000",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "extra": {
+        "revenue_score": 0
+      },
+      "collected_at": "2026-12-29T07:10:57"
+    },
+    {
+      "source": "Product Hunt",
+      "title": "Conjuro",
+      "url": "https://www.producthunt.com/products/conjuro",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "<p> Client calls to tasks to invoices, nothing goes unbilled </p> <p> <a href=\"https://www.producthunt.com/products/conjuro?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1376384?app_id=339\">Link</a> </p>",
+      "extra": {
+        "revenue_score": 0
+      },
+      "collected_at": "2026-12-29T07:10:58"
     }
   ],
-  "updated_at": "2026-12-29T04:47:34.816914+09:00"
+  "updated_at": "2026-12-29T07:11:01.573290+09:00"
 }
