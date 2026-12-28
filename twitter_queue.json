@@ -15247,5 +15247,19 @@
     "image_path": "/images/posts/2026-12-29-claude-code-security-check-hardware-guide.jpg",
     "created_at": "2026-12-29T07:11:24.024816+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-29-apple-silicon-mlx-local-llm-guide",
+    "title": "MLX 使い方 入門 Apple SiliconでローカルLLMを動かす方法",
+    "url": "https://ai.negi-lab.com/posts/apple-silicon-mlx-local-llm-guide/",
+    "category": "GUIDE",
+    "viral_tags": "#ローカルLLM #AppleSilicon",
+    "tweet_text": "MacユーザーがローカルLLMを試すなら、Ollamaの次に「MLX」を触るべき。Apple公式フレームワークなだけあって、ユニファイドメモリの使い方が抜群に上手い。M2 ProでLlama-3-8Bを動かしても30 tokens/sec近く出る。Pythonから数行で叩けるから、自作アプリへの組み込みも一瞬。API料金を気にせず開発に没頭できる。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-29-apple-silicon-mlx-local-llm-guide.jpg",
+    "created_at": "2026-12-29T08:56:56.279391+09:00",
+    "posted": false
   }
 ]
