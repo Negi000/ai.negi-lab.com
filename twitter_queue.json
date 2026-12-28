@@ -15275,5 +15275,19 @@
     "image_path": "/images/posts/2026-12-28-prompt-injection-protection-python-guide.jpg",
     "created_at": "2026-12-28T06:16:49.438627+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-28-ollama-openwebui-local-llm-setup-guide",
+    "title": "OllamaとOpen WebUIで自分専用のローカルLLM環境を構築する方法",
+    "url": "https://ai.negi-lab.com/posts/ollama-openwebui-local-llm-setup-guide/",
+    "category": "GUIDE",
+    "viral_tags": "#ローカルLLM #Ollama",
+    "tweet_text": "ローカルLLM環境、まだLM Studioで止まっていませんか？実務で使うならOllama + Open WebUIの組み合わせが最強です。VRAM 12GBあれば最新のLlama 3やGemma 2が爆速で動き、社内文書のRAGもオフラインで完結。一度構築すればAPI料金もプライバシーの心配もゼロ。構築手順を具体的にまとめました。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-28-ollama-openwebui-local-llm-setup-guide.jpg",
+    "created_at": "2026-12-28T09:55:17.577612+09:00",
+    "posted": false
   }
 ]
