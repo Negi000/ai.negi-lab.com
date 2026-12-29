@@ -15261,5 +15261,19 @@
     "image_path": "/images/posts/2026-12-29-apple-silicon-mlx-local-llm-guide.jpg",
     "created_at": "2026-12-29T08:56:56.279391+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-29-llamacpp-gguf-python-local-llm-guide",
+    "title": "llama.cppとGGUF量子化でローカルLLMを爆速化する完全ガイド",
+    "url": "https://ai.negi-lab.com/posts/llamacpp-gguf-python-local-llm-guide/",
+    "category": "GUIDE",
+    "viral_tags": "#ローカルLLM #llama_cpp",
+    "tweet_text": "ローカルLLMを動かすならllama.cpp一択。VRAM 8GB以上のGPUがあれば、Llama 3 8Bクラスが秒間30トークン超えで爆速動作します。\nポイントはpipインストール時のビルドフラグと「Q4_K_M」の量子化選択。\nAPI課金を気にせず、RTX 4060 TiやMacBookでプライベートGPTを構築する手順を徹底解説。\n買う前に自分のVRAM容量を要チェック。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-29-llamacpp-gguf-python-local-llm-guide.jpg",
+    "created_at": "2026-12-29T09:53:08.392020+09:00",
+    "posted": false
   }
 ]
