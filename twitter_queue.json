@@ -15109,20 +15109,6 @@
     "posted": true
   },
   {
-    "article_id": "2026-12-28-local-llm-gpu-mac-comparison-guide",
-    "title": "ローカルLLM用PCの選び方と超軽量ツール活用術！RTX・Mac比較購入ガイド",
-    "url": "https://ai.negi-lab.com/posts/local-llm-gpu-mac-comparison-guide/",
-    "category": "MONEY",
-    "viral_tags": "#ローカルLLM #エンジニア",
-    "tweet_text": "ローカルLLMを動かすなら「重量級GPU×超軽量ツール」の組み合わせが最強。Tinyappsのように周辺ツールを1MB単位で削り、VRAMとメモリを全て推論に捧げるのが職人の作法。\n\n今買うならVRAM 16GBの4060 Tiか、メモリ128GBのMac Studio。8GBや12GBで妥協すると、エージェントを走らせた瞬間に詰みます。失敗しないための型番選びをまとめました。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-28-local-llm-gpu-mac-comparison-guide.jpg",
-    "created_at": "2026-12-28T02:55:14.914114+09:00",
-    "posted": false
-  },
-  {
     "article_id": "2026-12-28-gemini-cryptanalysis-safeguards-local-llm-gpu",
     "title": "Geminiの暗号解読制限で変わるAI開発環境の選び方とローカルLLM推奨デバイス比較",
     "url": "https://ai.negi-lab.com/posts/gemini-cryptanalysis-safeguards-local-llm-gpu/",
