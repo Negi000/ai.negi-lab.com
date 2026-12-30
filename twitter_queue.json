@@ -15109,20 +15109,6 @@
     "posted": true
   },
   {
-    "article_id": "2026-12-28-nvidia-warp-python-gpu-simulation-guide",
-    "title": "NVIDIA Warp GPU加速シミュレーションをPythonで記述する極限の最適化ツール",
-    "url": "https://ai.negi-lab.com/posts/nvidia-warp-python-gpu-simulation-guide/",
-    "category": "TOOL",
-    "viral_tags": "#NVIDIAWarp #GPUプログラミング",
-    "tweet_text": "PythonでCUDA級の爆速シミュレーションを書ける「NVIDIA Warp」が実用的。\n100万粒子の更新が0.5ms以下。\n単なるラッパーじゃなく、Python関数をJITコンパイルしてGPU性能を限界まで引き出す設計。\n微分可能だから物理エンジンを学習ループに直接組み込めるのが強すぎる。\nロボティクスや強化学習のエンジニアは、PyTorchとセットで入れるべき。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-28-nvidia-warp-python-gpu-simulation-guide.jpg",
-    "created_at": "2026-12-28T20:12:02.943263+09:00",
-    "posted": false
-  },
-  {
     "article_id": "2026-12-29-amazon-ceo-cancels-openai-movie-ai-war",
     "title": "AmazonがOpenAI映画を潰した理由：クラウド勢力図が招くAIナラティブの分断",
     "url": "https://ai.negi-lab.com/posts/amazon-ceo-cancels-openai-movie-ai-war/",
