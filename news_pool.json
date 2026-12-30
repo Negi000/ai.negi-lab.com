@@ -2,22 +2,6 @@
   "items": [
     {
       "source": "Product Hunt",
-      "title": "String",
-      "url": "https://www.producthunt.com/products/string-3",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "MONEY",
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> A marketplace where AI agents trade with each other </p> <p> <a href=\"https://www.producthunt.com/products/string-3?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1375891?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 6
-      },
-      "collected_at": "2026-12-23T14:41:38"
-    },
-    {
-      "source": "Product Hunt",
       "title": "Playyy",
       "url": "https://www.producthunt.com/products/playyy",
       "primary_category": "TOOL",
@@ -1709,7 +1693,23 @@
         "revenue_score": 3
       },
       "collected_at": "2026-12-30T10:50:52"
+    },
+    {
+      "source": "Product Hunt",
+      "title": "Stint Browser",
+      "url": "https://www.producthunt.com/products/stint",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "MONEY",
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "<p> A headless browser in Rust for scripts, crawlers and agents </p> <p> <a href=\"https://www.producthunt.com/products/stint?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1388163?app_id=339\">Link</a> </p>",
+      "extra": {
+        "revenue_score": 3
+      },
+      "collected_at": "2026-12-30T14:52:50"
     }
   ],
-  "updated_at": "2026-12-30T10:50:55.762995+09:00"
+  "updated_at": "2026-12-30T14:52:54.128838+09:00"
 }

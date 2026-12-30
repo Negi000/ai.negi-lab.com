@@ -15275,5 +15275,19 @@
     "image_path": "/images/posts/2026-12-30-mlx-apple-silicon-llm-guide-beginners.jpg",
     "created_at": "2026-12-30T10:51:18.941939+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-30-stint-browser-rust-headless-review-ai-agent",
+    "title": "Stint Browser Rust製ヘッドレスブラウザの性能と実務導入の判断基準",
+    "url": "https://ai.negi-lab.com/posts/stint-browser-rust-headless-review-ai-agent/",
+    "category": "TOOL",
+    "viral_tags": "#Rust #AIエージェント",
+    "tweet_text": "AIエージェントの「目」にPlaywrightは重すぎる。Rust製ヘッドレスブラウザ Stint Browser は起動が速くメモリ効率も圧倒的。VRAMをLLMに全振りしたいローカル環境では、この軽さが武器になる。バイナリ単体で動くからDockerも軽量化。大規模クローリングや自律エージェントを作るなら、PythonからRustへ乗り換える価値は十分ある。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-30-stint-browser-rust-headless-review-ai-agent.jpg",
+    "created_at": "2026-12-30T14:53:15.955717+09:00",
+    "posted": false
   }
 ]
