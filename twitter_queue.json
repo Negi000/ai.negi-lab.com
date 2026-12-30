@@ -15233,5 +15233,19 @@
     "image_path": "/images/posts/2026-12-31-claude-math-refusal-local-llm-gpu-guide.jpg",
     "created_at": "2026-12-31T04:15:32.573578+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-31-local-llm-rag-minipc-nas-selection-guide",
+    "title": "RAG・ローカルLLM検証用ミニPCとNASの選び方｜実務エンジニアが教える失敗しないVRAMとストレージ構成",
+    "url": "https://ai.negi-lab.com/posts/local-llm-rag-minipc-nas-selection-guide/",
+    "category": "MONEY",
+    "viral_tags": "#ローカルLLM #RAG",
+    "tweet_text": "ローカルLLMやRAGの検証環境、ミニPCとNASの組み合わせが実務では最強。RTX 4060 Ti 16GB搭載機ならLlama 3も余裕で動くし、NVMe SSD対応NASをVector DBのストレージにすれば数万件の文書検索も爆速。VRAM 8GB以下やHDDのみのNASを選んで失敗する人を減らしたい。今の最適解を数字で比較しました。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-31-local-llm-rag-minipc-nas-selection-guide.jpg",
+    "created_at": "2026-12-31T05:54:15.873179+09:00",
+    "posted": false
   }
 ]
