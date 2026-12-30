@@ -15275,5 +15275,19 @@
     "image_path": "/images/posts/2026-12-30-meta-ai-internal-scaling-limits-llama-strategy.jpg",
     "created_at": "2026-12-30T22:51:46.046416+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-31-claude-math-refusal-local-llm-gpu-guide",
+    "title": "Claude 3.5 Sonnetの数学拒否から考える、失敗しないローカルLLM用GPUとMacの選び方",
+    "url": "https://ai.negi-lab.com/posts/claude-math-refusal-local-llm-gpu-guide/",
+    "category": "MONEY",
+    "viral_tags": "#ローカルLLM #RTX4090",
+    "tweet_text": "Claude 3.5 Sonnetの数学拒否問題が話題ですが、実務勢は「クラウドの機嫌」を待つよりローカルLLM環境を整えるのが正解。VRAM 16GB以上のRTX 4060 Tiか、メモリ32GB以上のMacが最低ライン。8GBのGPUを買うと後悔します。DeepSeekやQwenをローカルで動かせば、拒否なし・爆速・無料で論理推論が完結。買う前に見るべきスペックをまとめました。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-31-claude-math-refusal-local-llm-gpu-guide.jpg",
+    "created_at": "2026-12-31T04:15:32.573578+09:00",
+    "posted": false
   }
 ]
