@@ -1,37 +1,6 @@
 {
   "items": [
     {
-      "source": "Product Hunt",
-      "title": "Railway Express",
-      "url": "https://www.producthunt.com/products/railway-2",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "MONEY",
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> Give every coding agent its own copy of your cloud stack </p> <p> <a href=\"https://www.producthunt.com/products/railway-2?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1379387?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 3
-      },
-      "collected_at": "2026-12-25T03:30:45"
-    },
-    {
-      "source": "Product Hunt",
-      "title": "Stream My Drone",
-      "url": "https://www.producthunt.com/products/dji-live-bridge",
-      "primary_category": "TOOL",
-      "possible_categories": [
-        "TOOL"
-      ],
-      "published": "",
-      "summary": "<p> Live stream your DJI drone from your phone, no computer </p> <p> <a href=\"https://www.producthunt.com/products/dji-live-bridge?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1379382?app_id=339\">Link</a> </p>",
-      "extra": {
-        "revenue_score": 0
-      },
-      "collected_at": "2026-12-25T03:30:45"
-    },
-    {
       "source": "HN AI Hot",
       "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
       "url": "https://github.com/thom-heinrich/piratecontextprotocol",
@@ -1507,7 +1476,76 @@
         "revenue_score": 0
       },
       "collected_at": "2027-01-01T01:59:33"
+    },
+    {
+      "source": "HN AI Hot",
+      "title": "Claude sent plaintext chat titles to third-party tracker via cloaked subdomain",
+      "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "NEWS"
+      ],
+      "published": "Thu, 31 Dec 2026 16:22:24 +0000",
+      "summary": "",
+      "extra": {},
+      "collected_at": "2027-01-01T04:41:02"
+    },
+    {
+      "source": "HN AI Hot",
+      "title": "Unrequested \"safety\" changes by Claude",
+      "url": "https://claude-safety-audit.hambonethewise.workers.dev",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "NEWS"
+      ],
+      "published": "Thu, 31 Dec 2026 13:49:01 +0000",
+      "summary": "",
+      "extra": {},
+      "collected_at": "2027-01-01T04:41:02"
+    },
+    {
+      "source": "HN AI Hot",
+      "title": "2027 inflation comes early: Gemini Flash API prices double Jan 1",
+      "url": "https://news.ycombinator.com/item?id=51130664",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "TOOL"
+      ],
+      "published": "Thu, 31 Dec 2026 09:58:59 +0000",
+      "summary": "",
+      "extra": {},
+      "collected_at": "2027-01-01T04:41:02"
+    },
+    {
+      "source": "TechCrunch AI",
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "primary_category": "NEWS",
+      "possible_categories": [
+        "NEWS"
+      ],
+      "published": "Thu, 31 Dec 2026 19:27:58 +0000",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "extra": {
+        "revenue_score": 0
+      },
+      "collected_at": "2027-01-01T04:41:13"
+    },
+    {
+      "source": "Product Hunt",
+      "title": "Unsloth Creative Studio",
+      "url": "https://www.producthunt.com/products/unsloth",
+      "primary_category": "TOOL",
+      "possible_categories": [
+        "TOOL"
+      ],
+      "published": "",
+      "summary": "<p> Create images, video and audio with local AI </p> <p> <a href=\"https://www.producthunt.com/products/unsloth?utm_campaign=producthunt-atom-posts-feed&amp;utm_medium=rss-feed&amp;utm_source=producthunt-atom-posts-feed\">Discussion</a> | <a href=\"https://www.producthunt.com/r/p/1393047?app_id=339\">Link</a> </p>",
+      "extra": {
+        "revenue_score": 0
+      },
+      "collected_at": "2027-01-01T04:41:14"
     }
   ],
-  "updated_at": "2027-01-01T01:59:37.837704+09:00"
+  "updated_at": "2027-01-01T04:41:17.840903+09:00"
 }
