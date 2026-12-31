@@ -15275,5 +15275,19 @@
     "image_path": "/images/posts/2026-12-31-ideogram-canvas-review-ai-design-workflow.jpg",
     "created_at": "2026-12-31T14:55:01.274494+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2026-12-31-0security-ai-agent-vulnerability-scan-review",
+    "title": "0security 脆弱性の検知から修正パッチ作成まで自律実行するAIセキュリティエージェント",
+    "url": "https://ai.negi-lab.com/posts/0security-ai-agent-vulnerability-scan-review/",
+    "category": "TOOL",
+    "viral_tags": "#AIエージェント #サイバーセキュリティ",
+    "tweet_text": "セキュリティツールは「検知」から「自動修正」の時代へ。OSSの0securityを検証したが、AIエージェントがコードの文脈を読み、脆弱性の修正パッチまで自律生成する。Snyk等のルールベースで見逃すロジックミスに強いのが魅力。Claude 3.5 Sonnetと組み合わせると修正精度が化ける。API費用は5000行のスキャンで$1程度。セキュリティ担当不在のチームに。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2026-12-31-0security-ai-agent-vulnerability-scan-review.jpg",
+    "created_at": "2026-12-31T19:35:34.676444+09:00",
+    "posted": false
   }
 ]
