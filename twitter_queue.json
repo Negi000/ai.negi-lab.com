@@ -15109,20 +15109,6 @@
     "posted": true
   },
   {
-    "article_id": "2026-12-30-mlx-apple-silicon-llm-guide-beginners",
-    "title": "MLXでApple SiliconローカルLLMを動かす方法：環境構築から推論まで",
-    "url": "https://ai.negi-lab.com/posts/mlx-apple-silicon-llm-guide-beginners/",
-    "category": "GUIDE",
-    "viral_tags": "#ローカルLLM #AppleSilicon",
-    "tweet_text": "Apple SiliconのGPU性能を眠らせていませんか？MLXを使えば、Llama 3.1 8BクラスがM2/M3 Mac上で驚くほど軽快に動きます。\n\n実機検証した結果、4-bit量子化ならメモリ消費を5GB以下に抑えつつ、30〜50 tokens/secの爆速推論が可能。API代を気にせず、完全にプライベートな開発環境をMac 1台で構築する手順をまとめました。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-30-mlx-apple-silicon-llm-guide-beginners.jpg",
-    "created_at": "2026-12-30T10:51:18.941939+09:00",
-    "posted": false
-  },
-  {
     "article_id": "2026-12-30-stint-browser-rust-headless-review-ai-agent",
     "title": "Stint Browser Rust製ヘッドレスブラウザの性能と実務導入の判断基準",
     "url": "https://ai.negi-lab.com/posts/stint-browser-rust-headless-review-ai-agent/",
