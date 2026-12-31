@@ -15109,48 +15109,6 @@
     "posted": true
   },
   {
-    "article_id": "2026-12-30-claude-glistening-summit-local-llm-hardware-guide",
-    "title": "ローカルLLMとClaude Codeを使い倒す開発者向けPC・GPU選び方比較ガイド",
-    "url": "https://ai.negi-lab.com/posts/claude-glistening-summit-local-llm-hardware-guide/",
-    "category": "MONEY",
-    "viral_tags": "#ローカルLLM #ClaudeCode",
-    "tweet_text": "Claudeの内部識別子がUmber FinchからGlistening Summitに移行か。クラウドAIのサイレントな仕様変更に振り回されない唯一の対策は、ローカルLLM環境の確保です。\n\n実務でAIコーディングを回すなら、VRAM 16GB以上のRTX 4060 Tiかメモリ64GB以上のMacが最低ライン。VRAM 8GB以下は正直おもちゃ。開発者の時間はハード代より高い。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-30-claude-glistening-summit-local-llm-hardware-guide.jpg",
-    "created_at": "2026-12-30T04:46:54.106664+09:00",
-    "posted": false
-  },
-  {
-    "article_id": "2026-12-30-local-llm-gpu-mac-selection-guide-for-engineers",
-    "title": "ローカルLLMとClaude Code比較！リスクを回避してエンジニアが買うべきGPUとMacの選び方",
-    "url": "https://ai.negi-lab.com/posts/local-llm-gpu-mac-selection-guide-for-engineers/",
-    "category": "MONEY",
-    "viral_tags": "#ローカルLLM #エンジニア",
-    "tweet_text": "Claude Codeの進化で「AIにコードを消される」「特許を握られる」リスクが現実味を帯びてきた。対策はシンプルで、主導権を握るためのローカルLLM環境を持つこと。VRAM 16GB以上のRTXか、メモリ32GB以上のMacがエンジニアの生存戦略になる。今買うべき機材の基準を、実務者目線で整理しました。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-30-local-llm-gpu-mac-selection-guide-for-engineers.jpg",
-    "created_at": "2026-12-30T06:30:16.811751+09:00",
-    "posted": false
-  },
-  {
-    "article_id": "2026-12-30-llamacpp-gguf-local-llm-beginner-guide",
-    "title": "llama.cppとGGUFでローカルLLMを爆速構築する方法",
-    "url": "https://ai.negi-lab.com/posts/llamacpp-gguf-local-llm-beginner-guide/",
-    "category": "GUIDE",
-    "viral_tags": "#ローカルLLM #llama.cpp",
-    "tweet_text": "ローカルLLMを動かすならllama.cpp一択。RTX 4060 Ti（VRAM 16GB）ならLlama-3-8Bを4bit量子化して爆速で動かせる。PythonのオーバーヘッドなしでVRAM消費を4分の1に抑えるGGUF形式は、もはや実務の標準。GPUレイヤー設定一つで速度が10倍変わる世界。自分のPCに秘匿情報を教え込める強みを体感してほしい。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-30-llamacpp-gguf-local-llm-beginner-guide.jpg",
-    "created_at": "2026-12-30T07:35:37.580237+09:00",
-    "posted": false
-  },
-  {
     "article_id": "2026-12-30-mlx-apple-silicon-llm-guide-beginners",
     "title": "MLXでApple SiliconローカルLLMを動かす方法：環境構築から推論まで",
     "url": "https://ai.negi-lab.com/posts/mlx-apple-silicon-llm-guide-beginners/",
