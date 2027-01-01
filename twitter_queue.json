@@ -15109,48 +15109,6 @@
     "posted": true
   },
   {
-    "article_id": "2026-12-31-claude-math-refusal-local-llm-gpu-guide",
-    "title": "Claude 3.5 Sonnetの数学拒否から考える、失敗しないローカルLLM用GPUとMacの選び方",
-    "url": "https://ai.negi-lab.com/posts/claude-math-refusal-local-llm-gpu-guide/",
-    "category": "MONEY",
-    "viral_tags": "#ローカルLLM #RTX4090",
-    "tweet_text": "Claude 3.5 Sonnetの数学拒否問題が話題ですが、実務勢は「クラウドの機嫌」を待つよりローカルLLM環境を整えるのが正解。VRAM 16GB以上のRTX 4060 Tiか、メモリ32GB以上のMacが最低ライン。8GBのGPUを買うと後悔します。DeepSeekやQwenをローカルで動かせば、拒否なし・爆速・無料で論理推論が完結。買う前に見るべきスペックをまとめました。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-31-claude-math-refusal-local-llm-gpu-guide.jpg",
-    "created_at": "2026-12-31T04:15:32.573578+09:00",
-    "posted": false
-  },
-  {
-    "article_id": "2026-12-31-local-llm-rag-minipc-nas-selection-guide",
-    "title": "RAG・ローカルLLM検証用ミニPCとNASの選び方｜実務エンジニアが教える失敗しないVRAMとストレージ構成",
-    "url": "https://ai.negi-lab.com/posts/local-llm-rag-minipc-nas-selection-guide/",
-    "category": "MONEY",
-    "viral_tags": "#ローカルLLM #RAG",
-    "tweet_text": "ローカルLLMやRAGの検証環境、ミニPCとNASの組み合わせが実務では最強。RTX 4060 Ti 16GB搭載機ならLlama 3も余裕で動くし、NVMe SSD対応NASをVector DBのストレージにすれば数万件の文書検索も爆速。VRAM 8GB以下やHDDのみのNASを選んで失敗する人を減らしたい。今の最適解を数字で比較しました。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-31-local-llm-rag-minipc-nas-selection-guide.jpg",
-    "created_at": "2026-12-31T05:54:15.873179+09:00",
-    "posted": false
-  },
-  {
-    "article_id": "2026-12-31-ollama-openwebui-local-llm-setup-guide",
-    "title": "OllamaとOpen WebUIで自分専用のChatGPTを構築する方法",
-    "url": "https://ai.negi-lab.com/posts/ollama-openwebui-local-llm-setup-guide/",
-    "category": "GUIDE",
-    "viral_tags": "#ローカルLLM #Ollama",
-    "tweet_text": "VRAM 12GB以上のGPUがあるなら、今すぐOllama + Open WebUIで「完全オフラインChatGPT」を作るべき。API料金ゼロ、社外秘ドキュメントを読み込ませても情報漏洩リスクなし。\n\nDockerを使えば構築は30分。Llama 3やGemma 2が爆速で動く快感は、一度味わうとクラウドには戻れません。実務で使えるRAG環境の構築手順をまとめました。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-31-ollama-openwebui-local-llm-setup-guide.jpg",
-    "created_at": "2026-12-31T07:41:19.089547+09:00",
-    "posted": false
-  },
-  {
     "article_id": "2026-12-31-claude-code-cursor-hybrid-workflow-guide",
     "title": "Claude CodeとCursorを併用して爆速でWebアプリを開発する方法",
     "url": "https://ai.negi-lab.com/posts/claude-code-cursor-hybrid-workflow-guide/",
