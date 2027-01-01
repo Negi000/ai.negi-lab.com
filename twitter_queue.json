@@ -15261,5 +15261,19 @@
     "image_path": "/images/posts/2027-01-01-faster-whisper-local-setup-guide-python.jpg",
     "created_at": "2027-01-01T10:52:21.480744+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2027-01-01-minicpm-o-omni-multimodal-review-guide",
+    "title": "MiniCPM-o リアルタイム・オムニモーダルLLMの構築と実務性能",
+    "url": "https://ai.negi-lab.com/posts/minicpm-o-omni-multimodal-review-guide/",
+    "category": "TOOL",
+    "viral_tags": "#ローカルLLM #MiniCPM",
+    "tweet_text": "ついにローカルでGPT-4o級の体験。MiniCPM-oを検証したが、音声認識→LLM→音声合成の「切り貼り」とは次元が違う。最短0.6秒の応答速度は、もはや人間との会話。RTX 4090ならINT4量子化で爆速。カメラ映像を見せながら声で指示する「次世代インターフェース」を自作したいなら、今すぐ試すべき一基。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2027-01-01-minicpm-o-omni-multimodal-review-guide.jpg",
+    "created_at": "2027-01-01T15:20:05.924802+09:00",
+    "posted": false
   }
 ]
