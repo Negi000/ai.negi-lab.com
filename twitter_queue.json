@@ -15109,20 +15109,6 @@
     "posted": true
   },
   {
-    "article_id": "2026-12-30-meta-ai-internal-scaling-limits-llama-strategy",
-    "title": "Metaが描くAIの理想と社内の冷徹な現実。開発者がLlamaに依存しすぎるリスクが表面化しました。",
-    "url": "https://ai.negi-lab.com/posts/meta-ai-internal-scaling-limits-llama-strategy/",
-    "category": "NEWS",
-    "viral_tags": "#ローカルLLM #Llama3",
-    "tweet_text": "Metaが描くAIの理想と、内部で囁かれる「スケーリング則の限界」。Llama 4の開発がデータ枯渇と性能停滞で難航している実態がTechCrunchにより暴露されました。Llamaに依存しすぎたインフラ構築は危険です。今すぐモデルを抽象化し、ClaudeやQwenへ即座に切り替えられる冗長化設計を。無料配布の幻想は終わり、実力主義の時代が来ます。",
-    "hook_text": null,
-    "summary_text": null,
-    "question_text": null,
-    "image_path": "/images/posts/2026-12-30-meta-ai-internal-scaling-limits-llama-strategy.jpg",
-    "created_at": "2026-12-30T22:51:46.046416+09:00",
-    "posted": false
-  },
-  {
     "article_id": "2026-12-31-claude-math-refusal-local-llm-gpu-guide",
     "title": "Claude 3.5 Sonnetの数学拒否から考える、失敗しないローカルLLM用GPUとMacの選び方",
     "url": "https://ai.negi-lab.com/posts/claude-math-refusal-local-llm-gpu-guide/",
