@@ -15275,5 +15275,19 @@
     "image_path": "/images/posts/2027-01-01-minicpm-o-omni-multimodal-review-guide.jpg",
     "created_at": "2027-01-01T15:20:05.924802+09:00",
     "posted": false
+  },
+  {
+    "article_id": "2027-01-01-cowagent-ai-assistant-self-evolving-review",
+    "title": "CowAgent 記憶とスキルを自己進化させる個人用AIエージェントの構築",
+    "url": "https://ai.negi-lab.com/posts/cowagent-ai-assistant-self-evolving-review/",
+    "category": "TOOL",
+    "viral_tags": "#AIエージェント #個人開発",
+    "tweet_text": "自律型AIエージェントのCowAgentが面白い。単なるRAGに飽きた人向け。\nタスク実行に成功した手順を「スキル」として自己学習し、WeChatやSlackを脳に変える設計。\nRTX 3060以上の環境かAPI経由で即試せる。\n「育てるエージェント」を作りたいなら、既存のAutoGPT系より実務に近い手応えがあります。",
+    "hook_text": null,
+    "summary_text": null,
+    "question_text": null,
+    "image_path": "/images/posts/2027-01-01-cowagent-ai-assistant-self-evolving-review.jpg",
+    "created_at": "2027-01-01T19:55:27.258461+09:00",
+    "posted": false
   }
 ]
